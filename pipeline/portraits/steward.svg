@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Horrified Norman royal steward with a bowl haircut, blue tunic with gold trim, pinching his nose">
+<defs><radialGradient id="steward-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#A8C870"/><stop offset="1" stop-color="#2E4A1E"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#steward-bg)"/>
+<path d="M16 250 Q22 180 100 170 Q178 180 184 250Z" fill="#2A4A8A"/>
+<path d="M74 176 Q100 196 126 176" stroke="#E8B830" stroke-width="5" fill="none"/>
+<path d="M100 196 L100 250" stroke="#E8B830" stroke-width="4"/>
+<rect x="88" y="146" width="24" height="26" fill="#DCA880"/>
+<ellipse cx="100" cy="114" rx="33" ry="38" fill="#EBBC94"/>
+<path d="M64 106 Q60 64 100 62 Q140 64 136 106 L128 98 L120 102 L112 96 L100 100 L88 96 L80 102 L72 98Z" fill="#B0702A"/>
+<path d="M80 92 Q88 86 96 92 M104 92 Q112 86 120 92" stroke="#6A3A14" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M82 108 L96 104 M104 104 L118 108" stroke="#1E120A" stroke-width="3.4" stroke-linecap="round"/>
+<ellipse cx="100" cy="138" rx="9" ry="6" fill="#5A1A1A"/>
+<ellipse cx="100" cy="122" rx="10" ry="9" fill="#EBBC94" stroke="#C08A66" stroke-width="2"/>
+<path d="M92 116 L100 112 L108 116" stroke="#C08A66" stroke-width="2" fill="none"/>
+<path d="M120 200 Q114 160 104 126" stroke="#2A4A8A" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M60 70 Q54 60 60 50 M140 70 Q146 60 140 50 M100 46 Q94 36 100 26" stroke="#9AB04A" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

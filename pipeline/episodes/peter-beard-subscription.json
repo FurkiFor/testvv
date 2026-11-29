@@ -1,0 +1,121 @@
+{
+ "slug": "peter-beard-subscription",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Peter the Great made beards a SUBSCRIPTION 🧔 #shorts",
+  "caption": "Peter the Great vs his nobles' beards 🧔\n\nWould YOU pay to keep your beard? Yes or no 👇\n\nParody · fictional chat. Based on history: after his trip to Western Europe in 1698, Peter the Great shaved guests' beards himself at a reception. Russia then taxed beards (decree of 1705): courtiers paid 60 rubles a year, rich merchants 100, and payers had to carry a \"beard token\" stamped \"money taken\".\n\n#peterthegreat #beardtax #russianhistory #funnytexts #historymemes #funnyhistory #shorts",
+  "tags": [
+   "peter the great",
+   "beard tax",
+   "peter the great beard tax",
+   "russian history",
+   "beard token",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14262E",
+  "glow": "#5AB0D0",
+  "footer": "🧔 1698 · MOSCOW",
+  "footerColor": "#5AB0D0",
+  "stamp": "SHAVED",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Boyar Ivan 🇷🇺",
+  "label": "BOYAR IVAN",
+  "portrait": "boyar.svg",
+  "face": "40 44 120 120",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Peter the Great 👑",
+  "label": "PETER",
+  "portrait": "peter-great.svg",
+  "face": "40 50 120 120",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.08,
+  "status": "last seen sharpening a razor",
+  "subtitle": "Tsar of Russia",
+  "about": "new year, new face 🪒",
+  "aboutDate": "1698"
+ },
+ "notifications": [
+  "new dress code",
+  "bring ur face"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "MOSCOW · 1698"
+  },
+  {
+   "k": "out",
+   "text": "u SHAVED me at ur party??",
+   "say": "You shaved me at your party?!",
+   "time": "9:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "new dress code 💅",
+   "say": "New dress code.",
+   "time": "9:13 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "my beard took 40 YEARS",
+   "say": "My beard took forty years!",
+   "time": "9:13 PM"
+  },
+  {
+   "k": "in",
+   "text": "keep it. 60 rubles a year",
+   "say": "Keep it. Sixty rubles a year.",
+   "time": "9:14 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "u're charging me for my FACE??",
+   "say": "You're charging me for my face?!",
+   "time": "9:14 PM"
+  },
+  {
+   "k": "in",
+   "text": "premium plan. comes with a token 🪙",
+   "say": "Premium plan. Comes with a token.",
+   "time": "9:15 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "THE BEARD TAX WAS REAL",
+  "bottom": "TOKEN SAID 'MONEY TAKEN'",
+  "chips": [
+   "Beards: monetized 🧔",
+   "Razors: 1 (his) 🪒"
+  ],
+  "say": "The beard tax was real."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

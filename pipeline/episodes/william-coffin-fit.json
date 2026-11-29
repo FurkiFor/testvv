@@ -1,0 +1,29 @@
+{
+ "slug": "william-coffin-fit",
+ "format": "v3-D",
+ "youtube": {
+  "title": "William the Conqueror didn't fit in his coffin 💀 #shorts",
+  "caption": "William the Conqueror's funeral went VERY wrong 💀\n\nPush or don't push? Pick one 👇\n\nParody · fictional chat. Based on history: William the Conqueror died in September 1087 and was buried at St Stephen's in Caen. The stone sarcophagus was too short, the body was forced in, it burst, and the stench was so bad the rites were rushed (Orderic Vitalis). Earlier, a man interrupted the funeral saying the church stood on his father's land, and was paid 60 shillings on the spot.\n\n#williamtheconqueror #1066 #medievalhistory #darkhistory #historymemes #funnyhistory #shorts",
+  "tags": ["william the conqueror", "william the conqueror funeral", "1066", "medieval history", "dark history", "weird history", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {"hookBg": "#1E2A14", "glow": "#A8C870", "footer": "⚰️ 1087 · CAEN", "footerColor": "#A8C870", "stamp": "TOO SHORT", "music": "greensleeves"},
+ "hook": {"mode": "none"},
+ "you": {"name": "Royal Steward 🇫🇷", "label": "STEWARD", "portrait": "steward.svg", "face": "40 46 120 120", "voice": "am_fenrir", "speed": 1.15, "el_voice": "SOYHLrjzK2X1ezoPC6cr", "el_speed": 1.08},
+ "them": {"name": "Stonemason 🔨", "label": "STONEMASON", "portrait": "mason.svg", "face": "40 50 120 120", "voice": "bm_lewis", "speed": 1.12, "el_voice": "U4Y0Z2HmYcQYMkJB8hrg", "el_speed": 1.08,
+  "status": "last seen leaving town", "subtitle": "Coffins & Co.", "about": "measure twice 📏", "aboutDate": "1066"},
+ "notifications": ["coffin's ready", "no refunds"],
+ "chat": [
+  {"k": "chip", "text": "CAEN · 1087"},
+  {"k": "out", "text": "king's funeral is in 1 HOUR. coffin ready? 👑", "say": "The king's funeral is in one hour. Coffin ready?", "time": "10:02 AM"},
+  {"k": "in", "text": "yep. solid stone. measured him myself 📏", "say": "Yep. Solid stone. Measured him myself.", "time": "10:03 AM", "typing": 0.7},
+  {"k": "out", "text": "when", "say": "When?", "time": "10:03 AM"},
+  {"k": "in", "text": "back in 1066", "say": "Back in ten sixty-six.", "time": "10:04 AM", "typing": 0.9},
+  {"k": "out", "text": "he's been EATING since 1066. it doesn't FIT", "say": "He's been eating since ten sixty-six! It doesn't fit!", "time": "10:41 AM"},
+  {"k": "in", "text": "DON'T push him 😰", "say": "Don't push him!", "time": "10:41 AM", "typing": 0.5},
+  {"k": "out", "text": "too late. everyone's running 🤢", "say": "Too late. Everyone's running.", "time": "10:44 AM"},
+  {"k": "in", "text": "...technically he fits now tho 😬", "say": "Technically he fits now, though.", "time": "10:45 AM", "typing": 1.1, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {"top": "CONQUERED ENGLAND", "bottom": "LOST TO A BOX", "chips": ["Kingdoms won: 1 👑", "Coffins that fit: 0 ⚰️"], "say": "Conquered England. Lost to a box."},
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}
