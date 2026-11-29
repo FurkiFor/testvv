@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 10.77,
-      "sizeMB": 3.54
+      "sizeMB": 3.54,
+      "post_id": "p_iKCa2o7YRGtt",
+      "publish_at": "2026-11-29T12:00:00+04:00"
     },
     {
       "file": "2026-11-29-2-pearl-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 9.67,
-      "sizeMB": 7.22
+      "sizeMB": 7.22,
+      "post_id": "p_9UPZvHDE-FrD",
+      "publish_at": "2026-11-29T17:00:00+04:00"
     },
     {
       "file": "2026-11-29-3-wood-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 10.07,
-      "sizeMB": 10.62
+      "sizeMB": 10.62,
+      "post_id": "p_iMIuLBYtYZmm",
+      "publish_at": "2026-11-29T21:00:00+04:00"
     }
   ]
 }
