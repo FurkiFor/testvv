@@ -2,7 +2,7 @@
 
 Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly `get_youtube_stats` (same public counts, 0 credits) while the Kervly token works. Updated every run. Dates = publish date (Dubai).
 
-## Summary (snapshot 2026-11-29 ~08:51 Dubai, Kervly get_youtube_stats; v1 and pre-2 Nov rows unchanged)
+## Summary (snapshot 2026-11-30 ~08:51 Dubai, Kervly get_youtube_stats; v1 and pre-2 Nov rows unchanged)
 
 | Group | n | avg views | median views | avg likes | comments | 48h-matured n | median (48h-matured) |
 |---|---|---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly 
 | v2-B (cold open) | 35 | 272 | 144 | 1.5 | 5 | 35 | 144 |
 | v2-B Kokoro | 20 | 234 | 125.5 | 1.1 | 4 | 20 | 125.5 |
 | v2-B ElevenLabs | 15 | 323 | 200 | 2.2 | 1 | 15 | 200 |
-| v3-R (relatable) | 19 | 411 | 183 | 2.4 | 0 | 16 | 267.5 |
-| v3-D (dark) | 14 | 332 | 205 | 2.1 | 0 | 13 | 203 |
+| v3-R (relatable) | 20 | 396 | 179.5 | 2.2 | 0 | 17 | 228 |
+| v3-D (dark) | 15 | 311 | 203 | 2.0 | 0 | 14 | 205 |
 
 (v1 counts unchanged from the last snapshot; vidIQ's recent-uploads list stops at 20 Oct.)
 
@@ -22,6 +22,7 @@ v3 rule (12 Nov): once v3-R and v3-D each have ≥ 6 videos past 48 h, the style
 Decision rule: once ≥ 6 v2 videos have 48 h of data, compare A vs B; if one reaches 2× the other's median views, use it for both slots. If the v2 median does not beat the v1 median (79), cut to 12–18 s and 4–6 messages.
 
 Decisions:
+- 2026-11-30: token OK (0 error posts). **Matured medians: v3-R 228 (n=17), v3-D 205 (n=14), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.11× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles beat the 167 benchmark.** Yesterday: peter-beard-subscription (R) 75 @15 h; **william-coffin-fit (D) only 1 view @11 h** (public, is_short, but the Shorts feed did not pick it up; gross-funeral topic may be limited — watch it). Last 3 days' R starts are weak (101 / 56 / 75). Today: mozart-poop-letters (R, 17.6 s, dad finds the poop jokes → "ask mom. read the poem she sent u last week") at 17:00 and charles-ii-sorry (D, 24.2 s, dark bank #12: 14 doctors, skull drops → "sorry gentlemen. i've been an unconscionable time dying" → "no rush sire. we still have 50 more cures") at 21:00. Voice: Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org 000). vidIQ: 0 credits (SEO by hand). Channel 6 subs, 24.9k views.
 - 2026-11-29: token OK (0 error posts). **Matured medians: v3-R 267.5 (n=16), v3-D 203 (n=13), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.32× → 1.5× rule NOT met (yesterday's R-only call reversed as earl-sandwich 142 matured) → back to 1 R + 1 D. Both v3 styles beat the 167 benchmark.** Yesterday's two R started weak: napoleon-ex-queen 89 @16 h, elizabeth-black-teeth 53 @12 h (lowest R starts since 17 Nov). chrysippus-died-laughing (D) 500 @36 h. Today: peter-beard-subscription (R, 17:00) + william-coffin-fit (D, 21:00). Voice: Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org 000). vidIQ: 0 credits.
 - 2026-11-28: token OK (0 error posts). **Matured medians: v3-R 352 (n=15), v3-D 204 (n=12), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.73× → 1.5× rule MET → both slots go to v3-R today.** Caveat: the R median jumped from 267.5 because lincoln-hale (904) matured and R has a gap between 183 and 352; all-video medians are R 183 vs D 204, and the rule already flipped once (23→24 Nov). Re-checked daily; if R/D falls under 1.5× again, back to 1 R + 1 D. Yesterday: napoleon-crowns-himself (R) 179 @15 h, chrysippus-died-laughing (D) 485 @11 h (best D start ever). Today: napoleon-ex-queen (R, 17.0 s, dumped fiancée Désirée married his general → Sweden → "he's just helping me get closure 😘") at 17:00 and elizabeth-black-teeth (R, 17.8 s, "anything in my teeth?" → sugar flex → "painting mine black rn") at 21:00. ElevenLabs: test line failed again (failed/incomplete payment, 23 credits shown) → Kokoro. storage.googleapis.com 200, elevenlabsusercontent.com 403 at root, upload.wikimedia.org 000. vidIQ: 0 credits (SEO by hand), balance 1725.
 - 2026-11-27: token OK (0 error posts). **Matured medians: v3-R 267.5 (n=14), v3-D 206 (n=11), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.30× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles beat the 167 benchmark.** Yesterday's pair started weak: earl-sandwich-card-game (R) 120 @16 h, aeschylus-tortoise (D) 80 @12 h (vs lincoln-hale 844 @16 h the day before). Today: napoleon-crowns-himself (R, Napoleon = best R character) and chrysippus-died-laughing (D, absurd-death angle like king-14-desserts). ElevenLabs CDN blocked again (403) → Kokoro.
