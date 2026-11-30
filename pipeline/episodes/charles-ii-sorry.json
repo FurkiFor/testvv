@@ -1,0 +1,121 @@
+{
+ "slug": "charles-ii-sorry",
+ "format": "v3-D",
+ "youtube": {
+  "title": "14 doctors 'cured' King Charles II. He apologized to THEM 💀 #shorts",
+  "caption": "King Charles II had 14 doctors. That was the problem 💀\n\nWorst 'cure' a doctor ever gave YOU? 👇\n\nParody · fictional chat. Based on history: after Charles II collapsed in February 1685, a team of up to 14 physicians bled him (16 ounces at first), shaved his head for hot irons and blisters, and gave him dozens of remedies including enemas, emetics, a bezoar stone and 'spirit of human skull'. He died on 6 February 1685. Macaulay reports he apologized to those around him for being 'a most unconscionable time dying'.\n\n#charlesii #darkhistory #medicalhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "charles ii",
+   "king charles ii death",
+   "history of medicine",
+   "weird medicine",
+   "dark history",
+   "stuart england",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1E1428",
+  "glow": "#B08AD8",
+  "footer": "👑 1685 · WHITEHALL",
+  "footerColor": "#B08AD8",
+  "stamp": "TREATED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "King Charles II 👑",
+  "label": "CHARLES II",
+  "portrait": "charles-ii.svg",
+  "face": "44 44 112 112",
+  "voice": "bm_daniel",
+  "speed": 1.12,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.06
+ },
+ "them": {
+  "name": "Royal Physician 🩺",
+  "label": "PHYSICIAN",
+  "portrait": "craik.svg",
+  "face": "44 50 112 112",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.06,
+  "status": "last seen preparing skull drops",
+  "subtitle": "+13 colleagues",
+  "about": "more is more 💊",
+  "aboutDate": "1685"
+ },
+ "notifications": [
+  "16 ounces should do it",
+  "skull drops ready"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "WHITEHALL · FEB 1685"
+  },
+  {
+   "k": "out",
+   "text": "why are there 14 DOCTORS in my bedroom 😳",
+   "say": "Why are there fourteen doctors in my bedroom?",
+   "time": "Mon 8:10 AM"
+  },
+  {
+   "k": "in",
+   "text": "u fainted. we drained 16 ounces of blood 🩸",
+   "say": "You fainted. We drained sixteen ounces of blood.",
+   "time": "Mon 8:12 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "and what's in THIS drink",
+   "say": "And what's in this drink?",
+   "time": "Wed 2:05 PM"
+  },
+  {
+   "k": "in",
+   "text": "ground-up human skull. doctor's orders 💀",
+   "say": "Ground-up human skull. Doctor's orders.",
+   "time": "Wed 2:06 PM",
+   "typing": 0.9
+  },
+  {
+   "k": "out",
+   "text": "sorry gentlemen. i've been an unconscionable time dying 😔",
+   "say": "Sorry, gentlemen. I've been an unconscionable time dying.",
+   "time": "Fri 6:58 AM"
+  },
+  {
+   "k": "in",
+   "text": "no rush sire. we still have 50 more cures 🙂",
+   "say": "No rush, sire. We still have fifty more cures.",
+   "time": "Fri 6:59 AM",
+   "typing": 1.1,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "14 DOCTORS · 58 DRUGS",
+  "bottom": "HE SAID SORRY TO THEM",
+  "chips": [
+   "Cures tried: 58 💊",
+   "Cures that worked: 0 ⚰️"
+  ],
+  "say": "He apologized to them."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

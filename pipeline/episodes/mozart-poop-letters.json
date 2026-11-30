@@ -1,0 +1,27 @@
+{
+ "slug": "mozart-poop-letters",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Mozart's poop jokes? His MOM started it 💩 #shorts",
+  "caption": "Mozart's letters were full of poop jokes. Guess who he got it from 💩\n\nWhat's the most embarrassing thing YOUR mom ever texted? 👇\n\nParody · fictional chat. Based on history: Mozart's letters to his father Leopold and his cousin Maria Anna Thekla are full of toilet humor. On 26 September 1777 his mother Anna Maria ended her own letter to Leopold with a rude rhyme of the same kind.\n\n#mozart #classicalmusic #historymemes #funnyhistory #history #shorts",
+  "tags": ["mozart", "mozart letters", "mozart funny", "classical music", "leopold mozart", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {"hookBg": "#22182A", "glow": "#D08AB0", "footer": "🎻 1777 · SALZBURG", "footerColor": "#D08AB0", "stamp": "BUSTED", "music": "ode"},
+ "hook": {"mode": "none"},
+ "you": {"name": "Dad 🎻", "label": "LEOPOLD", "portrait": "leopold.svg", "face": "52 58 96 96", "voice": "bm_george", "speed": 1.12, "el_voice": "fGIZlgPQ75MMlvQ6WxgY", "el_speed": 1.06},
+ "them": {"name": "Wolfgang 🎹", "label": "MOZART", "portrait": "mozart.svg", "face": "52 56 96 96", "voice": "am_puck", "speed": 1.15, "el_voice": "SOYHLrjzK2X1ezoPC6cr", "el_speed": 1.08,
+  "status": "last seen composing", "subtitle": "child prodigy (retired)", "about": "art is art 💩", "aboutDate": "1777"},
+ "notifications": ["it's called art", "ask mom"],
+ "chat": [
+  {"k": "chip", "text": "SALZBURG · 1777"},
+  {"k": "out", "text": "why does ur letter end in a POOP joke 💩", "say": "Why does your letter end in a poop joke?", "time": "9:12 AM"},
+  {"k": "in", "text": "it's called art, dad 🎻", "say": "It's called art, Dad.", "time": "9:13 AM", "typing": 0.6},
+  {"k": "out", "text": "ur a GENIUS. act like it", "say": "You're a genius. Act like it.", "time": "9:13 AM"},
+  {"k": "in", "text": "geniuses poop too 😌", "say": "Geniuses poop too.", "time": "9:14 AM", "typing": 0.7},
+  {"k": "out", "text": "where did u LEARN this", "say": "Where did you learn this?", "time": "9:14 AM"},
+  {"k": "in", "text": "ask mom. read the poem she sent u last week 💀", "say": "Ask Mom. Read the poem she sent you last week.", "time": "9:15 AM", "typing": 1.0, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {"top": "MOZART'S POOP JOKES", "bottom": "WERE A FAMILY RECIPE", "chips": ["Symphonies: 41 🎻", "Mom's poop poems: 1 💩"], "say": "His mom started it."},
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

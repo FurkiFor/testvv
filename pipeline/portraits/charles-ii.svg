@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Tired King Charles II with huge black curly wig, thin mustache and crown, apologetic look">
+<defs><radialGradient id="charles-ii-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#E6D2F0"/><stop offset="1" stop-color="#4A2A5E"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#charles-ii-bg)"/>
+<path d="M16 250 Q24 184 100 176 Q176 184 184 250Z" fill="#6A1E3A"/>
+<path d="M40 250 Q46 206 70 196 L100 214 L130 196 Q154 206 160 250Z" fill="#F4F0F6"/>
+<g fill="#222"><circle cx="60" cy="218" r="3"/><circle cx="80" cy="232" r="3"/><circle cx="120" cy="232" r="3"/><circle cx="140" cy="218" r="3"/></g>
+<path d="M82 184 Q100 206 118 184 L114 212 Q100 222 86 212Z" fill="#fff" stroke="#ddd"/>
+<g fill="#1A1414"><circle cx="58" cy="100" r="16"/><circle cx="52" cy="124" r="17"/><circle cx="54" cy="150" r="17"/><circle cx="60" cy="174" r="15"/><circle cx="142" cy="100" r="16"/><circle cx="148" cy="124" r="17"/><circle cx="146" cy="150" r="17"/><circle cx="140" cy="174" r="15"/><circle cx="72" cy="76" r="16"/><circle cx="100" cy="68" r="17"/><circle cx="128" cy="76" r="16"/></g>
+<rect x="89" y="148" width="22" height="30" fill="#C9966E"/>
+<ellipse cx="100" cy="118" rx="30" ry="38" fill="#D9A67E"/>
+<path d="M72 92 Q100 76 128 92 Q116 84 100 84 Q84 84 72 92Z" fill="#1A1414"/>
+<path d="M76 74 L82 50 L92 64 L100 44 L108 64 L118 50 L124 74Z" fill="#E8C35A" stroke="#A8862A" stroke-width="2"/>
+<rect x="76" y="70" width="48" height="8" rx="2" fill="#C9A23A"/>
+<circle cx="100" cy="56" r="3.5" fill="#C0283A"/>
+<path d="M76 104 Q86 98 95 102 M105 102 Q114 98 124 104" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M80 112 Q87 108 94 112" stroke="#2A1A14" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M106 112 Q113 108 120 112" stroke="#2A1A14" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M81 117 Q87 121 93 118 M107 118 Q113 121 119 117" stroke="#B07A58" stroke-width="2" fill="none"/>
+<path d="M99 114 Q93 128 100 130 Q105 130 105 127" stroke="#A87A58" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M88 136 Q94 133 100 136 Q106 133 112 136" stroke="#1A1414" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M90 143 Q100 139 110 143" stroke="#6A2A2A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M128 96 Q131 102 128 106 Q125 102 128 96Z" fill="#7AC0E8"/>
+</svg>
