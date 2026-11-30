@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 11.17,
-      "sizeMB": 8.41
+      "sizeMB": 8.41,
+      "post_id": "p_7TXzFI_vA3XW",
+      "publish_at": "2026-11-30T12:00:00+04:00"
     },
     {
       "file": "2026-11-30-2-gold-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 10.13,
-      "sizeMB": 6.66
+      "sizeMB": 6.66,
+      "post_id": "p_DvUTUgEUlKXe",
+      "publish_at": "2026-11-30T17:00:00+04:00"
     },
     {
       "file": "2026-11-30-3-metal-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 10.63,
-      "sizeMB": 13.86
+      "sizeMB": 13.86,
+      "post_id": "p_2-EfFs2IRKFL",
+      "publish_at": "2026-11-30T21:00:00+04:00"
     }
   ]
 }
