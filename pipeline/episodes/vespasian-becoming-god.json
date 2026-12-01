@@ -1,0 +1,134 @@
+{
+ "slug": "vespasian-becoming-god",
+ "format": "v3-D",
+ "youtube": {
+  "title": "Rome's emperor died of diarrhea. His last words were a JOKE 💀 #shorts",
+  "caption": "Emperor Vespasian roasted his own death 💀\n\nWhat would YOUR last words be? 👇\n\nParody · fictional chat. Based on history: Suetonius writes that in 79 AD Vespasian, dying of a sudden attack of diarrhea, joked 'Vae, puto deus fio' ('Oh dear, I think I'm becoming a god'), since Rome declared dead emperors gods. Insisting that 'an emperor ought to die standing', he died while struggling to get up, in the arms of those helping him.\n\n#vespasian #romanempire #ancientrome #lastwords #darkhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "vespasian",
+   "roman emperor",
+   "ancient rome",
+   "vespasian last words",
+   "famous last words",
+   "roman empire history",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16242E",
+  "glow": "#E8B923",
+  "footer": "🏛️ 79 AD · ITALY",
+  "footerColor": "#E8B923",
+  "stamp": "DEIFIED",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Imperial Doctor 🩺",
+  "label": "THE DOCTOR",
+  "portrait": "antistius.svg",
+  "face": "44 50 112 112",
+  "voice": "am_michael",
+  "speed": 1.14,
+  "el_voice": "2t3wubVNRseKNVjtlWx1",
+  "el_speed": 1.06
+ },
+ "them": {
+  "name": "Emperor Vespasian 🏛️",
+  "label": "VESPASIAN",
+  "portrait": "vespasian.svg",
+  "face": "50 60 100 100",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.06,
+  "status": "last seen becoming a god",
+  "subtitle": "Emperor of Rome",
+  "about": "pecunia non olet 💰",
+  "aboutDate": "79 AD"
+ },
+ "notifications": [
+  "i think i'm becoming a god",
+  "help me UP"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "AQUAE CUTILIAE · JUNE 79 AD"
+  },
+  {
+   "k": "out",
+   "text": "sire. bad news. the diarrhea is winning 😬",
+   "say": "Sire. Bad news. The diarrhea is winning.",
+   "time": "6:40 AM"
+  },
+  {
+   "k": "in",
+   "text": "ugh. i think i'm becoming a god 🙄",
+   "say": "Ugh. I think I'm becoming a god.",
+   "time": "6:41 AM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "u know that means ur DYING right",
+   "say": "You know that means you're dying, right?",
+   "time": "6:41 AM"
+  },
+  {
+   "k": "in",
+   "text": "yes. that's the joke. help me UP",
+   "say": "Yes. That's the joke. Help me up.",
+   "time": "6:42 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "sire u should NOT stand rn 😰",
+   "say": "Sire, you should not stand right now.",
+   "time": "6:42 AM"
+  },
+  {
+   "k": "in",
+   "text": "an emperor dies STANDING 💪",
+   "say": "An emperor dies standing.",
+   "time": "6:43 AM",
+   "typing": 0.9
+  },
+  {
+   "k": "out",
+   "text": "...sire? 👀",
+   "say": "Sire?",
+   "time": "6:45 AM"
+  },
+  {
+   "k": "out",
+   "text": "ok. new god just dropped. cause of death: diarrhea 🚽",
+   "say": "New god just dropped. Cause of death: diarrhea.",
+   "time": "6:46 AM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "BECAME A GOD",
+  "bottom": "DIED OF DIARRHEA",
+  "chips": [
+   "Last words: a joke 🏛️",
+   "Exit: standing 💪"
+  ],
+  "say": "Became a god. Died of diarrhea."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

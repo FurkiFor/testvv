@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Old Roman emperor Vespasian straining, with laurel wreath illustration">
+<defs><linearGradient id="vespasian-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FB7C9"/><stop offset="1" stop-color="#3E5F73"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#vespasian-bg)"/>
+<g fill="#fff" opacity=".16"><rect x="14" y="40" width="16" height="160"/><rect x="170" y="40" width="16" height="160"/></g>
+<path d="M20 250 Q26 182 100 174 Q174 182 180 250Z" fill="#F4F1EA"/>
+<path d="M36 250 Q58 192 124 182 L180 250Z" fill="#6A1E7A"/>
+<path d="M124 182 L180 250" stroke="#E8B923" stroke-width="5"/>
+<rect x="84" y="144" width="32" height="36" fill="#C98E66"/>
+<ellipse cx="100" cy="118" rx="38" ry="40" fill="#DDA27A"/>
+<path d="M66 140 Q100 168 134 140 Q128 160 100 162 Q72 160 66 140Z" fill="#C98E66"/>
+<ellipse cx="62" cy="120" rx="7" ry="10" fill="#C98E66"/><ellipse cx="138" cy="120" rx="7" ry="10" fill="#C98E66"/>
+<path d="M64 108 Q64 92 72 86 L74 104Z M136 108 Q136 92 128 86 L126 104Z" fill="#8C8C8C"/>
+<path d="M78 84 Q100 78 122 84" stroke="#C98E66" stroke-width="2" fill="none"/>
+<path d="M80 92 Q100 88 120 92" stroke="#C98E66" stroke-width="2" fill="none"/>
+<path d="M74 104 Q84 98 96 106" stroke="#5A5A5A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M104 106 Q116 98 126 104" stroke="#5A5A5A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M78 113 Q87 108 96 114" stroke="#1E120A" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M104 114 Q113 108 122 113" stroke="#1E120A" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M100 116 Q92 132 98 136 Q104 138 108 132" stroke="#A86E4A" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<path d="M84 148 Q100 140 116 148 Q100 152 84 148Z" fill="#7A3B2E"/>
+<path d="M86 147 L114 147" stroke="#fff" stroke-width="2"/>
+<path d="M70 124 Q74 132 72 138 M130 124 Q126 132 128 138" stroke="#B57A54" stroke-width="2" fill="none"/>
+<g fill="#4CAF50" stroke="#2E7D32" stroke-width="1.5">
+<ellipse cx="66" cy="96" rx="9" ry="4" transform="rotate(-55 66 96)"/><ellipse cx="72" cy="85" rx="9" ry="4" transform="rotate(-35 72 85)"/><ellipse cx="82" cy="78" rx="9" ry="4" transform="rotate(-18 82 78)"/><ellipse cx="94" cy="75" rx="9" ry="4" transform="rotate(-5 94 75)"/>
+<ellipse cx="134" cy="96" rx="9" ry="4" transform="rotate(55 134 96)"/><ellipse cx="128" cy="85" rx="9" ry="4" transform="rotate(35 128 85)"/><ellipse cx="118" cy="78" rx="9" ry="4" transform="rotate(18 118 78)"/><ellipse cx="106" cy="75" rx="9" ry="4" transform="rotate(5 106 75)"/></g>
+<path d="M146 96 q8 -6 10 4 q-6 2 -10 -4z" fill="#BDEBFF"/>
+<path d="M54 100 q-7 -5 -9 4 q5 2 9 -4z" fill="#BDEBFF"/>
+</svg>
