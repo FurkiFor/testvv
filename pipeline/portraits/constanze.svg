@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Annoyed Constanze Mozart in a 1780s dress, eyebrow raised, holding a receipt">
+<defs><linearGradient id="constanze-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9D3E0"/><stop offset="1" stop-color="#7A4A66"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#constanze-bg)"/>
+<path d="M18 250 Q26 186 100 178 Q174 186 182 250Z" fill="#5C7FA8"/>
+<path d="M64 186 Q100 214 136 186 L132 180 Q100 204 68 180Z" fill="#F6F1E8"/>
+<rect x="89" y="148" width="22" height="34" fill="#EBC4A4"/>
+<path d="M58 118 Q50 50 100 46 Q150 50 142 118 Q150 140 138 156 Q132 120 128 98 Q100 86 72 98 Q68 120 62 156 Q50 140 58 118Z" fill="#3A2418"/>
+<circle cx="100" cy="46" r="20" fill="#3A2418"/>
+<circle cx="72" cy="66" r="13" fill="#3A2418"/><circle cx="128" cy="66" r="13" fill="#3A2418"/>
+<path d="M84 34 Q100 22 116 34" stroke="#D9668F" stroke-width="6" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="116" rx="30" ry="37" fill="#F1CBAA"/>
+<path d="M72 98 Q86 82 100 88 Q114 82 128 98 Q114 92 100 96 Q86 92 72 98Z" fill="#3A2418"/>
+<path d="M76 104 L95 106" stroke="#3A2418" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M105 102 Q114 94 124 100" stroke="#3A2418" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="87" cy="115" rx="6" ry="3" fill="#fff"/><ellipse cx="113" cy="114" rx="6" ry="5" fill="#fff"/>
+<circle cx="89" cy="115" r="2.6" fill="#2A1A10"/><circle cx="115" cy="114" r="2.8" fill="#2A1A10"/>
+<path d="M80 112 L94 112.5" stroke="#D6A688" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M99 118 Q103 127 98 130" stroke="#C99A7C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M88 141 Q100 137 113 143" stroke="#A8434F" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="78" cy="128" rx="6" ry="3.4" fill="#F29C9C" opacity=".55"/><ellipse cx="122" cy="128" rx="6" ry="3.4" fill="#F29C9C" opacity=".55"/>
+<g transform="translate(148 196) rotate(-12)"><rect x="-16" y="-24" width="32" height="44" rx="2" fill="#FFFDF5" stroke="#B8AE9A" stroke-width="1.5"/><path d="M-10 -14 H10 M-10 -6 H6 M-10 2 H10" stroke="#8A8070" stroke-width="2"/><path d="M-10 12 H10" stroke="#C0392B" stroke-width="3"/></g>
+<ellipse cx="136" cy="214" rx="12" ry="9" fill="#F1CBAA"/>
+</svg>

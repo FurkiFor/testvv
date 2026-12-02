@@ -1,0 +1,136 @@
+{
+ "slug": "washington-three-days",
+ "format": "v3-D",
+ "youtube": {
+  "title": "George Washington was scared of being buried ALIVE 💀 #shorts",
+  "caption": "George Washington's last request: wait 3 days before burying me 💀\n\nWould YOU have tried the lamb plan? 👇\n\nParody · fictional chat. Based on history: on 14 December 1799, his secretary Tobias Lear wrote down Washington's instruction: 'Have me decently buried; and do not let my body be put into the vault in less than three days after I am dead.' His last words were 'Tis well.' Dr. William Thornton arrived after he died and, by his own account, proposed thawing the body, warming it, opening the windpipe and transfusing blood 'from a lamb.' The idea was not taken up.\n\n#georgewashington #darkhistory #americanhistory #mountvernon #historymemes #funnyhistory #history #shorts",
+  "tags": [
+   "george washington",
+   "how did george washington die",
+   "george washington death",
+   "mount vernon",
+   "buried alive",
+   "american history",
+   "weird history",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16222E",
+  "glow": "#C9A24A",
+  "footer": "🕯️ 1799 · MOUNT VERNON",
+  "footerColor": "#C9A24A",
+  "stamp": "DENIED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Tobias Lear ✒️",
+  "label": "TOBIAS LEAR",
+  "portrait": "lear.svg",
+  "face": "52 56 96 96",
+  "voice": "am_eric",
+  "speed": 1.14,
+  "el_voice": "2t3wubVNRseKNVjtlWx1",
+  "el_speed": 1.06
+ },
+ "them": {
+  "name": "General Washington 🇺🇸",
+  "label": "WASHINGTON",
+  "portrait": "washington.svg",
+  "face": "42 44 116 116",
+  "voice": "am_adam",
+  "speed": 1.12,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.08,
+  "status": "last seen 'tis well",
+  "subtitle": "1st President (retired)",
+  "about": "do not bury me early 🕯️",
+  "aboutDate": "1799"
+ },
+ "notifications": [
+  "3 DAYS. promise 😐",
+  "'tis well 👍"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "MOUNT VERNON · 14 DEC 1799"
+  },
+  {
+   "k": "in",
+   "text": "don't put me in the vault for 3 DAYS. promise 😐",
+   "say": "Don't put me in the vault for three days. Promise.",
+   "time": "10:02 PM"
+  },
+  {
+   "k": "out",
+   "text": "...why 3 days sir",
+   "say": "Why three days, sir?",
+   "time": "10:03 PM"
+  },
+  {
+   "k": "in",
+   "text": "in case i'm not done yet",
+   "say": "In case I'm not done yet.",
+   "time": "10:04 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "understood sir",
+   "say": "Understood, sir.",
+   "time": "10:05 PM"
+  },
+  {
+   "k": "in",
+   "text": "'tis well 👍",
+   "say": "'Tis well.",
+   "el_say": "[sighs] 'Tis well.",
+   "time": "10:06 PM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "sir? 😶",
+   "say": "Sir?",
+   "el_say": "[whispers] Sir?",
+   "time": "11:20 PM"
+  },
+  {
+   "k": "out",
+   "text": "ok good news. a doctor says he can bring u back",
+   "say": "Okay, good news. A doctor says he can bring you back.",
+   "time": "11:40 PM"
+  },
+  {
+   "k": "out",
+   "text": "bad news. he needs a LAMB 🐑",
+   "say": "Bad news. He needs a lamb.",
+   "time": "11:41 PM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "WASHINGTON'S DOCTOR",
+  "bottom": "WANTED LAMB BLOOD 🐑",
+  "chips": [
+   "Days he asked to wait: 3 ⏳",
+   "Lambs used: 0 🐑"
+  ],
+  "say": "Nobody went with the lamb plan."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

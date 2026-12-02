@@ -1,0 +1,125 @@
+{
+ "slug": "mozart-starling-leak",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Mozart's pet bird REMIXED his concerto 🐦 #shorts",
+  "caption": "Mozart bought a bird that already knew his newest song 🐦\n\nWhat's the dumbest thing YOU ever spent money on? 👇\n\nParody · fictional chat. Based on history: on 27 May 1784 Mozart noted in his expense book that he bought a starling for 34 kreuzer. He wrote down the tune it sang: the theme from the finale of his Piano Concerto No. 17 (K. 453), finished only weeks earlier, but with one note changed (G sharp instead of G). Next to it he wrote 'Das war schön!' ('That was beautiful!'). When the bird died in 1787, Mozart gave it a funeral and wrote it a poem.\n\n#mozart #wolfgangamadeusmozart #classicalmusic #weirdhistory #historymemes #funnyhistory #history #shorts",
+  "tags": [
+   "mozart",
+   "mozart starling",
+   "wolfgang amadeus mozart",
+   "mozart pet bird",
+   "music history",
+   "weird history",
+   "classical music",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#22182A",
+  "glow": "#D08AB0",
+  "footer": "🐦 1784 · VIENNA",
+  "footerColor": "#D08AB0",
+  "stamp": "LEAKED",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Constanze 💍",
+  "label": "CONSTANZE",
+  "portrait": "constanze.svg",
+  "face": "52 60 96 96",
+  "voice": "af_bella",
+  "speed": 1.12,
+  "el_voice": "FGY2WhTYpPnrIDTdsKH5",
+  "el_speed": 1.06
+ },
+ "them": {
+  "name": "Wolfgang 🎹",
+  "label": "MOZART",
+  "portrait": "mozart.svg",
+  "face": "52 56 96 96",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.08,
+  "status": "last seen at the pet shop",
+  "subtitle": "composer · bird dad",
+  "about": "das war schön 🐦",
+  "aboutDate": "1784"
+ },
+ "notifications": [
+  "he leaked it 😤",
+  "it's better 😭"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "VIENNA · 27 MAY 1784"
+  },
+  {
+   "k": "out",
+   "text": "u spent 34 kreuzer on a BIRD?? 🐦",
+   "say": "You spent thirty-four kreuzer on a bird?",
+   "el_say": "[shouting] You spent thirty-four kreuzer on a BIRD?",
+   "time": "4:02 PM"
+  },
+  {
+   "k": "in",
+   "text": "he sings my new concerto 😌",
+   "say": "He sings my new concerto.",
+   "time": "4:03 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "it's not even OUT yet",
+   "say": "It's not even out yet.",
+   "time": "4:03 PM"
+  },
+  {
+   "k": "in",
+   "text": "exactly. he LEAKED it 😤",
+   "say": "Exactly. He leaked it.",
+   "time": "4:04 PM",
+   "typing": 0.7,
+   "sfx": "scratch"
+  },
+  {
+   "k": "out",
+   "text": "so take him back",
+   "say": "So take him back.",
+   "time": "4:04 PM"
+  },
+  {
+   "k": "in",
+   "text": "no. he changed one note and honestly? it's better 😭",
+   "say": "No. He changed one note and honestly? It's better.",
+   "el_say": "No. He changed one note and honestly? [sighs] It's better.",
+   "time": "4:05 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "MOZART GOT REMIXED",
+  "bottom": "BY A 34-KREUZER BIRD",
+  "chips": [
+   "Concertos: 27 🎹",
+   "Mozart's review: beautiful 🐦"
+  ],
+  "say": "Mozart wrote: that was beautiful."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
