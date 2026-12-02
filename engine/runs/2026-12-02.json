@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 8.03,
-      "sizeMB": 2.71
+      "sizeMB": 2.71,
+      "post_id": "p_A4W5wjSXS2Yb",
+      "publish_at": "2026-12-02T12:00:00+04:00"
     },
     {
       "file": "2026-12-02-2-stone-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 10.17,
-      "sizeMB": 8.29
+      "sizeMB": 8.29,
+      "post_id": "p__4h1w5OOZqfk",
+      "publish_at": "2026-12-02T17:00:00+04:00"
     },
     {
       "file": "2026-12-02-3-marble-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 10.23,
-      "sizeMB": 13.34
+      "sizeMB": 13.34,
+      "post_id": "p_J2SFjIXeAiDz",
+      "publish_at": "2026-12-02T21:00:00+04:00"
     }
   ]
 }
