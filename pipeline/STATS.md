@@ -2,7 +2,7 @@
 
 Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly `get_youtube_stats` (same public counts, 0 credits) while the Kervly token works. Updated every run. Dates = publish date (Dubai).
 
-## Summary (snapshot 2026-12-02 ~08:50 Dubai, Kervly get_youtube_stats; v1 and pre-7 Nov rows unchanged)
+## Summary (snapshot 2026-12-03 ~08:50 Dubai, Kervly get_youtube_stats; v1 and pre-7 Nov rows unchanged)
 
 | Group | n | avg views | median views | avg likes | comments | 48h-matured n | median (48h-matured) |
 |---|---|---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly 
 | v2-B (cold open) | 35 | 272 | 144 | 1.5 | 5 | 35 | 144 |
 | v2-B Kokoro | 20 | 234 | 125.5 | 1.1 | 4 | 20 | 125.5 |
 | v2-B ElevenLabs | 15 | 323 | 200 | 2.2 | 1 | 15 | 200 |
-| v3-R (relatable) | 22 | 401 | 191.5 | 2.1 | 0 | 20 | 179.5 |
-| v3-D (dark) | 17 | 284 | 162 | 1.9 | 0 | 15 | 204 |
+| v3-R (relatable) | 23 | 387 | 183 | 2.0 | 0 | 21 | 183 |
+| v3-D (dark) | 18 | 272 | 144.5 | 1.8 | 0 | 16 | 183 |
 
 (v1 counts unchanged from the last snapshot; vidIQ's recent-uploads list stops at 20 Oct.)
 
@@ -22,6 +22,7 @@ v3 rule (12 Nov): once v3-R and v3-D each have ≥ 6 videos past 48 h, the style
 Decision rule: once ≥ 6 v2 videos have 48 h of data, compare A vs B; if one reaches 2× the other's median views, use it for both slots. If the v2 median does not beat the v1 median (79), cut to 12–18 s and 4–6 messages.
 
 Decisions:
+- 2026-12-03: token OK (0 error posts). **Matured medians: v3-R 183 (n=21), v3-D 183 (n=16), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.00× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles beat the 167 benchmark by only ~10 %; the channel is flat (6 subs, 26.1k views).** Yesterday: mozart-starling-leak (R) only 3 views @16 h (Shorts feed did not pick it up; worst R start ever), washington-three-days (D) 44 @12 h. beethoven-napoleon-unfollow 250 @40 h, vespasian 81 @36 h, mozart-poop-letters 675. Today: franklin-fart-paper (R, 17.8 s, Franklin's real fart-perfume science paper → "newton's worth a FART-HING") 17:00 and lully-baton-foot (D, 21.9 s, dark bank #16: stabbed his foot with his conducting staff, refused amputation → "then i'll die with BOTH feet") 21:00. Voice: Kokoro (elevenlabsusercontent.com 403 at root, storage.googleapis.com 200, but ElevenLabs test take failed again: 'subscription has a failed or incomplete payment'); upload.wikimedia.org 000. vidIQ: 0 credits (SEO by hand), balance 1665.
 - 2026-12-02: token OK (0 error posts). **Matured medians: v3-D 204 (n=15), v3-R 179.5 (n=20), v2-B 144 (n=35, 12 Nov benchmark 167). D/R = 1.14× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles still beat the 167 benchmark, by only ~7–22 %.** Yesterday: beethoven-napoleon-unfollow (R) 200 @15 h (good start, Beethoven/Napoleon names hold), vespasian-becoming-god (D) 78 @11 h (weak — 4th 'last words / death scene' D in a row under 130: charles-ii 44 @35 h, william-coffin 33 @59 h). Mozart-poop-letters 638 @39 h. Today: mozart-starling-leak (R, 17.0 s) 17:00, washington-three-days (D, 19.8 s, burial fear + Thornton's lamb-blood revival plan) 21:00. Voice: Kokoro (elevenlabsusercontent.com now reachable — GCS answers 403 at the root, tunnel OK — but ElevenLabs generation fails: 'subscription has a failed or incomplete payment'; 1 test take, 0 credits charged per status). upload.wikimedia.org still 000. vidIQ 1685 credits. Channel 6 subs, 25.7k views.
 - 2026-12-01: token OK (0 error posts). **Matured medians: v3-D 205 (n=14), v3-R 183 (n=19), v2-B 144 (n=35, 12 Nov benchmark 167). D/R = 1.12× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles beat the 167 benchmark, but only by ~10–20 %.** Yesterday: mozart-poop-letters (R) 576 @15 h (Mozart 2/2 hits: 816, 576), charles-ii-sorry (D) 29 @11 h (weak). The last 3 Ds are weak (william-coffin-fit 26 @35 h, charles-ii 29, aeschylus 127) while the last 3 non-Mozart Rs were also weak (napoleon-ex-queen 108, elizabeth 67, peter 98) → outside the winning names (Napoleon, Mozart, Beethoven, Lincoln, Washington, Henry VIII) both styles hover ~100. Today: beethoven-napoleon-unfollow (R, 16.5 s, Eroica dedication scratched out → "memory?? i'm not DEAD" → "to me u are 💀") at 17:00 and vespasian-becoming-god (D, 24.3 s, dark bank #19: dying of diarrhea, "i think i'm becoming a god" → "new god just dropped. cause of death: diarrhea") at 21:00. Voice: Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org 000). vidIQ: 0 credits (SEO by hand). Channel 6 subs, 25.0k views.
 - 2026-11-30: token OK (0 error posts). **Matured medians: v3-R 228 (n=17), v3-D 205 (n=14), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.11× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles beat the 167 benchmark.** Yesterday: peter-beard-subscription (R) 75 @15 h; **william-coffin-fit (D) only 1 view @11 h** (public, is_short, but the Shorts feed did not pick it up; gross-funeral topic may be limited — watch it). Last 3 days' R starts are weak (101 / 56 / 75). Today: mozart-poop-letters (R, 17.6 s, dad finds the poop jokes → "ask mom. read the poem she sent u last week") at 17:00 and charles-ii-sorry (D, 24.2 s, dark bank #12: 14 doctors, skull drops → "sorry gentlemen. i've been an unconscionable time dying" → "no rush sire. we still have 50 more cures") at 21:00. Voice: Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org 000). vidIQ: 0 credits (SEO by hand). Channel 6 subs, 24.9k views.
