@@ -1,0 +1,74 @@
+{
+ "slug": "lully-baton-foot",
+ "format": "v3-D",
+ "youtube": {
+  "title": "Louis XIV's composer stabbed his own foot. It killed him 💀 #shorts",
+  "caption": "Jean-Baptiste Lully, Louis XIV's star composer, was killed by his own conducting staff 💀\n\nAmputate or dance? What would YOU pick? 👇\n\nParody · fictional chat. Based on history: in 1687 Lully was conducting his Te Deum, written to celebrate Louis XIV's recovery from surgery, beating time with a long, heavy staff instead of a baton. He struck his own foot, the wound turned gangrenous, and he refused amputation (a court dancer as well as a composer, he is said to have wanted to keep dancing). He died in Paris on 22 March 1687.\n\n#lully #louisxiv #darkhistory #baroque #classicalmusic #historymemes #funnyhistory #shorts",
+  "tags": [
+   "jean baptiste lully",
+   "lully",
+   "lully death",
+   "louis xiv",
+   "baroque composer",
+   "conducting staff",
+   "weird deaths in history",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1A2236",
+  "glow": "#E8C35A",
+  "footer": "🎼 1687 · PARIS",
+  "footerColor": "#E8C35A",
+  "stamp": "DENIED",
+  "music": "cancan"
+ },
+ "hook": {"mode": "none"},
+ "you": {
+  "name": "Lully 🎼",
+  "label": "LULLY",
+  "portrait": "lully.svg",
+  "face": "40 46 120 120",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.06
+ },
+ "them": {
+  "name": "Royal Doctor ⚕️",
+  "label": "ROYAL DOCTOR",
+  "portrait": "apothecary.svg",
+  "face": "46 52 108 108",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.06,
+  "status": "last seen sharpening the saw",
+  "subtitle": "Physician to the court of Louis XIV",
+  "about": "it's coming off 🪚",
+  "aboutDate": "1687"
+ },
+ "notifications": ["it's coming off 🪚", "monsieur. u will DIE"],
+ "chat": [
+  {"k": "chip", "text": "PARIS · 1687"},
+  {"k": "out", "text": "doc. i stabbed my own foot with my baton 🦶", "say": "Doc. I stabbed my own foot with my baton.", "time": "8:40 PM"},
+  {"k": "in", "text": "...how", "say": "How.", "time": "8:41 PM", "typing": 0.8},
+  {"k": "out", "text": "it's a GIANT stick. i was conducting the king's get-well song 👑", "say": "It's a giant stick. I was conducting the king's get well song.", "time": "8:41 PM"},
+  {"k": "in", "text": "king's fine. ur foot has gangrene. it's coming off 🪚", "say": "King's fine. Your foot has gangrene. It's coming off.", "time": "8:43 PM", "typing": 0.9},
+  {"k": "out", "text": "absolutely not. i'm a DANCER 💃", "say": "Absolutely not. I'm a dancer.", "time": "8:43 PM"},
+  {"k": "in", "text": "monsieur. u will DIE", "say": "Monsieur. You will die.", "time": "8:44 PM", "typing": 1.0},
+  {"k": "out", "text": "then i'll die with BOTH feet 😌", "say": "Then I'll die with both feet.", "el_say": "[sighs] Then I'll die with both feet.", "time": "8:44 PM", "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "THE KING RECOVERED",
+  "bottom": "THE CONDUCTOR DIDN'T 💀",
+  "chips": ["Killed by: own baton 🎼", "Feet kept: 2 🦶"],
+  "say": "The king got better. Lully did not."
+ },
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

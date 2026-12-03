@@ -1,0 +1,115 @@
+{
+ "slug": "franklin-fart-paper",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Ben Franklin wrote a science paper about FARTS 💨 #shorts",
+  "caption": "Benjamin Franklin really wrote a science paper about farts 💨\n\nWhat would YOU have replied to Ben? 👇\n\nParody · fictional chat. Based on history: around 1780–81, while living in Passy near Paris, Franklin wrote a mock letter to the Royal Academy of Brussels proposing a prize for 'some Drug' mixed into food that would make passing wind 'agreable as Perfumes.' He compared it with the discoveries of Aristotle, Descartes and Newton and concluded those were 'scarcely worth a FART-HING.' He privately printed copies on his own press in Passy and shared them with friends; he never actually sent it to the Academy.\n\n#benjaminfranklin #benfranklin #foundingfathers #americanhistory #historymemes #funnyhistory #history #shorts",
+  "tags": [
+   "benjamin franklin",
+   "ben franklin",
+   "fart proudly",
+   "ben franklin fart letter",
+   "founding fathers",
+   "john adams",
+   "american history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1B2A3A",
+  "glow": "#E2B33C",
+  "footer": "🖨️ 1781 · PASSY",
+  "footerColor": "#E2B33C",
+  "stamp": "PRINTED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "John Adams",
+  "label": "JOHN ADAMS",
+  "portrait": "adams.svg",
+  "face": "38 44 124 124",
+  "voice": "am_michael",
+  "speed": 1.22,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.06
+ },
+ "them": {
+  "name": "Ben Franklin ⚡",
+  "label": "BEN FRANKLIN",
+  "portrait": "franklin.svg",
+  "face": "40 46 120 120",
+  "voice": "bm_george",
+  "speed": 1.2,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.06,
+  "status": "last seen at his printing press",
+  "subtitle": "Scientist · Diplomat · Menace",
+  "about": "early to bed, early to rise 💨",
+  "aboutDate": "1781"
+ },
+ "notifications": [
+  "how to make farts smell like perfume 🌹",
+  "worth a FART-HING 💀"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PASSY, FRANCE · 1781"
+  },
+  {
+   "k": "out",
+   "text": "the academy wants a BIG science idea 🧪",
+   "say": "Academy wants a big science idea.",
+   "time": "9:12 AM"
+  },
+  {
+   "k": "in",
+   "text": "how to make farts smell like perfume 🌹",
+   "say": "How to make farts smell like perfume.",
+   "time": "9:13 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "BEN. u tamed LIGHTNING ⚡",
+   "say": "Ben. You tamed lightning.",
+   "time": "9:13 AM"
+  },
+  {
+   "k": "in",
+   "text": "lightning hits SOME people. farts hit EVERYONE 💨",
+   "say": "Lightning hits some people. Farts hit everyone.",
+   "time": "9:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "already printed it. newton's worth a FART-HING 💀",
+   "say": "Already printed it. Newton is worth a fart-thing.",
+   "time": "9:15 AM",
+   "typing": 0.6,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "THIS PAPER IS REAL",
+  "bottom": "HE PRINTED IT HIMSELF",
+  "chips": [
+   "Lightning rods: 1 ⚡",
+   "Fart papers: also 1 💨"
+  ],
+  "say": "Real paper. He printed it."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.25,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
