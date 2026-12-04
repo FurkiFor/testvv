@@ -42,10 +42,11 @@
 > 2026-12-01: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" (019-notron denendi, başarısız, kredi düşmedi; 020/021 denenmedi). elevenlabsusercontent.com tüneli açık; Kervly/YouTube bağlı, takvim boş, hata yok. 16. gün üst üste yayın yok — ElevenLabs faturası ödenmeli; 019–021 senaryoları hazır bekliyor.
 > 2026-12-02: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" (019-notron denendi, başarısız, kredi düşmedi; 020/021 denenmedi). elevenlabsusercontent.com tüneli açık; Kervly/YouTube bağlı, takvim boş, hata yok. 17. gün üst üste yayın yok — ElevenLabs faturası ödenmeli; 019–021 senaryoları hazır bekliyor.
 > 2026-12-03: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" (019-notron denendi, başarısız, kredi düşmedi; 020/021 denenmedi). elevenlabsusercontent.com tüneli açık; ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor. Kervly/YouTube bağlı, takvim boş, hata yok. 18. gün üst üste yayın yok — ElevenLabs faturası ödenmeli; 019–021 senaryoları hazır bekliyor.
+> 2026-12-04: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" (019-notron denendi, başarısız, kredi düşmedi; 020/021 denenmedi). elevenlabsusercontent.com tüneli açık; Kervly/YouTube bağlı, takvim boş, hata yok. 19. gün üst üste yayın yok — ElevenLabs faturası ödenmeli; 019–021 senaryoları hazır bekliyor.
 
 ## Performans
 
-Son güncelleme: 2026-12-03 09:27 (İstanbul). 016–018 ~2 günlük, ortalamalara dahil edilmedi.
+Son güncelleme: 2026-12-04 09:25 (İstanbul). 016–018 ~2 günlük, ortalamalara dahil edilmedi.
 
 | id | kategori | hook tipi | izlenme | beğeni | yorum |
 |---|---|---|---|---|---|
@@ -68,6 +69,7 @@ Son güncelleme: 2026-12-03 09:27 (İstanbul). 016–018 ~2 günlük, ortalamala
 | 017-fatih | tarih | çelişki + kimliği gizli | 1.151 | 2 | 0 |
 | 018-iss | uzay | paradoks / imkânsız sahne | 1.252 | 8 | 0 |
 
+- 04.12: kanal 2.440 abone, 17.359 toplam izlenme — +1/gün, büyüme durdu (kesintinin 19. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
 - 03.12: kanal 2.440 abone, 17.358 toplam izlenme — +4/gün, büyüme durdu (kesintinin 18. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
 - 02.12: kanal 2.440 abone, 17.354 toplam izlenme — +0/gün, büyüme durdu (kesintinin 17. günü); en çok izlenen 002-venus 1.332, 010-nintendo 1.278, 018-iss 1.247.
 - 01.12: kanal 2.440 abone, 17.354 toplam izlenme — +0/gün, büyüme durdu (kesintinin 16. günü); en çok izlenen 002-venus 1.332, 010-nintendo 1.274, 018-iss 1.247.
