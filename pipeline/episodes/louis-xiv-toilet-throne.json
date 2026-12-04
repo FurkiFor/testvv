@@ -1,0 +1,122 @@
+{
+ "slug": "louis-xiv-toilet-throne",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Louis XIV's guests used the STAIRS as a toilet 💀 #shorts",
+  "caption": "Louis XIV built Versailles, the fanciest palace in Europe. Finding a bathroom there? Good luck 💀\n\nWould YOU have moved into Versailles? Yes or no 👇\n\nParody · fictional chat. Based on history: the Palace of Versailles housed thousands of courtiers and servants but had very few toilets, and visitors' accounts describe people relieving themselves in corridors, stairwells and courtyards. Louis XIV himself was known to receive visitors while seated on his chaise percée, a padded close stool.\n\n#louisxiv #versailles #palaceofversailles #frenchhistory #weirdhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "louis xiv",
+   "versailles",
+   "palace of versailles",
+   "versailles no toilets",
+   "sun king",
+   "french history",
+   "weird history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1E10",
+  "glow": "#E8A93A",
+  "footer": "☀️ 1680s · VERSAILLES",
+  "footerColor": "#E8A93A",
+  "stamp": "FLUSHED",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "The Duke 😰",
+  "label": "THE DUKE",
+  "portrait": "segur.svg",
+  "face": "44 50 112 112",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Louis XIV ☀️",
+  "label": "LOUIS XIV",
+  "portrait": "louis-xiv.svg",
+  "face": "38 30 124 124",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.06,
+  "status": "last seen on the throne 🚽",
+  "subtitle": "King of France · the Sun King",
+  "about": "l'état c'est moi 😌",
+  "aboutDate": "1682"
+ },
+ "notifications": [
+  "pick a corner. everyone does 🤷",
+  "the stairs are popular too 😌"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "VERSAILLES · 1680s"
+  },
+  {
+   "k": "out",
+   "text": "bro. where's the BATHROOM 😰",
+   "say": "Bro. Where's the bathroom?",
+   "time": "9:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "pick a corner. everyone does 🤷",
+   "say": "Pick a corner. Everyone does.",
+   "time": "9:13 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "IN THE PALACE??",
+   "say": "In the palace?!",
+   "time": "9:13 PM"
+  },
+  {
+   "k": "in",
+   "text": "the stairs are popular too 😌",
+   "say": "The stairs are popular too.",
+   "time": "9:14 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "ur the KING 🤢",
+   "say": "You're the king!",
+   "time": "9:14 PM"
+  },
+  {
+   "k": "in",
+   "text": "relax. i'm texting u from my toilet throne 👑",
+   "say": "Relax. I'm texting you from my toilet throne.",
+   "time": "9:15 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE REALLY DID",
+  "bottom": "TAKE MEETINGS ON IT 🚽",
+  "chips": [
+   "Palace: GORGEOUS ✨",
+   "Stairwells: NOT 🤢"
+  ],
+  "say": "He really did take meetings on it."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

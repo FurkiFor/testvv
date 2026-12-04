@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Panicked 16th-century German mayor with a black flat cap, brown beard and a heavy gold chain of office, music notes flying behind him">
+<defs><linearGradient id="mayor-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E8A7A"/><stop offset="1" stop-color="#173A34"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#mayor-bg)"/>
+<g fill="#F2E6B8" opacity=".55"><path d="M26 46 v-22 l14 -4 v20 a5 4 0 1 1 -2 -2 v-14 l-10 3 v18 a5 4 0 1 1 -2 1Z"/><path d="M160 60 v-20 a5 4 0 1 1 -2 -2 M160 40 l10 6"/><circle cx="156" cy="62" r="5"/><path d="M160 62 V38 l10 6" stroke="#F2E6B8" stroke-width="3" fill="none"/><circle cx="34" cy="200" r="4"/><path d="M38 200 V182" stroke="#F2E6B8" stroke-width="3"/></g>
+<path d="M14 250 Q22 182 100 174 Q178 182 186 250Z" fill="#3A2418"/>
+<path d="M40 250 Q44 196 70 188 L100 200 L130 188 Q156 196 160 250Z" fill="#8A1E22"/>
+<path d="M56 196 Q100 246 144 196" stroke="#E8C35A" stroke-width="7" fill="none" stroke-dasharray="7 4"/>
+<circle cx="100" cy="226" r="11" fill="#E8C35A" stroke="#A8862A" stroke-width="3"/>
+<rect x="89" y="146" width="22" height="30" fill="#D8A57A"/>
+<ellipse cx="100" cy="116" rx="30" ry="38" fill="#E8B88E"/>
+<path d="M72 128 Q74 168 100 172 Q126 168 128 128 Q118 146 100 146 Q82 146 72 128Z" fill="#6A4128"/>
+<path d="M86 140 Q100 134 114 140" stroke="#6A4128" stroke-width="6" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="146" rx="8" ry="9" fill="#5A1A1A"/>
+<ellipse cx="100" cy="81" rx="50" ry="12" fill="#151515"/>
+<path d="M66 82 Q70 58 100 56 Q130 58 134 82Z" fill="#151515"/>
+<circle cx="86" cy="110" r="8" fill="#fff"/><circle cx="114" cy="110" r="8" fill="#fff"/>
+<circle cx="87" cy="111" r="3.5" fill="#222"/><circle cx="113" cy="111" r="3.5" fill="#222"/>
+<path d="M76 96 Q86 90 94 96 M106 96 Q114 90 124 96" stroke="#4A2A18" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M99 112 Q94 126 100 128 Q105 128 105 125" stroke="#B07E58" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M128 96 Q133 104 128 110 Q123 104 128 96Z" fill="#7AC0E8"/>
+</svg>

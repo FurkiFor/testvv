@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Louis XIV the Sun King with a towering black curly wig, ermine and blue fleur-de-lis cloak, smug half-closed eyes, golden sun rays behind">
+<defs><radialGradient id="louis14-bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#FFE9A0"/><stop offset=".55" stop-color="#E8A93A"/><stop offset="1" stop-color="#7A3E12"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#louis14-bg)"/>
+<g stroke="#FFF3C4" stroke-width="6" opacity=".45" stroke-linecap="round"><line x1="100" y1="110" x2="10" y2="20"/><line x1="100" y1="110" x2="100" y2="0"/><line x1="100" y1="110" x2="190" y2="20"/><line x1="100" y1="110" x2="0" y2="110"/><line x1="100" y1="110" x2="200" y2="110"/></g>
+<path d="M12 250 Q20 182 100 174 Q180 182 188 250Z" fill="#1F3A8C"/>
+<g fill="#F2C94C"><path d="M40 222 l4 -8 4 8 -4 4Z"/><path d="M160 222 l4 -8 4 8 -4 4Z"/><path d="M60 240 l4 -8 4 8 -4 4Z"/><path d="M136 240 l4 -8 4 8 -4 4Z"/></g>
+<path d="M62 250 Q66 204 82 194 L100 212 L118 194 Q134 204 138 250Z" fill="#F7F3EA"/>
+<g fill="#222"><circle cx="78" cy="214" r="2.5"/><circle cx="122" cy="214" r="2.5"/><circle cx="100" cy="236" r="2.5"/><circle cx="84" cy="236" r="2.5"/><circle cx="116" cy="236" r="2.5"/></g>
+<path d="M84 186 Q100 208 116 186 L112 210 Q100 220 88 210Z" fill="#fff" stroke="#ddd"/>
+<g fill="#1E1410"><circle cx="56" cy="96" r="18"/><circle cx="48" cy="122" r="19"/><circle cx="48" cy="150" r="19"/><circle cx="52" cy="178" r="17"/><circle cx="144" cy="96" r="18"/><circle cx="152" cy="122" r="19"/><circle cx="152" cy="150" r="19"/><circle cx="148" cy="178" r="17"/><circle cx="66" cy="66" r="19"/><circle cx="86" cy="48" r="20"/><circle cx="114" cy="48" r="20"/><circle cx="134" cy="66" r="19"/><circle cx="100" cy="40" r="18"/></g>
+<g fill="#3A2A22"><circle cx="60" cy="110" r="6"/><circle cx="140" cy="110" r="6"/><circle cx="100" cy="36" r="6"/><circle cx="52" cy="160" r="6"/><circle cx="148" cy="160" r="6"/><circle cx="80" cy="50" r="5"/><circle cx="120" cy="50" r="5"/></g>
+<rect x="89" y="148" width="22" height="30" fill="#D8A57A"/>
+<ellipse cx="100" cy="116" rx="30" ry="38" fill="#EDC09A"/>
+<path d="M70 90 Q100 72 130 90 Q116 82 100 82 Q84 82 70 90Z" fill="#1E1410"/>
+<path d="M78 100 Q87 96 95 101 M105 101 Q113 96 122 100" stroke="#2A1A14" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M80 113 Q87 108 94 113" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M106 113 Q113 108 120 113" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M80 111 L94 111 M106 111 L120 111" stroke="#2A1A14" stroke-width="1.5"/>
+<path d="M99 112 Q92 128 100 131 Q106 131 106 127" stroke="#B07E58" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M88 136 Q92 134 100 136 Q108 134 112 136" stroke="#3A1A14" stroke-width="2" fill="none"/>
+<path d="M86 141 Q102 150 116 138" stroke="#7A2A2A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="80" cy="128" rx="7" ry="4" fill="#E89A8A" opacity=".6"/><ellipse cx="120" cy="128" rx="7" ry="4" fill="#E89A8A" opacity=".6"/>
+</svg>

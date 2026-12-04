@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Smug 16th-century physician in a red robe and red square cap, grey beard, holding up a glass urine flask with a confident smile">
+<defs><radialGradient id="physician-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#F4E7C8"/><stop offset="1" stop-color="#6A4A8A"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#physician-bg)"/>
+<path d="M14 250 Q22 182 100 174 Q178 182 186 250Z" fill="#A3262A"/>
+<path d="M70 250 L82 190 L100 204 L118 190 L130 250Z" fill="#6E1418"/>
+<path d="M36 200 Q60 186 80 196" stroke="#E8DCC0" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M164 200 Q140 186 120 196" stroke="#E8DCC0" stroke-width="10" fill="none" stroke-linecap="round"/>
+<rect x="89" y="146" width="22" height="30" fill="#D8A57A"/>
+<ellipse cx="100" cy="116" rx="30" ry="38" fill="#EDC09A"/>
+<path d="M74 132 Q76 170 100 176 Q124 170 126 132 Q116 150 100 150 Q84 150 74 132Z" fill="#B8B4AC"/>
+<path d="M86 141 Q100 136 114 141" stroke="#B8B4AC" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M88 146 Q100 154 112 146" stroke="#7A2A2A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M68 88 L72 62 Q100 50 128 62 L132 88 Q100 80 68 88Z" fill="#B3262A"/>
+<path d="M68 88 Q100 80 132 88 L132 94 Q100 86 68 94Z" fill="#7A161A"/>
+<path d="M80 108 Q87 103 94 108" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M106 108 Q113 103 120 108" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M78 98 L94 96 M106 92 L122 98" stroke="#8A8680" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M99 110 Q92 126 100 129 Q106 129 106 125" stroke="#B07E58" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g transform="translate(152 120)"><path d="M-6 -40 h12 v18 Q22 -12 22 6 Q22 30 0 30 Q-22 30 -22 6 Q-22 -12 -6 -22Z" fill="#DDEFF5" stroke="#6A8A9A" stroke-width="3" opacity=".95"/><path d="M-20 6 Q-20 28 0 28 Q20 28 20 6 Q10 10 0 6 Q-10 2 -20 6Z" fill="#E8C83A"/></g>
+<ellipse cx="152" cy="168" rx="12" ry="8" fill="#EDC09A"/>
+</svg>
