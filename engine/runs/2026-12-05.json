@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 8.5,
-      "sizeMB": 3.83
+      "sizeMB": 3.83,
+      "post_id": "p_n0oRP8mbrRPU",
+      "publish_at": "2026-12-05T12:00:00+04:00"
     },
     {
       "file": "2026-12-05-2-candy-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 10.17,
-      "sizeMB": 9.02
+      "sizeMB": 9.02,
+      "post_id": "p_X2r3_XpSDCpt",
+      "publish_at": "2026-12-05T17:00:00+04:00"
     },
     {
       "file": "2026-12-05-3-gloss-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 9.93,
-      "sizeMB": 10.84
+      "sizeMB": 10.84,
+      "post_id": "p_u__Yd0Si8abI",
+      "publish_at": "2026-12-05T21:00:00+04:00"
     }
   ]
 }
