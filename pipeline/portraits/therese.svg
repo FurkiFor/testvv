@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Therese Malfatti in an 1810 empire dress, unimpressed, holding sheet music">
+<defs><linearGradient id="therese-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DDE8F2"/><stop offset="1" stop-color="#5D7A99"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#therese-bg)"/>
+<path d="M18 250 Q26 188 100 180 Q174 188 182 250Z" fill="#F4F0E6"/>
+<path d="M40 214 Q100 226 160 214 L162 224 Q100 236 38 224Z" fill="#C9A24A"/>
+<path d="M70 186 Q100 204 130 186" stroke="#E8DFCB" stroke-width="5" fill="none"/>
+<rect x="89" y="148" width="22" height="34" fill="#F0CCAE"/>
+<circle cx="100" cy="58" r="24" fill="#6B3E22"/>
+<path d="M70 104 Q66 62 100 60 Q134 62 130 104 Q122 84 100 82 Q78 84 70 104Z" fill="#6B3E22"/>
+<path d="M78 50 Q100 38 122 50" stroke="#E8C35A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="116" rx="30" ry="37" fill="#F4D2B4"/>
+<path d="M70 104 Q74 88 92 86 Q80 96 76 112Z" fill="#6B3E22"/><path d="M130 104 Q126 88 108 86 Q120 96 124 112Z" fill="#6B3E22"/>
+<circle cx="72" cy="112" r="5" fill="#6B3E22"/><circle cx="128" cy="112" r="5" fill="#6B3E22"/>
+<path d="M78 102 Q86 98 95 102" stroke="#4A2A16" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M105 100 Q114 94 123 99" stroke="#4A2A16" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="87" cy="114" rx="6" ry="3.2" fill="#fff"/><ellipse cx="113" cy="114" rx="6" ry="3.2" fill="#fff"/>
+<circle cx="84" cy="114" r="2.6" fill="#2A1A10"/><circle cx="110" cy="114" r="2.6" fill="#2A1A10"/>
+<path d="M80 111 L94 111" stroke="#D9AC8E" stroke-width="2.4" stroke-linecap="round"/><path d="M106 111 L120 111" stroke="#D9AC8E" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M99 118 Q103 127 98 130" stroke="#CFA284" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M89 141 Q102 139 112 136" stroke="#B0475A" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="78" cy="128" rx="6" ry="3.4" fill="#F29C9C" opacity=".5"/><ellipse cx="122" cy="128" rx="6" ry="3.4" fill="#F29C9C" opacity=".5"/>
+<circle cx="88" cy="172" r="3" fill="#F6F2EA"/><circle cx="96" cy="175" r="3" fill="#F6F2EA"/><circle cx="104" cy="175" r="3" fill="#F6F2EA"/><circle cx="112" cy="172" r="3" fill="#F6F2EA"/>
+<g transform="translate(150 196) rotate(10)"><rect x="-18" y="-24" width="36" height="46" rx="2" fill="#FFFDF5" stroke="#B8AE9A" stroke-width="1.5"/><path d="M-12 -14 H12 M-12 -10 H12 M-12 -6 H12 M-12 4 H12 M-12 8 H12 M-12 12 H12" stroke="#8A8070" stroke-width="1"/><circle cx="-6" cy="-10" r="2.4" fill="#222"/><circle cx="4" cy="-6" r="2.4" fill="#222"/><circle cx="-2" cy="8" r="2.4" fill="#222"/><path d="M-3.6 -10 V-20 M6.4 -6 V-16" stroke="#222" stroke-width="1.2"/></g>
+<ellipse cx="138" cy="214" rx="12" ry="9" fill="#F4D2B4"/>
+</svg>

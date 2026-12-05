@@ -1,0 +1,26 @@
+{
+ "slug": "beethoven-fur-therese",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Für Elise wasn't for Elise. Beethoven got rejected 💀 #shorts",
+  "caption": "Für Elise might be Beethoven's most famous piece. It might also have the wrong girl's name on it 💀\n\nWhat would YOU have replied to Beethoven? 👇\n\nParody · fictional chat. Based on history: Beethoven wrote the piano piece in April 1810. It was only found and published by Ludwig Nohl in 1867, 40 years after Beethoven's death, and the original manuscript is lost. One popular theory (Max Unger) says Nohl misread Beethoven's messy handwriting and the title was really 'Für Therese', for Therese Malfatti, his piano student, to whom he supposedly proposed in 1810. She married someone else in 1816. Other historians suggest other Elises, so nobody knows for sure.\n\n#furelise #beethoven #classicalmusic #piano #historymemes #funnyhistory #shorts",
+  "tags": ["fur elise", "fur elise beethoven", "beethoven fur elise", "beethoven", "fur elise piano", "therese malfatti", "classical music", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {"hookBg": "#141A30", "glow": "#E0B050", "footer": "🎹 1810 · VIENNA", "footerColor": "#E0B050", "stamp": "REJECTED", "music": "ode"},
+ "hook": {"mode": "none"},
+ "you": {"name": "Beethoven 🎼", "label": "BEETHOVEN", "portrait": "beethoven.svg", "face": "34 22 132 132", "voice": "am_puck", "speed": 1.18, "el_voice": "N2lVS1w4EtoT3dr4eOWO", "el_speed": 1.08},
+ "them": {"name": "Therese 🎹", "label": "THERESE", "portrait": "therese.svg", "face": "52 30 96 96", "voice": "bf_isabella", "speed": 1.12, "el_voice": "NPC1Rk3VsPo28KCMJFLI", "el_speed": 1.08,
+  "status": "last seen practicing scales", "subtitle": "Therese Malfatti", "about": "piano student. NOT ur fiancée", "aboutDate": "1810"},
+ "notifications": ["that's not how it works", "still no 😬"],
+ "chat": [
+  {"k": "chip", "text": "VIENNA · 1810"},
+  {"k": "out", "text": "wrote u a song. now marry me 💍", "say": "Wrote you a song. Now marry me.", "time": "7:02 PM"},
+  {"k": "in", "text": "...that's not how it works", "say": "That's not how it works.", "time": "7:03 PM", "typing": 0.8},
+  {"k": "out", "text": "it's called 'für therese'. it's a BANGER 🎹", "say": "It's called Für Therese. It's a banger.", "time": "7:03 PM"},
+  {"k": "in", "text": "it's lovely. still no 😬", "say": "It's lovely. Still no.", "time": "7:05 PM", "typing": 1.1, "sfx": "scratch"},
+  {"k": "out", "text": "fine. i'll make sure NOBODY ever knows ur name 😤", "say": "Fine. I'll make sure nobody ever knows your name.", "time": "7:05 PM", "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {"top": "HIS HANDWRITING DID", "bottom": "NOW IT'S 'FÜR ELISE' 💀", "chips": ["Proposals: 1 💍", "Names spelled right: 0 ✍️"], "say": "His handwriting did. Now it's Für Elise."},
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

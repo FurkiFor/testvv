@@ -1,0 +1,124 @@
+{
+ "slug": "galileo-middle-finger",
+ "format": "v3-D",
+ "youtube": {
+  "title": "Galileo's middle finger is STILL in a museum 💀 #shorts",
+  "caption": "95 years after Galileo died, fans dug him up and kept his middle finger 💀\n\nWould YOU visit Galileo's finger? Yes or no 👇\n\nParody · fictional chat. Based on history: Galileo died in 1642, but because of his conviction he was not given the tomb he wanted; his body lay in a box under the bell tower of Santa Croce in Florence. When it was moved to a proper tomb on 12 March 1737, admirers cut off his middle finger, thumb and index finger, took a tooth and a vertebra. The middle finger is still on display at the Museo Galileo in Florence, in a glass egg. The thumb, index finger and tooth were lost for about a century and resurfaced in 2009.\n\n#galileo #galileogalilei #weirdhistory #darkhistory #sciencehistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "galileo",
+   "galileo galilei",
+   "galileo middle finger",
+   "galileo's finger",
+   "museo galileo",
+   "weird history",
+   "science history",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#101A2E",
+  "glow": "#D9A441",
+  "footer": "🔭 1737 · FLORENCE",
+  "footerColor": "#D9A441",
+  "stamp": "EXHUMED",
+  "music": "mountain_king"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Gori 🏺",
+  "label": "GORI",
+  "portrait": "gori.svg",
+  "face": "44 44 112 112",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Galileo 🔭",
+  "label": "GALILEO",
+  "portrait": "galileo.svg",
+  "face": "38 48 124 124",
+  "voice": "bm_daniel",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.06,
+  "status": "last seen 1642. still moving tho",
+  "subtitle": "Galileo Galilei",
+  "about": "and yet it moves 🌍",
+  "aboutDate": "1642"
+ },
+ "notifications": [
+  "i've been dead 95 YEARS",
+  "point it at them 😌"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "FLORENCE · 1737"
+  },
+  {
+   "k": "out",
+   "text": "galileo. we're digging u up. new tomb ⚰️",
+   "say": "Galileo. We're digging you up. New tomb.",
+   "time": "9:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "after 95 YEARS?? fine. that box under the bell tower was TINY 😤",
+   "say": "After ninety-five years? Fine. That box under the bell tower was tiny.",
+   "time": "9:15 AM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "one catch. we keep 3 fingers, a tooth and some spine 🦴",
+   "say": "One catch. We keep three fingers, a tooth and some spine.",
+   "time": "9:16 AM"
+  },
+  {
+   "k": "in",
+   "text": "...why 😐",
+   "say": "Why?",
+   "time": "9:16 AM",
+   "typing": 0.6,
+   "sfx": "scratch"
+  },
+  {
+   "k": "out",
+   "text": "fans 🥰 ur middle finger goes in a museum",
+   "say": "Fans. Your middle finger goes in a museum.",
+   "time": "9:17 AM"
+  },
+  {
+   "k": "in",
+   "text": "good. point it at everyone who said the earth doesn't move 😌",
+   "say": "Good. Point it at everyone who said the earth doesn't move.",
+   "time": "9:18 AM",
+   "typing": 1.1,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "IT'S STILL THERE",
+  "bottom": "FLORENCE. GLASS EGG 🥚",
+  "chips": [
+   "Years buried: 95 ⚰️",
+   "Fingers returned: 0 ☝️"
+  ],
+  "say": "It's still on display. In Florence."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
