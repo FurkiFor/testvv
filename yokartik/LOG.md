@@ -20,9 +20,9 @@
 | 2026-11-14 | 016-bal | hayvan | Mısır mezarlarında binlerce yıllık bozulmamış bal; ~%17 su, asitlik, arı enzimi → hidrojen peroksit | imkânsız sahne | 36 sn | 17.11 12:00 (14.11'de üretildi) | p_EPfO32gCYG5- |
 | 2026-11-14 | 017-fatih | tarih | Fatih 12 yaşında tahta çıktı (1444), 1446'da indirildi, 1451'de döndü, 1453'te 21 yaşında İstanbul'u aldı | çelişki + kimliği gizli | 31 sn | 17.11 17:00 (14.11'de üretildi) | p_dFaBYCTZ--Cy |
 | 2026-11-14 | 018-iss | uzay | ISS ~28.000 km/sa, ~90 dk'da bir tur → astronotlar günde 16 gün doğumu görüyor | paradoks / imkânsız sahne | 31 sn | 17.11 21:00 (14.11'de üretildi) | p_H7W2ApsTZW91 |
-| 2026-11-15 | 019-notron | uzay | Şeker küpü kadar nötron yıldızı maddesi ~1 milyar ton; Güneş'in 2 katına kadar kütle şehir büyüklüğünde | imkânsız sahne | — | ÜRETİLMEDİ (ElevenLabs ödeme hatası; senaryo hazır) | — |
-| 2026-11-15 | 020-mavibalina | hayvan | Mavi balina kalbi ~180 kg (golf arabası), nabız yüzeyde 34'e kadar, derinde 2 | paradoks + kimliği gizli | — | ÜRETİLMEDİ (ElevenLabs ödeme hatası; senaryo hazır) | — |
-| 2026-11-15 | 021-beyin | vücut | Beyin ~1,4 kg (~%2), dinlenme enerjisinin ~%20'si | gizem (kimliği gizli organ) + rakam | — | ÜRETİLMEDİ (ElevenLabs ödeme hatası; senaryo hazır) | — |
+| 2026-11-15 | 019-notron | uzay | Şeker küpü kadar nötron yıldızı maddesi ~1 milyar ton; Güneş'in 2 katına kadar kütle şehir büyüklüğünde | imkânsız sahne | 29 sn | 06.12 17:00 (06.12'de üretildi) | p_06e8ym9YC9q9 |
+| 2026-11-15 | 020-mavibalina | hayvan | Mavi balina kalbi ~180 kg (golf arabası), nabız yüzeyde 34'e kadar, derinde 2 | paradoks + kimliği gizli | 34 sn | 06.12 21:00 (06.12'de üretildi) | p_FngapmiqnCut |
+| 2026-11-15 | 021-beyin | vücut | Beyin ~1,4 kg (~%2), dinlenme enerjisinin ~%20'si | gizem (kimliği gizli organ) + rakam | 29 sn | 06.12 12:00 (06.12'de üretildi) | p_T_FWngqvR6JG |
 
 > 2026-11-16: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" hatası verdi (019/020/021 için deneme, kredi düşmedi). Kervly bağlantısı düşük (yeniden bağlanmalı). Bugünün plan konuları (fil, Daguerre 1838, yıldız atomları) havuzda bekliyor; sıradaki çalışma önce hazır 019–021'i üretmeli.
 > 2026-11-17: Kervly yeniden bağlı. ElevenLabs hâlâ "failed or incomplete payment" (019/020/021 denendi, üretim başarısız, kredi düşmedi). Yeni ses üretilemediği için 14.11'de üretilmiş ama planlanamamış 016-bal / 017-fatih / 018-iss bugüne planlandı (12:00 · 17:00 · 21:00). 021-beyin hook'unda "ağırlığının" → "toplam ağırlığının" düzeltildi. Sıradaki çalışma: ödeme düzelince 019–021'i üret.
@@ -45,9 +45,11 @@
 > 2026-12-04: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" (019-notron denendi, başarısız, kredi düşmedi; 020/021 denenmedi). elevenlabsusercontent.com tüneli açık; Kervly/YouTube bağlı, takvim boş, hata yok. 19. gün üst üste yayın yok — ElevenLabs faturası ödenmeli; 019–021 senaryoları hazır bekliyor.
 > 2026-12-05: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" (019-notron denendi, başarısız, kredi düşmedi; 020/021 denenmedi). elevenlabsusercontent.com tüneli açık; ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor. Kervly/YouTube bağlı, takvim boş, hata yok. 20. gün üst üste yayın yok — ElevenLabs faturası ödenmeli; 019–021 senaryoları hazır bekliyor.
 
+> 2026-12-06: ElevenLabs düzeldi — 21 günlük kesinti bitti. Hazır 019-notron / 020-mavibalina / 021-beyin seslendirildi (eleven_v4, Fatih; toplam ~1.381 kredi), render edildi ve bugüne planlandı (12:00 beyin · 17:00 nötron · 21:00 mavi balina). Not: `creative_get_flow_run_status` TTS çıktısında kelime zamanlarını (`media[0].words`) zaten veriyor; Scribe transkripsiyonu atlandı, bu dosya `--words` için doğrudan kullanıldı (hizalama uyarısı yok). Kervly/YouTube bağlı, hata yok.
+
 ## Performans
 
-Son güncelleme: 2026-12-05 09:25 (İstanbul). 016–018 ~2 günlük, ortalamalara dahil edilmedi.
+Son güncelleme: 2026-12-06 09:28 (İstanbul). 016–018 ~2 günlük, ortalamalara dahil edilmedi.
 
 | id | kategori | hook tipi | izlenme | beğeni | yorum |
 |---|---|---|---|---|---|
@@ -70,6 +72,7 @@ Son güncelleme: 2026-12-05 09:25 (İstanbul). 016–018 ~2 günlük, ortalamala
 | 017-fatih | tarih | çelişki + kimliği gizli | 1.151 | 2 | 0 |
 | 018-iss | uzay | paradoks / imkânsız sahne | 1.252 | 8 | 0 |
 
+- 06.12: kanal 2.440 abone, 17.362 toplam izlenme (+2/gün); en çok izlenen 002-venus 1.334, 010-nintendo 1.278, 018-iss 1.247. Bugün 21 gün sonra ilk yeni yayınlar (019–021).
 - 05.12: kanal 2.440 abone, 17.360 toplam izlenme — +1/gün, büyüme durdu (kesintinin 20. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
 - 04.12: kanal 2.440 abone, 17.359 toplam izlenme — +1/gün, büyüme durdu (kesintinin 19. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
 - 03.12: kanal 2.440 abone, 17.358 toplam izlenme — +4/gün, büyüme durdu (kesintinin 18. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
