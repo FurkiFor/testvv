@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 8.3,
-      "sizeMB": 3.39
+      "sizeMB": 3.39,
+      "post_id": "p_gMbEOT8SBuLv",
+      "publish_at": "2026-12-06T12:00:00+04:00"
     },
     {
       "file": "2026-12-06-2-pearl-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 10.23,
-      "sizeMB": 8.66
+      "sizeMB": 8.66,
+      "post_id": "p_PFzccVFlkhft",
+      "publish_at": "2026-12-06T17:00:00+04:00"
     },
     {
       "file": "2026-12-06-3-matte-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 9.3,
-      "sizeMB": 7.02
+      "sizeMB": 7.02,
+      "post_id": "p_IzXf8eD_PDIG",
+      "publish_at": "2026-12-06T21:00:00+04:00"
     }
   ]
 }
