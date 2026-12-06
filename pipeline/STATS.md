@@ -2,7 +2,7 @@
 
 Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly `get_youtube_stats` (same public counts, 0 credits) while the Kervly token works. Updated every run. Dates = publish date (Dubai).
 
-## Summary (snapshot 2026-12-05 ~08:50 Dubai, Kervly get_youtube_stats; v1 and pre-7 Nov rows unchanged)
+## Summary (snapshot 2026-12-06 ~08:50 Dubai, Kervly get_youtube_stats; v1 and pre-7 Nov rows unchanged)
 
 | Group | n | avg views | median views | avg likes | comments | 48h-matured n | median (48h-matured) |
 |---|---|---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly 
 | v2-B (cold open) | 35 | 272 | 144 | 1.5 | 5 | 35 | 144 |
 | v2-B Kokoro | 20 | 234 | 125.5 | 1.1 | 4 | 20 | 125.5 |
 | v2-B ElevenLabs | 15 | 323 | 200 | 2.2 | 1 | 15 | 200 |
-| v3-R (relatable) | 25 | 377 | 183 | 2.0 | 0 | 23 | 183 |
-| v3-D (dark) | 20 | 250 | 105 | 1.6 | 0 | 18 | 144.5 |
+| v3-R (relatable) | 26 | 407 | 205.5 | 2.2 | 0 | 24 | 179.5 |
+| v3-D (dark) | 21 | 256 | 127 | 1.8 | 0 | 19 | 127 |
 
 (v1 counts unchanged from the last snapshot; vidIQ's recent-uploads list stops at 20 Oct.)
 
@@ -22,6 +22,7 @@ v3 rule (12 Nov): once v3-R and v3-D each have ≥ 6 videos past 48 h, the style
 Decision rule: once ≥ 6 v2 videos have 48 h of data, compare A vs B; if one reaches 2× the other's median views, use it for both slots. If the v2 median does not beat the v1 median (79), cut to 12–18 s and 4–6 messages.
 
 Decisions:
+- 2026-12-06: token OK (0 error posts). **Matured medians: v3-R 179.5 (n=24), v3-D 127 (n=19), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.41× → 1.5× rule NOT met → keep 1 R + 1 D. v3-R beats the 167 benchmark by ~7 %; v3-D is below it (127).** Yesterday was the best start in weeks: beethoven-fur-therese (R) 1023 @15 h (fastest start since napoleon-mom-texts), galileo-middle-finger (D) 314 @11 h (best D start since chrysippus). Both are "famous name + one real, surprising object/fact" → today's D copies the galileo relic angle (mary-shelley-heart-desk). Channel 7 subs, 26.9k views, 112 videos. **ElevenLabs works again** (payment fixed, elevenlabsusercontent.com downloads 200): both voiced with eleven_v4, 1 take per line, 14 lines ≈ 467 credits. upload.wikimedia.org still 000. Today: henry-parr-exes (R, 17.7 s) 17:00 and mary-shelley-heart-desk (D, 25.6 s) 21:00. vidIQ: 0 credits (SEO by hand), balance 1615.
 - 2026-12-05: token OK (0 error posts). **Matured medians: v3-R 183 (n=23), v3-D 144.5 (n=18), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.27× → 1.5× rule NOT met → keep 1 R + 1 D. v3-R beats the 167 benchmark by ~10 %; v3-D is now BELOW it (144.5, same as v2-B) — the last 5 Ds are all < 85 views (dancing-plague 35 @11 h, lully 51, washington-three-days 59, vespasian 83, charles-ii 51).** Yesterday: louis-xiv-toilet-throne (R) 405 @15 h (best R start since lincoln-hale), dancing-plague-more-dancing (D) 35 @11 h. Channel 6 subs, 26.5k views, 110 videos. Today: beethoven-fur-therese (R, 15.8 s, rejected proposal → 'nobody will ever know ur name' → Für Elise misreading theory) 17:00 and galileo-middle-finger (D, 23.9 s, exhumed 1737, middle finger in a museum) 21:00. Voice: Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org 000). vidIQ: 10 credits (2× keyword research), balance 1635 → 1625.
 - 2026-12-04: token OK (0 error posts). **Matured medians: v3-R 205.5 (n=22), v3-D 162 (n=17), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.27× → 1.5× rule NOT met → keep 1 R + 1 D. v3-R beats the 167 benchmark by ~23 %; v3-D fell BELOW it (162) as vespasian-becoming-god (83) matured — the last 4 Ds are all < 85 views.** Yesterday: franklin-fart-paper (R) 89 @16 h, lully-baton-foot (D) 54 @12 h. Channel: 6 subs, 26.4k views, 108 videos. Today: louis-xiv-toilet-throne (R, gross-daily-life angle) + dancing-plague-more-dancing (D, topic bank #3, 'dancing plague' ~435k monthly searches).
 - 2026-12-03: token OK (0 error posts). **Matured medians: v3-R 183 (n=21), v3-D 183 (n=16), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.00× → 1.5× rule NOT met → keep 1 R + 1 D. Both v3 styles beat the 167 benchmark by only ~10 %; the channel is flat (6 subs, 26.1k views).** Yesterday: mozart-starling-leak (R) only 3 views @16 h (Shorts feed did not pick it up; worst R start ever), washington-three-days (D) 44 @12 h. beethoven-napoleon-unfollow 250 @40 h, vespasian 81 @36 h, mozart-poop-letters 675. Today: franklin-fart-paper (R, 17.8 s, Franklin's real fart-perfume science paper → "newton's worth a FART-HING") 17:00 and lully-baton-foot (D, 21.9 s, dark bank #16: stabbed his foot with his conducting staff, refused amputation → "then i'll die with BOTH feet") 21:00. Voice: Kokoro (elevenlabsusercontent.com 403 at root, storage.googleapis.com 200, but ElevenLabs test take failed again: 'subscription has a failed or incomplete payment'); upload.wikimedia.org 000. vidIQ: 0 credits (SEO by hand), balance 1665.
