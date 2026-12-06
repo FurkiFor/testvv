@@ -1,0 +1,135 @@
+{
+ "slug": "mary-shelley-heart-desk",
+ "format": "v3-D",
+ "youtube": {
+  "title": "Frankenstein's author kept her husband's HEART 🫀 #shorts",
+  "caption": "The woman who wrote Frankenstein kept a very weird souvenir 💀\n\nWould YOU keep it or bury it? Pick one 👇\n\nParody · fictional chat. Real history: poet Percy Shelley drowned off Italy in 1822 and was cremated on the beach at Viareggio. His friend Edward Trelawny said he snatched the heart from the pyre because it would not burn. After a fight with Leigh Hunt, it went to Mary Shelley. After she died in 1851 it was reportedly found in her desk, wrapped in a page of Shelley's poem Adonais (some historians think it was actually his liver).\n\n#maryshelley #frankenstein #percyshelley #darkhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "mary shelley",
+   "frankenstein author",
+   "percy shelley heart",
+   "mary shelley heart",
+   "dark history",
+   "weird history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14101E",
+  "glow": "#C94A5A",
+  "footer": "🫀 1822 · VIAREGGIO",
+  "footerColor": "#C94A5A",
+  "stamp": "KEPT",
+  "music": "mountain_king"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Trelawny 🏴‍☠️",
+  "label": "TRELAWNY",
+  "portrait": "pirate.svg",
+  "face": "44 44 112 112",
+  "voice": "bm_daniel",
+  "speed": 1.15,
+  "el_voice": "U4Y0Z2HmYcQYMkJB8hrg",
+  "el_speed": 1.22
+ },
+ "them": {
+  "name": "Mary Shelley 📖",
+  "label": "MARY SHELLEY",
+  "portrait": "mary-shelley.svg",
+  "face": "48 58 104 104",
+  "voice": "bf_emma",
+  "speed": 1.12,
+  "el_voice": "NPC1Rk3VsPo28KCMJFLI",
+  "el_speed": 1.22,
+  "status": "last seen organizing her desk",
+  "subtitle": "author of Frankenstein",
+  "about": "i keep everything 🙂",
+  "aboutDate": "1822"
+ },
+ "notifications": [
+  "what did u take",
+  "trelawny answer me"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "VIAREGGIO · AUG 1822"
+  },
+  {
+   "k": "out",
+   "text": "mary. don't be mad. i took something from the funeral 😬",
+   "say": "Mary. Don't be mad. I took something from the funeral.",
+   "time": "6:02 PM"
+  },
+  {
+   "k": "in",
+   "text": "...what did u take",
+   "say": "What did you take?",
+   "time": "6:03 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "his HEART. it wouldn't burn 🫀",
+   "say": "His heart. It wouldn't burn.",
+   "time": "6:03 PM",
+   "sfx": "scratch"
+  },
+  {
+   "k": "in",
+   "text": "WHY would u take his HEART",
+   "say": "Why would you take his heart?",
+   "time": "6:04 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "leigh hunt wants it too btw",
+   "say": "Leigh Hunt wants it too, by the way.",
+   "time": "6:04 PM"
+  },
+  {
+   "k": "in",
+   "text": "absolutely not. it's MINE 😤",
+   "say": "Absolutely not. It's mine.",
+   "time": "6:05 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "ok... what will u even do with it",
+   "say": "Okay. What will you even do with it?",
+   "time": "6:05 PM"
+  },
+  {
+   "k": "in",
+   "text": "desk drawer. forever 🙂",
+   "say": "Desk drawer. Forever.",
+   "time": "6:06 PM",
+   "typing": 0.7,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "29 YEARS LATER",
+  "bottom": "STILL IN THE DESK",
+  "chips": [
+   "Frankenstein: 1 📖",
+   "Hearts in desk: 1 🫀"
+  ],
+  "say": "Twenty-nine years later, still in the desk."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

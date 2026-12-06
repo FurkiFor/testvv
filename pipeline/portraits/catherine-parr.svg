@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Unimpressed Catherine Parr in a jewelled French hood, one eyebrow raised">
+<defs><radialGradient id="catherine-parr-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#9FD3C9"/><stop offset=".6" stop-color="#2A6B66"/><stop offset="1" stop-color="#0E2E2C"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#catherine-parr-bg)"/>
+<path d="M18 250 Q26 192 100 184 Q174 192 182 250Z" fill="#8A1C22"/>
+<path d="M50 206 Q100 230 150 206 L154 250 L46 250Z" fill="#D9A43A"/>
+<path d="M56 204 Q100 226 144 204" stroke="#F4E3A0" stroke-width="4" fill="none"/>
+<path d="M60 214 L66 250 M140 214 L134 250" stroke="#8A1C22" stroke-width="6"/>
+<rect x="90" y="148" width="20" height="38" fill="#F3D8C4"/>
+<path d="M56 130 Q46 64 100 56 Q154 64 144 130 L134 150 L66 150Z" fill="#1A1420"/>
+<path d="M60 112 Q56 70 100 64 Q144 70 140 112" stroke="#D9A43A" stroke-width="5" fill="none"/>
+<g fill="#C9283A"><circle cx="66" cy="96" r="3.2"/><circle cx="82" cy="74" r="3.2"/><circle cx="106" cy="69" r="3.2"/><circle cx="128" cy="84" r="3.2"/></g>
+<g fill="#F4F0E8"><circle cx="72" cy="84" r="3"/><circle cx="94" cy="69" r="3"/><circle cx="118" cy="74" r="3"/><circle cx="134" cy="96" r="3"/></g>
+<ellipse cx="100" cy="118" rx="29" ry="36" fill="#F8E0CE"/>
+<path d="M72 112 Q76 84 100 82 Q124 84 128 112 Q120 92 100 92 Q80 92 72 112Z" fill="#B5562A"/>
+<path d="M100 84 L100 94" stroke="#7A3416" stroke-width="2"/>
+<path d="M80 108 Q87 104 95 107" stroke="#7A3416" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M105 100 Q113 93 122 99" stroke="#7A3416" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M80 115 Q87 112 94 115 Q87 117 80 115Z" fill="#fff"/><path d="M106 112 Q113 107 120 112 Q113 115 106 112Z" fill="#fff"/>
+<circle cx="88" cy="115" r="2.4" fill="#2A160C"/><circle cx="114" cy="111.5" r="2.6" fill="#2A160C"/>
+<path d="M79 113 Q87 110 95 113" stroke="#5A2A12" stroke-width="2.4" fill="none"/>
+<path d="M100 118 Q96 128 100 130" stroke="#D9A88A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="128" r="5" fill="#F2A0A8" opacity=".45"/><circle cx="120" cy="128" r="5" fill="#F2A0A8" opacity=".45"/>
+<path d="M89 140 Q100 137 113 141" stroke="#A8344A" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+<path d="M112 140 Q116 138 117 135" stroke="#A8344A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<g fill="#F7F3EA" stroke="#C9BFAE" stroke-width=".8"><circle cx="86" cy="172" r="3.4"/><circle cx="93" cy="175" r="3.4"/><circle cx="100" cy="176" r="3.4"/><circle cx="107" cy="175" r="3.4"/><circle cx="114" cy="172" r="3.4"/></g>
+<path d="M100 180 L100 186" stroke="#D9A43A" stroke-width="2"/>
+<circle cx="100" cy="193" r="7" fill="#C9283A" stroke="#D9A43A" stroke-width="2.5"/>
+<circle cx="98" cy="191" r="2" fill="#F4B0B8"/>
+</svg>

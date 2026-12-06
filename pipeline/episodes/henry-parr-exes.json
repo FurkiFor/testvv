@@ -1,0 +1,114 @@
+{
+ "slug": "henry-parr-exes",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Henry VIII's 6th wife asked about his exes 💀 #shorts",
+  "caption": "Henry VIII's 6th wife asked the one question you never ask 💀\n\nWhat would YOU have texted back? 👇\n\nParody · fictional chat. Real history: Henry VIII's six wives went divorced, beheaded, died, divorced, beheaded, survived. Catherine Parr married him in 1543, outlived him, and about four months after his death in January 1547 she secretly married Thomas Seymour, the man she had wanted to marry before the king proposed.\n\n#henryviii #sixwives #catherineparr #tudors #historymemes #funnyhistory #shorts",
+  "tags": [
+   "henry viii",
+   "henry viii wives",
+   "six wives of henry viii",
+   "catherine parr",
+   "divorced beheaded died",
+   "tudors",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1E1416",
+  "glow": "#D9A43A",
+  "footer": "💍 1543 · HAMPTON COURT",
+  "footerColor": "#D9A43A",
+  "stamp": "SURVIVED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Catherine Parr 💍",
+  "label": "CATHERINE PARR",
+  "portrait": "catherine-parr.svg",
+  "face": "44 50 112 112",
+  "voice": "bf_emma",
+  "speed": 1.12,
+  "el_voice": "NPC1Rk3VsPo28KCMJFLI",
+  "el_speed": 1.25
+ },
+ "them": {
+  "name": "Henry VIII 👑",
+  "label": "HENRY VIII",
+  "portrait": "henry-viii.svg",
+  "face": "36 42 128 128",
+  "voice": "am_fenrir",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.25,
+  "status": "last seen updating his will",
+  "subtitle": "King of England",
+  "about": "6 is my lucky number 🍀",
+  "aboutDate": "1543"
+ },
+ "notifications": [
+  "u up? 👑",
+  "dinner at 6. don't be late"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "HAMPTON COURT · 1543"
+  },
+  {
+   "k": "out",
+   "text": "babe. what happened to ur exes? 👀",
+   "say": "Babe. What happened to your exes?",
+   "time": "9:41 PM"
+  },
+  {
+   "k": "in",
+   "text": "divorced. beheaded. died 🙂",
+   "say": "Divorced. Beheaded. Died.",
+   "time": "9:42 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "...and the other three??",
+   "say": "And the other three?",
+   "time": "9:42 PM"
+  },
+  {
+   "k": "in",
+   "text": "divorced. beheaded. and now u 😘",
+   "say": "Divorced. Beheaded. And now you.",
+   "time": "9:43 PM",
+   "typing": 0.7,
+   "sfx": "boom"
+  },
+  {
+   "k": "out",
+   "text": "cool. i'll just outlive u then 💅",
+   "say": "Cool. I'll just outlive you then.",
+   "time": "9:43 PM"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "SHE DID 👑",
+  "bottom": "THEN MARRIED HER EX",
+  "chips": [
+   "Wives: 6 💍",
+   "Survived: 1 💅"
+  ],
+  "say": "She did. Then she married her ex."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.28
+ }
+}
