@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 10.4,
-      "sizeMB": 4.81
+      "sizeMB": 4.81,
+      "post_id": "p_ZASoSlCzrtPm",
+      "publish_at": "2026-12-07T12:00:00+04:00"
     },
     {
       "file": "2026-12-07-2-glossy-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 9.63,
-      "sizeMB": 10.52
+      "sizeMB": 10.52,
+      "post_id": "p_UD4iP0LTjZBE",
+      "publish_at": "2026-12-07T17:00:00+04:00"
     },
     {
       "file": "2026-12-07-3-metal-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 10.2,
-      "sizeMB": 13.23
+      "sizeMB": 13.23,
+      "post_id": "p_Ud2aAt262Nn0",
+      "publish_at": "2026-12-07T21:00:00+04:00"
     }
   ]
 }
