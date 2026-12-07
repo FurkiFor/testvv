@@ -1,0 +1,116 @@
+{
+ "slug": "lincoln-six-cents",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Lincoln walked 3 miles to return 6 cents 💀 #shorts",
+  "caption": "Abraham Lincoln before he was president: the most honest store clerk in Illinois 🎩\n\nWould YOU walk 3 miles to return 6 cents? Be honest 👇\n\nParody · fictional chat. Based on history: in the early 1830s Lincoln worked at a general store in New Salem, Illinois. Legend says he once took 6¼ cents too much from a customer and walked three miles after closing to give it back — one of the stories behind the nickname \"Honest Abe\".\n\n#abrahamlincoln #honestabe #lincoln #americanhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "abraham lincoln",
+   "honest abe",
+   "lincoln",
+   "why was lincoln called honest abe",
+   "american history",
+   "lincoln facts",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#151830",
+  "glow": "#F2C14E",
+  "footer": "🕯️ 1832 · NEW SALEM",
+  "footerColor": "#F2C14E",
+  "stamp": "REFUNDED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Customer 🕯️",
+  "label": "CUSTOMER",
+  "portrait": "new-salem-customer.svg",
+  "face": "44 50 112 112",
+  "voice": "af_sarah",
+  "speed": 1.15,
+  "el_voice": "FGY2WhTYpPnrIDTdsKH5",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Abe 🎩",
+  "label": "ABE",
+  "portrait": "lincoln.svg",
+  "face": "50 52 100 100",
+  "voice": "am_adam",
+  "speed": 1.12,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.2,
+  "status": "last seen walking 3 miles",
+  "subtitle": "Abraham Lincoln · store guy",
+  "about": "honesty is the best policy 🎩",
+  "aboutDate": "1832"
+ },
+ "notifications": [
+  "open the door",
+  "i'm outside 🚪"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "NEW SALEM · 1832"
+  },
+  {
+   "k": "in",
+   "text": "open the door. i'm outside 🚪",
+   "say": "Open the door. I'm outside.",
+   "time": "10:04 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "ABE?? it's 10PM 😳",
+   "say": "Abe?? It's ten P M!",
+   "time": "10:05 PM"
+  },
+  {
+   "k": "in",
+   "text": "u overpaid today. here's ur 6 cents 🪙",
+   "say": "You overpaid today. Here's your six cents.",
+   "time": "10:05 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "u WALKED 3 miles for 6 cents??",
+   "say": "You walked three miles for six cents?!",
+   "time": "10:06 PM"
+  },
+  {
+   "k": "in",
+   "text": "six and a QUARTER. what am i, a criminal? 🎩",
+   "say": "Six and a quarter. What am I, a criminal?",
+   "time": "10:06 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "LEGEND SAYS THIS IS WHY",
+  "bottom": "THEY CALL HIM HONEST ABE",
+  "chips": [
+   "Miles walked: 3 🚶",
+   "Profit: -6¼¢ 🪙"
+  ],
+  "say": "Legend says: that's how Honest Abe was born."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

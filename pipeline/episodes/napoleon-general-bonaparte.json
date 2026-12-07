@@ -1,0 +1,116 @@
+{
+ "slug": "napoleon-general-bonaparte",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Napoleon's jailer kept calling him 'General' 💀 #shorts",
+  "caption": "Napoleon in exile vs the pettiest governor in history 💀\n\nWhat's the pettiest thing someone's called YOU on purpose? 👇\n\nParody · fictional chat. Based on history: after Waterloo, Napoleon was exiled to St Helena and lived at Longwood House, a damp, mouldy property. Governor Sir Hudson Lowe refused to use his imperial title and addressed him as a general; when Lowe sent a dinner invitation to \"General Napoleon\", Napoleon refused it.\n\n#napoleon #napoleonbonaparte #sthelena #pettytexts #historymemes #funnyhistory #shorts",
+  "tags": [
+   "napoleon",
+   "napoleon bonaparte",
+   "napoleon exile",
+   "st helena",
+   "st helena island",
+   "hudson lowe",
+   "napoleon st helena",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14222C",
+  "glow": "#5A9AD0",
+  "footer": "🏝️ 1816 · ST HELENA",
+  "footerColor": "#5A9AD0",
+  "stamp": "DEMOTED",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Napoleon 🇫🇷",
+  "label": "NAPOLEON",
+  "portrait": "napoleon.svg",
+  "face": "40 46 120 120",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "unWb9iRIK7Xxf4A5Hfis",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Gov. Lowe 🇬🇧",
+  "label": "GOV. LOWE",
+  "portrait": "lowe.svg",
+  "face": "40 50 120 120",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.2,
+  "status": "last seen spelling ur title wrong",
+  "subtitle": "Sir Hudson Lowe",
+  "about": "it's GENERAL. 🙂",
+  "aboutDate": "1816"
+ },
+ "notifications": [
+  "noted, general 🙂",
+  "dinner friday?"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "ST HELENA · 1816"
+  },
+  {
+   "k": "out",
+   "text": "my house has MOLD. fix it 😤",
+   "say": "My house has mold. Fix it.",
+   "time": "9:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "noted, general bonaparte 🙂",
+   "say": "Noted, General Bonaparte.",
+   "time": "9:40 AM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "it's EMPEROR.",
+   "say": "It's Emperor.",
+   "time": "9:40 AM"
+  },
+  {
+   "k": "in",
+   "text": "anyway. dinner at mine friday? invite says 'general bonaparte' 🍷",
+   "say": "Anyway. Dinner at mine Friday? The invite says General Bonaparte.",
+   "time": "9:41 AM",
+   "typing": 0.9
+  },
+  {
+   "k": "out",
+   "text": "sorry. don't know any general bonaparte 😌",
+   "say": "Sorry. Don't know any General Bonaparte.",
+   "time": "9:41 AM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE NEVER WENT",
+  "bottom": "5 YEARS. SAME ISLAND",
+  "chips": [
+   "Dinners attended: 0 🍷",
+   "Mold fixed: 0 🍄"
+  ],
+  "say": "He never went. Five years of this."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
