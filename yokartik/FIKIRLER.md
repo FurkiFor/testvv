@@ -12,7 +12,7 @@ havuzdaki başka bir konuyla değiştir ve özette belirt. Kullanılan satırı 
 | 13 Kas Cum | ✅ p__8j_UD24zJko Uzay: Ay her yıl Dünya'dan ~3,8 cm uzaklaşıyor | ✅ p_YDvgnbMTijCi Hayvan: vombatın dışkısı küp şeklinde (17:00'ye alındı) | ✅ p_Fdu6D97erEaS Vücut: mide asidi çinkoyu eritir, mide ~3 günde yenilenir (kan damarı konusunun yerine; 100.000 km rakamı tartışmalı) |
 | 14 Kas Cmt | ✅ p_EPfO32gCYG5- (17.11 12:00) 016-bal Hayvan: bal bozulmaz | ✅ p_dFaBYCTZ--Cy (17.11 17:00) 017-fatih Tarih: Fatih 12'sinde tahtta, 21'inde İstanbul | ✅ p_H7W2ApsTZW91 (17.11 21:00) 018-iss Uzay: ISS'te günde 16 gün doğumu |
 | 15 Kas Paz | ✅ p_T_FWngqvR6JG (06.12 12:00) 021-beyin Vücut: beyin ~%2 ağırlık, ~%20 enerji | ✅ p_06e8ym9YC9q9 (06.12 17:00) 019-notron Uzay: şeker küpü kadar nötron yıldızı maddesi ~1 milyar ton (NASA: 'bir dağ kadar') | ✅ p_FngapmiqnCut (06.12 21:00) 020-mavibalina Hayvan: bilinen en büyük kalp dakikada 2 kez atabiliyor ("araba boyutu" abartı; ROM/Live Science: 180 kg, golf arabası) |
-| 16 Kas Pzt | Hayvan: filler zıplayamaz | Tarih: fotoğrafa giren ilk insan (1838, Daguerre) | Vücut: vücudundaki atomların çoğu yıldızlarda üretildi |
+| 16 Kas Pzt | ✅ p_TWHIgPoundIv (07.12 12:00) 022-fil Hayvan: filler zıplayamaz | ✅ p__OL0ptyZ5v4_ (07.12 21:00) 024-daguerre Tarih: fotoğrafa giren ilk insan (1838, Daguerre) | Vücut: vücudundaki atomların çoğu yıldızlarda üretildi (havuza döndü) |
 
 # Konu havuzu (kullanınca LOG.md'ye yaz, buradan sil)
 
@@ -22,7 +22,9 @@ Tartışmalı ya da "efsane" olduğu bilinen bilgileri (Çin Seddi uzaydan gör�
 ancak "yanlış bildiğimiz şey" formatında çürütmek için kullanılabilir.
 
 ## Uzay / bilim
-- Mars'ta gün batımı mavi
+- Uranüs yan yatmış dönüyor: eksen eğikliği ~98° (NASA ile doğrula)
+- Jüpiter'in Büyük Kırmızı Leke'si Dünya'dan büyük bir fırtına (NASA ile doğrula)
+- Uzayda iki temiz metal parça birbirine değince kendiliğinden kaynayabilir (soğuk kaynak; ESA ile doğrula)
 - Yıldırım kanalı Güneş yüzeyinden yaklaşık 5 kat sıcak (NOAA/NWS ile doğrula)
 
 ## Tarih
@@ -35,8 +37,9 @@ ancak "yanlış bildiğimiz şey" formatında çürütmek için kullanılabilir.
 - ⚠️ Kan damarları ~100.000 km rakamı tartışmalı (eski bir tahmin, yeni hesaplar çok daha kısa) — yalnızca "yanlış bildiğimiz şey" formatında, güncel kaynakla kullan
 - Kemik, aynı ağırlıktaki betondan daha dayanıklı
 - Gözün saniyede kaç kez kırpılıyor / hayatında yıllarca gözün kapalı geçiyor
+- Vücudundaki atomların çoğu yıldızlarda üretildi (NASA ile doğrula; başlık somut iddia olsun)
 
 ## Hayvanlar / doğa
-- Fillerin zıplayamaması
+- Penguenler neredeyse yalnızca Güney Yarımküre'de yaşar; doğada kutup ayısıyla hiç karşılaşmazlar (NatGeo ile doğrula)
 - Turritopsis dohrnii denizanası yaşlanınca gençliğe dönebiliyor, 'ölümsüz denizanası' (NatGeo/Smithsonian ile doğrula)
 - Köpekbalıkları ağaçlardan eski (yapıldı)

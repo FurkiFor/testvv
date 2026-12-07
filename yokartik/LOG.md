@@ -23,6 +23,9 @@
 | 2026-11-15 | 019-notron | uzay | Şeker küpü kadar nötron yıldızı maddesi ~1 milyar ton; Güneş'in 2 katına kadar kütle şehir büyüklüğünde | imkânsız sahne | 29 sn | 06.12 17:00 (06.12'de üretildi) | p_06e8ym9YC9q9 |
 | 2026-11-15 | 020-mavibalina | hayvan | Mavi balina kalbi ~180 kg (golf arabası), nabız yüzeyde 34'e kadar, derinde 2 | paradoks + kimliği gizli | 34 sn | 06.12 21:00 (06.12'de üretildi) | p_FngapmiqnCut |
 | 2026-11-15 | 021-beyin | vücut | Beyin ~1,4 kg (~%2), dinlenme enerjisinin ~%20'si | gizem (kimliği gizli organ) + rakam | 29 sn | 06.12 12:00 (06.12'de üretildi) | p_T_FWngqvR6JG |
+| 2026-12-07 | 022-fil | hayvan | Filler zıplayamaz; kemikler dümdüz, bilekler esnek değil; ~24 km/sa koşarken bile bir ayak hep yerde | paradoks + kimliği gizli | 28 sn | 07.12 12:00 | p_TWHIgPoundIv |
+| 2026-12-07 | 023-mars | uzay | Mars'ta gündüz gökyüzü turuncu, gün batımı mavi (Curiosity, 2015, ince toz) | çelişki (ters dünya) | 30 sn | 07.12 17:00 | p_y8LjU21wQh7j |
+| 2026-12-07 | 024-daguerre | tarih | Bilinen ilk insan fotoğrafı (Daguerre, 1838): uzun pozlamada cadde boş, ayakkabı boyatan adam görünür; o sırada Osmanlı'da II. Mahmud | imkânsız sahne (paradoks) | 34 sn | 07.12 21:00 | p__OL0ptyZ5v4_ |
 
 > 2026-11-16: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" hatası verdi (019/020/021 için deneme, kredi düşmedi). Kervly bağlantısı düşük (yeniden bağlanmalı). Bugünün plan konuları (fil, Daguerre 1838, yıldız atomları) havuzda bekliyor; sıradaki çalışma önce hazır 019–021'i üretmeli.
 > 2026-11-17: Kervly yeniden bağlı. ElevenLabs hâlâ "failed or incomplete payment" (019/020/021 denendi, üretim başarısız, kredi düşmedi). Yeni ses üretilemediği için 14.11'de üretilmiş ama planlanamamış 016-bal / 017-fatih / 018-iss bugüne planlandı (12:00 · 17:00 · 21:00). 021-beyin hook'unda "ağırlığının" → "toplam ağırlığının" düzeltildi. Sıradaki çalışma: ödeme düzelince 019–021'i üret.
@@ -47,31 +50,38 @@
 
 > 2026-12-06: ElevenLabs düzeldi — 21 günlük kesinti bitti. Hazır 019-notron / 020-mavibalina / 021-beyin seslendirildi (eleven_v4, Fatih; toplam ~1.381 kredi), render edildi ve bugüne planlandı (12:00 beyin · 17:00 nötron · 21:00 mavi balina). Not: `creative_get_flow_run_status` TTS çıktısında kelime zamanlarını (`media[0].words`) zaten veriyor; Scribe transkripsiyonu atlandı, bu dosya `--words` için doğrudan kullanıldı (hizalama uyarısı yok). Kervly/YouTube bağlı, hata yok.
 
+> 2026-12-07: 022-fil / 023-mars / 024-daguerre üretildi (eleven_v4, Fatih; toplam ~1.342 kredi; kelime zamanları TTS çıktısından, Scribe atlandı) ve bugüne planlandı (12:00 fil · 17:00 Mars · 21:00 Daguerre). Kervly/YouTube bağlı, hata yok.
+
 ## Performans
 
-Son güncelleme: 2026-12-06 09:28 (İstanbul). 016–018 ~2 günlük, ortalamalara dahil edilmedi.
+Son güncelleme: 2026-12-07 09:31 (İstanbul). 019–021 ~1 günlük, ortalamalara dahil edilmedi.
 
 | id | kategori | hook tipi | izlenme | beğeni | yorum |
 |---|---|---|---|---|---|
-| 001-kleopatra | tarih | soru | 896 | 6 | 1 |
-| 002-venus | uzay | çelişki | 1.330 | 8 | 0 |
+| 001-kleopatra | tarih | soru | 897 | 6 | 1 |
+| 002-venus | uzay | çelişki | 1.334 | 8 | 0 |
 | 003-kopekbaligi | hayvan | çelişki (sahne) | 1.078 | 7 | 1 |
-| 004-kemikler | vücut | gizem (kayıp) | 1.125 | 10 | 0 |
-| 005-mamut | tarih | yanlış bilinen (hata) | 1.021 | 6 | 1 |
+| 004-kemikler | vücut | gizem (kayıp) | 1.126 | 10 | 0 |
+| 005-mamut | tarih | yanlış bilinen (hata) | 1.029 | 6 | 1 |
 | 006-saturn | uzay | imkânsız sahne / varsayım | 1.086 | 6 | 0 |
 | 007-kutupayisi | hayvan | paradoks (çelişki) | 1.165 | 7 | 0 |
-| 008-gunes | uzay | imkânsız sahne | 1.213 | 8 | 0 |
-| 009-oxford | tarih | karşılaştırma | 375 | 1 | 0 |
-| 010-nintendo | tarih | karşılaştırma (şaşırtıcı yaş) | 1.274 | 9 | 1 |
+| 008-gunes | uzay | imkânsız sahne | 1.214 | 8 | 0 |
+| 009-oxford | tarih | karşılaştırma | 376 | 1 | 0 |
+| 010-nintendo | tarih | karşılaştırma (şaşırtıcı yaş) | 1.282 | 9 | 1 |
 | 011-ahtapot | hayvan | gizem (kimliği gizli) | 694 | 1 | 0 |
 | 012-dna | vücut | rakam (imkânsız görüntü) | 569 | 1 | 0 |
-| 013-ay | uzay | imkânsız iddia + kanıt | 799 | 5 | 0 |
+| 013-ay | uzay | imkânsız iddia + kanıt | 800 | 5 | 0 |
 | 014-mide | vücut | paradoks (soru + çelişki) | 198 | 0 | 0 |
-| 015-vombat | hayvan | rakam + gizli kimlik | 1.214 | 6 | 1 |
-| 016-bal | hayvan | imkânsız sahne | 898 | 5 | 0 |
-| 017-fatih | tarih | çelişki + kimliği gizli | 1.151 | 2 | 0 |
-| 018-iss | uzay | paradoks / imkânsız sahne | 1.252 | 8 | 0 |
+| 015-vombat | hayvan | rakam + gizli kimlik | 1.215 | 6 | 1 |
+| 016-bal | hayvan | imkânsız sahne | 903 | 5 | 0 |
+| 017-fatih | tarih | çelişki + kimliği gizli | 1.153 | 2 | 0 |
+| 018-iss | uzay | paradoks / imkânsız sahne | 1.247 | 8 | 0 |
+| 019-notron | uzay | imkânsız sahne | 785 | 0 | 0 |
+| 020-mavibalina | hayvan | paradoks + kimliği gizli | 1.070 | 3 | 0 |
+| 021-beyin | vücut | gizem + rakam | 1.046 | 6 | 0 |
 
+- 07.12: kanal 2.440 abone, 17.362 toplam izlenme (kanal sayacı gecikmeli; video toplamı 20.267). Kesinti sonrası ilk gün: 020-mavibalina 1.070, 021-beyin 1.046, 019-notron 785 — yayına dönüş izlenmeleri hemen geri getirdi. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.
+- Kategori ortalaması (001–018): uzay 1.136 · hayvan 1.011 · tarih 947 · vücut 631. Hook: imkânsız sahne ~1.063 · çelişki/paradoks ~1.000 · karşılaştırma 829 en zayıf. Karar değişmedi; vücut 021 (somut rakam başlığı) 1 günde 1.046 ile toparlanma sinyali verdi.
 - 06.12: kanal 2.440 abone, 17.362 toplam izlenme (+2/gün); en çok izlenen 002-venus 1.334, 010-nintendo 1.278, 018-iss 1.247. Bugün 21 gün sonra ilk yeni yayınlar (019–021).
 - 05.12: kanal 2.440 abone, 17.360 toplam izlenme — +1/gün, büyüme durdu (kesintinin 20. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
 - 04.12: kanal 2.440 abone, 17.359 toplam izlenme — +1/gün, büyüme durdu (kesintinin 19. günü); en çok izlenen 002-venus 1.333, 010-nintendo 1.278, 018-iss 1.247.
