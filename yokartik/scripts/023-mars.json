@@ -1,0 +1,93 @@
+{
+  "id": "023-mars",
+  "theme": "pop",
+  "topic": "uzay",
+  "hook_mechanism": "çelişki (ters dünya) — 'Dünya'da gökyüzü mavi, gün batımı kırmızı; Mars'ta tam tersi'; kanıt (Curiosity 2015) ve sebep (ince toz) sonra geliyor",
+  "sources": [
+    "NASA JPL, 'NASA's Curiosity Rover Views Serene Sundown on Mars' (8 Mayıs 2015): Curiosity, Gale Krateri'nde 15 Nisan 2015'te (956. sol) gün batımını görüntüledi; Güneş çevresindeki parıltı mavi, gökyüzünün geri kalanı sarıdan turuncuya; çok ince toz mavi ışığın atmosferden biraz daha verimli geçmesini sağlıyor ve mavi ışık saçılırken Güneş yönüne yakın kalıyor (Mark Lemmon, Texas A&M)",
+    "NASA SVS, 'NASA's Curiosity Sees Blue Sunset On Mars' (2015)"
+  ],
+  "youtube": {
+    "title": "Mars'ta gün batımı kırmızı değil, mavi 🌅 #shorts",
+    "caption": "Mars'ta gündüz gökyüzü tozdan dolayı sarımsı turuncu görünür, gün batımında ise Güneş'in çevresi maviye döner. NASA'nın Curiosity aracı bunu 2015'te Gale Krateri'nde fotoğrafladı. Sebep, mavi ışığı Güneş'in yönünde daha iyi geçiren çok ince toz. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #mars #uzay #nasa #astronomi #bilim #shorts",
+    "tags": [
+      "mars",
+      "mars gün batımı",
+      "uzay",
+      "nasa",
+      "curiosity",
+      "astronomi",
+      "gezegenler",
+      "bilim",
+      "ilginç bilgiler",
+      "yok artık"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Dünya'da gökyüzü mavi, gün batımı kırmızı. Mars'ta ise tam tersi!",
+      "cap": "Dünya'da / gökyüzü mavi, / gün batımı / kırmızı. / Mars'ta ise / tam tersi!",
+      "icons": [
+        "1f30d",
+        "1f305",
+        "mars"
+      ],
+      "text": "Mars'ta tam tersi!",
+      "hl": {
+        "tersi!": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Mars'ta gündüz gökyüzü, havadaki toz yüzünden sarımsı turuncu görünür.",
+      "cap": "Mars'ta / gündüz gökyüzü, / havadaki toz / yüzünden / sarımsı turuncu / görünür.",
+      "icon": "mars",
+      "text": "Gündüz: turuncu",
+      "hl": {
+        "turuncu": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Ama Güneş batarken, çevresinde mavi bir ışık belirir.",
+      "cap": "Ama Güneş / batarken, / çevresinde / mavi bir ışık / belirir.",
+      "icon": "1f535",
+      "text": "Gün batımı: MAVİ!",
+      "hl": {
+        "MAVİ!": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "NASA'nın Curiosity aracı, bu mavi gün batımını iki bin on beşte fotoğrafladı.",
+      "cap": "NASA'nın / Curiosity aracı, / bu mavi / gün batımını / 2015'te / fotoğrafladı.",
+      "icon": "1f4f8",
+      "value": 2015,
+      "year": true,
+      "size": 220,
+      "color": "green",
+      "label": "Curiosity, Gale Krateri"
+    },
+    {
+      "type": "statement",
+      "say": "Sebep, havadaki çok ince toz. Bu toz, mavi ışığı Güneş'in yönünde daha kolay geçiriyor.",
+      "cap": "Sebep, / havadaki / çok ince toz. / Bu toz, / mavi ışığı / Güneş'in yönünde / daha kolay / geçiriyor.",
+      "icon": "1f4a8",
+      "text": "Çok ince toz",
+      "hl": {
+        "toz": "red"
+      }
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Kızıl Gezegen'de Güneş, mavi batıyor. Yok artık!",
+      "cap": "Kızıl Gezegen'de / Güneş, / mavi batıyor. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}

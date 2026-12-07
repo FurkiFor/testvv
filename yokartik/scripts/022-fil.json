@@ -1,0 +1,103 @@
+{
+  "id": "022-fil",
+  "theme": "pop",
+  "topic": "hayvan",
+  "hook_mechanism": "paradoks + kimliği gizli — 'yüzebilir, koşabilir ama ömrü boyunca bir kez bile zıplayamaz'; hayvan ikinci sahnede açılıyor, sebep ve 'bir ayak hep yerde' sonra geliyor",
+  "sources": [
+    "Live Science, 'Why Can't Elephants Jump?' (Hutchinson, Royal Veterinary College): filler zıplayamaz; koşarken havaya kalkmazlar, en az bir ayakları hep yerdedir; en yüksek hız yaklaşık 24 km/sa (15 mph); alt bacak kasları zayıf, bilekleri esnek değil",
+    "Smithsonian, 'Ask Smithsonian: Can Elephants Jump?': fillerin zıplayamadığı biliniyor; bacak kemikleri dümdüz aşağıyı gösterir, iskelet sıçramaya değil ağırlık taşımaya uygun; ortalama fil yaklaşık 8.000 lb (~3.600 kg)"
+  ],
+  "youtube": {
+    "title": "Bu hayvan ömrü boyunca bir kez bile zıplayamıyor 🐘 #shorts",
+    "caption": "Filler yüzebilir, saatte yaklaşık 24 km hızla koşabilir ama zıplayamaz. Bacak kemikleri dümdüz aşağıyı gösterir, bilekleri esnek değildir; koşarken bile en az bir ayakları hep yerdedir. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #fil #hayvanlar #doğa #bilim #ilginçbilgiler #shorts",
+    "tags": [
+      "fil",
+      "filler zıplayabilir mi",
+      "hayvanlar",
+      "doğa",
+      "vahşi yaşam",
+      "bilim",
+      "ilginç bilgiler",
+      "bunları biliyor muydunuz",
+      "yok artık",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Bu hayvan yüzebilir, koşabilir. Ama ömrü boyunca bir kez bile zıplayamaz!",
+      "cap": "Bu hayvan / yüzebilir, / koşabilir. / Ama ömrü boyunca / bir kez bile / zıplayamaz!",
+      "icons": [
+        "1f3ca",
+        "1f3c3",
+        "274c"
+      ],
+      "text": "Ömrü boyunca hiç zıplamaz!",
+      "hl": {
+        "zıplamaz!": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Bu hayvan, fil.",
+      "cap": "Bu hayvan, / fil.",
+      "icon": "1f418",
+      "text": "Fil",
+      "hl": {
+        "Fil": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Ortalama bir fil, yaklaşık üç bin altı yüz kilo gelir.",
+      "cap": "Ortalama / bir fil, / yaklaşık / 3.600 kilo gelir.",
+      "icon": "2696",
+      "value": 3600,
+      "suffix": " KG",
+      "size": 190,
+      "label": "ortalama bir fil"
+    },
+    {
+      "type": "statement",
+      "say": "Bacak kemikleri dümdüz aşağıyı gösterir, bilekleri de pek esnek değildir.",
+      "cap": "Bacak kemikleri / dümdüz / aşağıyı gösterir, / bilekleri de / pek esnek / değildir.",
+      "icon": "1f9b4",
+      "text": "Kemikler dümdüz!",
+      "hl": {
+        "dümdüz!": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "En hızlı koşusu, saatte yaklaşık yirmi dört kilometre.",
+      "cap": "En hızlı koşusu, / saatte yaklaşık / 24 kilometre.",
+      "icon": "1f3c3",
+      "value": 24,
+      "suffix": " KM/SA",
+      "size": 200,
+      "color": "green",
+      "label": "en yüksek hız"
+    },
+    {
+      "type": "statement",
+      "say": "Ama koşarken bile, en az bir ayağı hep yerde kalır.",
+      "cap": "Ama koşarken bile, / en az / bir ayağı / hep yerde kalır.",
+      "icon": "1f9b6",
+      "text": "Bir ayak hep yerde!",
+      "hl": {
+        "yerde!": "red"
+      }
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Koca bir fil, hayatı boyunca yerden bir an bile kesilmiyor. Yok artık!",
+      "cap": "Koca bir fil, / hayatı boyunca / yerden / bir an bile / kesilmiyor. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}

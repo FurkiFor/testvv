@@ -1,0 +1,103 @@
+{
+  "id": "024-daguerre",
+  "theme": "pop",
+  "topic": "tarih",
+  "hook_mechanism": "imkânsız sahne (paradoks) — 'Paris'in işlek bir caddesi fotoğrafta bomboş, tek bir adam hariç'; neden boş olduğu ve adamın kim olduğu sonra açılıyor; Türk izleyici için II. Mahmud referansı",
+  "sources": [
+    "Smithsonian, 'Where Exactly Were the First Humans to Be Captured in a Photograph Standing?' (2026): 1838 baharında Paris'te ayakkabısını boyatmak için duran bir adam; uzun pozlama yüzünden başka kimse kaydedilmedi; cadde Boulevard du Temple",
+    "History.com, 'The Oldest Known Photograph of a Person' (2026): Daguerre 1838'de çekti; dakikalarca süren pozlama yüzünden cadde bomboş görünüyor; ayakkabısını boyatan adam bir ayağı kutuda duruyor",
+    "Britannica, 'Mahmud II': Osmanlı padişahı, 1808–1839"
+  ],
+  "youtube": {
+    "title": "Tarihin ilk insan fotoğrafı: Cadde bomboş, tek bir adam var 📸 #shorts",
+    "caption": "Louis Daguerre 1838'de Paris'teki Boulevard du Temple'ı fotoğrafladı. Pozlama dakikalarca sürdüğü için hareket eden herkes görünmez oldu; sadece ayakkabısını boyatırken kıpırdamadan duran bir adam fotoğrafa girdi. Bu, bilinen en eski insan fotoğrafı. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #tarih #fotoğraf #daguerre #paris #ilginçbilgiler #shorts",
+    "tags": [
+      "ilk fotoğraf",
+      "ilk insan fotoğrafı",
+      "daguerre",
+      "fotoğrafın tarihi",
+      "paris",
+      "tarih",
+      "1838",
+      "ilginç bilgiler",
+      "yok artık",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Paris'in en işlek caddelerinden biri, bu fotoğrafta bomboş. Tek bir adam hariç!",
+      "cap": "Paris'in / en işlek / caddelerinden biri, / bu fotoğrafta / bomboş. / Tek bir adam / hariç!",
+      "icons": [
+        "1f4f7",
+        "1f3d9",
+        "1f9cd"
+      ],
+      "text": "Cadde bomboş, tek bir adam var!",
+      "hl": {
+        "adam": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Fotoğrafı, bin sekiz yüz otuz sekizde Lui Dagerr çekti.",
+      "cap": "Fotoğrafı, / 1838'de / Louis Daguerre / çekti.",
+      "icon": "1f4f8",
+      "value": 1838,
+      "year": true,
+      "size": 220,
+      "label": "Paris"
+    },
+    {
+      "type": "statement",
+      "say": "O yıllarda pozlama dakikalarca sürüyordu. Hareket eden atlar, arabalar ve insanlar fotoğrafta iz bırakmadı.",
+      "cap": "O yıllarda / pozlama / dakikalarca sürüyordu. / Hareket eden / atlar, arabalar / ve insanlar / fotoğrafta / iz bırakmadı.",
+      "icon": "23f3",
+      "text": "Dakikalarca pozlama",
+      "hl": {
+        "Dakikalarca": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Ama bir adam, ayakkabısını boyatırken kıpırdamadan durdu.",
+      "cap": "Ama bir adam, / ayakkabısını / boyatırken / kıpırdamadan / durdu.",
+      "icon": "1f45e",
+      "text": "Kıpırdamadı!",
+      "hl": {
+        "Kıpırdamadı!": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Böylece bilinen en eski insan fotoğrafına girdi.",
+      "cap": "Böylece / bilinen / en eski / insan fotoğrafına / girdi.",
+      "icon": "1f9cd",
+      "text": "İlk insan fotoğrafı",
+      "hl": {
+        "İlk": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "O sırada Osmanlı tahtında İkinci Mahmud oturuyordu.",
+      "cap": "O sırada / Osmanlı tahtında / II. Mahmud / oturuyordu.",
+      "icon": "1f451",
+      "text": "II. Mahmud",
+      "hl": {
+        "Mahmud": "red"
+      }
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Fotoğrafa giren bilinen ilk insan, sadece ayakkabısını boyatıyordu. Yok artık!",
+      "cap": "Fotoğrafa giren / bilinen / ilk insan, / sadece / ayakkabısını / boyatıyordu. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}
