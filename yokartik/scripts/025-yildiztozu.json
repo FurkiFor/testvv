@@ -1,0 +1,102 @@
+{
+  "id": "025-yildiztozu",
+  "theme": "pop",
+  "topic": "vücut",
+  "hook_mechanism": "imkânsız iddia (somut, soru değil) — 'ağırlığının yarısından fazlası bir yıldızın içinde üretildi'; kanıt %65 oksijen + Büyük Patlama'da yalnızca hidrojen/helyum olmasıyla ödeniyor",
+  "sources": [
+    "Natural History Museum (nhm.ac.uk), 'Are we really made of stardust?': insan vücudundaki elementlerin neredeyse tamamı bir yıldızda üretildi, birçoğu birden fazla süpernovadan geçti; Büyük Patlama'dan sonra yalnızca hidrojen, helyum ve çok az lityum vardı",
+    "Space.com (2017), 'Humans Really Are Made of Stardust': insan vücudu kütlece yaklaşık %65 oksijen"
+  ],
+  "youtube": {
+    "title": "Vücudunun yarısından fazlası bir yıldızın içinde yapıldı ⭐ #shorts",
+    "caption": "Vücut ağırlığının yaklaşık %65'i oksijen. Büyük Patlama'dan sonra evrende neredeyse sadece hidrojen ve helyum vardı; oksijen ve karbon gibi daha ağır atomlar yıldızların içinde üretildi ve yıldızlar patlayınca uzaya saçıldı. Yani gerçekten yıldız tozundan yapıldın. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #insanvücudu #yıldıztozu #uzay #bilim #ilginçbilgiler #shorts",
+    "tags": [
+      "yıldız tozu",
+      "insan vücudu",
+      "oksijen",
+      "yıldızlar",
+      "süpernova",
+      "büyük patlama",
+      "bilim",
+      "ilginç bilgiler",
+      "yok artık",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Vücudunun ağırlığının yarısından fazlası, bir yıldızın içinde üretildi!",
+      "cap": "Vücudunun / ağırlığının / yarısından fazlası, / bir yıldızın içinde / üretildi!",
+      "icons": [
+        "1f9cd",
+        "27a1",
+        "2b50"
+      ],
+      "text": "Vücudun bir yıldızda yapıldı!",
+      "hl": {
+        "yıldızda": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Vücut ağırlığının yaklaşık yüzde altmış beşi oksijen.",
+      "cap": "Vücut ağırlığının / yaklaşık %65'i / oksijen.",
+      "icon": "1f9cd",
+      "value": 65,
+      "prefix": "%",
+      "size": 240,
+      "label": "oksijen"
+    },
+    {
+      "type": "statement",
+      "say": "Ama Büyük Patlama'dan sonra evrende neredeyse sadece hidrojen ve helyum vardı.",
+      "cap": "Ama / Büyük Patlama'dan / sonra evrende / neredeyse sadece / hidrojen ve helyum / vardı.",
+      "icon": "1f30c",
+      "text": "Sadece hidrojen ve helyum",
+      "hl": {
+        "Sadece": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Oksijen ve karbon gibi daha ağır atomlar, yıldızların çekirdeğinde üretildi.",
+      "cap": "Oksijen ve karbon / gibi daha ağır / atomlar, / yıldızların / çekirdeğinde / üretildi.",
+      "icon": "2b50",
+      "text": "Yıldızın içinde pişti",
+      "hl": {
+        "Yıldızın": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Yıldızlar ölüp patlayınca, bu atomlar uzaya saçıldı.",
+      "cap": "Yıldızlar / ölüp patlayınca, / bu atomlar / uzaya saçıldı.",
+      "icon": "1f4a5",
+      "text": "Süpernova!",
+      "hl": {
+        "Süpernova!": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Güneş, Dünya ve sonunda sen, bu tozdan oluştun.",
+      "cap": "Güneş, Dünya / ve sonunda sen, / bu tozdan / oluştun.",
+      "icon": "1f30d",
+      "text": "Yıldız tozu",
+      "hl": {
+        "tozu": "red"
+      }
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Yani sen, kelimenin tam anlamıyla yıldız tozusun. Yok artık!",
+      "cap": "Yani sen, / kelimenin / tam anlamıyla / yıldız tozusun. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}

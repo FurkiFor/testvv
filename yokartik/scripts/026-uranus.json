@@ -1,0 +1,138 @@
+{
+  "id": "026-uranus",
+  "theme": "pop",
+  "topic": "uzay",
+  "hook_mechanism": "imkânsız sahne + kimliği gizli — 'bu gezegenin bir kutbunda Güneş 21 yıl batmıyor'; gezegen ve sebep (98° eğiklik, 84 yıllık yıl) sonra açılıyor",
+  "sources": [
+    "NASA Science, 'Uranus Facts': eksen eğikliği 97,77°; Güneş etrafında bir tur yaklaşık 84 Dünya yılı; her yılın yaklaşık dörtte birinde Güneş bir kutbun tam üzerinde parlar, diğer yarı 21 yıllık karanlık bir kışa girer; bir gün yaklaşık 17 saat",
+    "EarthSky (2026), 'Seasons of Uranus': eksen 98° yatık, yılı 84 Dünya yılı; bir kutup ve yarım küresi 21 yıl boyunca kesintisiz Güneş'e bakar"
+  ],
+  "youtube": {
+    "title": "Bu gezegende Güneş 21 yıl boyunca hiç batmıyor ☀️ #shorts",
+    "caption": "Uranüs'ün ekseni yaklaşık 98 derece yatık; gezegen Güneş'in etrafında yan yatmış dönüyor. Bir turu yaklaşık 84 yıl sürdüğü için her kutup yaklaşık 21 yıl kesintisiz gündüz, başka bir 21 yıl da kesintisiz gece yaşıyor. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #uranüs #uzay #gezegenler #astronomi #nasa #shorts",
+    "tags": [
+      "uranüs",
+      "uzay",
+      "gezegenler",
+      "güneş sistemi",
+      "astronomi",
+      "nasa",
+      "eksen eğikliği",
+      "ilginç bilgiler",
+      "yok artık",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Bu gezegenin bir kutbunda Güneş, yirmi bir yıl boyunca hiç batmıyor!",
+      "cap": "Bu gezegenin / bir kutbunda / Güneş, / 21 yıl boyunca / hiç batmıyor!",
+      "icons": [
+        "2600",
+        "1f550",
+        "2753"
+      ],
+      "text": "21 yıl boyunca gün batımı yok!",
+      "hl": {
+        "21": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Bu gezegen, Uranüs.",
+      "cap": "Bu gezegen, / Uranüs.",
+      "icon": "planet",
+      "text": "Uranüs",
+      "hl": {
+        "Uranüs": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Ekseni yaklaşık doksan sekiz derece yatık.",
+      "cap": "Ekseni / yaklaşık / 98 derece / yatık.",
+      "icon": "1f504",
+      "value": 98,
+      "suffix": "°",
+      "size": 260,
+      "label": "eksen eğikliği"
+    },
+    {
+      "type": "statement",
+      "say": "Yani Güneş'in etrafında yan yatmış bir top gibi dönüyor.",
+      "cap": "Yani / Güneş'in etrafında / yan yatmış / bir top gibi / dönüyor.",
+      "icon": "1f3b3",
+      "text": "Yan yatmış gezegen",
+      "hl": {
+        "Yan": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Ve bir turu, yaklaşık seksen dört yıl sürüyor.",
+      "cap": "Ve bir turu, / yaklaşık / 84 yıl / sürüyor.",
+      "icon": "1f4c5",
+      "value": 84,
+      "suffix": " YIL",
+      "size": 230,
+      "label": "bir Uranüs yılı"
+    },
+    {
+      "type": "timeline",
+      "say": "Bu yüzden her kutup, yirmi bir yıl kesintisiz gündüz, başka bir yirmi bir yıl da kesintisiz gece yaşıyor.",
+      "cap": "Bu yüzden / her kutup, / 21 yıl / kesintisiz gündüz, / başka bir 21 yıl da / kesintisiz gece / yaşıyor.",
+      "points": [
+        {
+          "at": 0,
+          "icon": "2600",
+          "label": "Yaz",
+          "year": "0. yıl",
+          "delay": 0.2
+        },
+        {
+          "at": 42,
+          "icon": "1f319",
+          "label": "Kış",
+          "year": "42. yıl",
+          "delay": 5.0
+        },
+        {
+          "at": 84,
+          "icon": "1f504",
+          "label": "Tur biter",
+          "year": "84. yıl",
+          "delay": 0.5
+        }
+      ],
+      "spans": [
+        {
+          "from": 0,
+          "to": 21,
+          "text": "21 YIL GÜNDÜZ",
+          "color": "green",
+          "side": "above",
+          "delay": 2.3
+        },
+        {
+          "from": 42,
+          "to": 63,
+          "text": "21 YIL GECE",
+          "color": "red",
+          "side": "below",
+          "delay": 5.2
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Yani orada tek bir gündüz, yirmi bir yıl sürebiliyor. Yok artık!",
+      "cap": "Yani orada / tek bir gündüz, / 21 yıl / sürebiliyor. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}

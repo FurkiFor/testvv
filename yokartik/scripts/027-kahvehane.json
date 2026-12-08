@@ -1,0 +1,128 @@
+{
+  "id": "027-kahvehane",
+  "theme": "pop",
+  "topic": "tarih",
+  "hook_mechanism": "karşılaştırma (şaşırtıcı sıralama) + Türk referansı — 'Londra'nın ilk kahvehanesi açıldığında İstanbul'dakiler neredeyse 100 yıllıktı'; Kanuni dönemi ve kurucular sonra açılıyor",
+  "sources": [
+    "Daily Sabah (2015), 'Transformation of Ottoman coffeehouses to the present': Peçevi'ye göre Halepli Hakem ve Şamlı Şems 1554'te İstanbul Tahtakale'de ilk kahvehaneleri açtı",
+    "Google Arts & Culture / Pera Müzesi, 'Coffee Break': iki kahveci 1554'te İstanbul'a geldi, Tahtakale'de kahvehane açtı",
+    "National Geographic: İstanbul'daki ilk kahvehane 1555'te Şamlı iki tüccar tarafından açıldı (kaynaklar arasında 1554/1555 farkı var; senaryoda 'civarında' denildi)",
+    "History.com, 'Coffee houses revolutions': Pasqua Rosée Londra'nın ilk kahvehanesini 1652'de açtı; Atlas Obscura: St Michael's Alley, Cornhill",
+    "Britannica, 'Süleyman the Magnificent': saltanatı 1520–1566"
+  ],
+  "youtube": {
+    "title": "Londra'dan 100 yıl önce İstanbul'da kahvehane vardı ☕ #shorts",
+    "caption": "İstanbul'un ilk kahvehanesi 1554 civarında, Kanuni Sultan Süleyman döneminde Tahtakale'de açıldı; açanlar Halepli Hakem ve Şamlı Şems'ti. Londra'nın ilk kahvehanesi ise 1652'de açıldı. Arada yaklaşık 100 yıl var. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #tarih #osmanlı #kahve #istanbul #ilginçbilgiler #shorts",
+    "tags": [
+      "kahvehane",
+      "türk kahvesi",
+      "osmanlı",
+      "istanbul",
+      "kanuni sultan süleyman",
+      "tahtakale",
+      "kahvenin tarihi",
+      "tarih",
+      "ilginç bilgiler",
+      "yok artık"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Londra'nın ilk kahvehanesi açıldığında, İstanbul'da kahvehaneler neredeyse yüz yıldır vardı!",
+      "cap": "Londra'nın / ilk kahvehanesi / açıldığında, / İstanbul'da / kahvehaneler / neredeyse / 100 yıldır vardı!",
+      "icons": [
+        "2615",
+        "1f1ec-1f1e7",
+        "1f54c"
+      ],
+      "text": "Londra mı, İstanbul mu?",
+      "hl": {
+        "İstanbul": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "İstanbul'un ilk kahvehanesi, bin beş yüz elli dört civarında Tahtakale'de açıldı.",
+      "cap": "İstanbul'un / ilk kahvehanesi, / 1554 civarında / Tahtakale'de / açıldı.",
+      "icon": "2615",
+      "value": 1554,
+      "year": true,
+      "size": 220,
+      "label": "Tahtakale"
+    },
+    {
+      "type": "statement",
+      "say": "Açanlar, Halep'ten gelen Hakem ve Şam'dan gelen Şems'ti.",
+      "cap": "Açanlar, / Halep'ten gelen / Hakem ve / Şam'dan gelen / Şems'ti.",
+      "icon": "1f468",
+      "text": "Hakem ve Şems",
+      "hl": {
+        "Şems": "red",
+        "Hakem": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Tahtta Kanuni Sultan Süleyman vardı.",
+      "cap": "Tahtta / Kanuni / Sultan Süleyman / vardı.",
+      "icon": "1f451",
+      "text": "Kanuni dönemi",
+      "hl": {
+        "Kanuni": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Londra'nın ilk kahvehanesi ise ancak bin altı yüz elli ikide açıldı.",
+      "cap": "Londra'nın / ilk kahvehanesi ise / ancak 1652'de / açıldı.",
+      "icon": "1f1ec-1f1e7",
+      "value": 1652,
+      "year": true,
+      "size": 220,
+      "color": "green",
+      "label": "Londra"
+    },
+    {
+      "type": "timeline",
+      "say": "Arada yaklaşık yüz yıl var.",
+      "cap": "Arada / yaklaşık / 100 yıl var.",
+      "points": [
+        {
+          "at": 1554,
+          "icon": "1f54c",
+          "label": "İstanbul",
+          "year": "1554",
+          "delay": 0.1
+        },
+        {
+          "at": 1652,
+          "icon": "1f1ec-1f1e7",
+          "label": "Londra",
+          "year": "1652",
+          "delay": 0.3
+        }
+      ],
+      "spans": [
+        {
+          "from": 1554,
+          "to": 1652,
+          "text": "~100 YIL",
+          "color": "red",
+          "side": "below",
+          "delay": 0.9
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Londra kahvehaneyle tanıştığında, İstanbul'unkiler neredeyse yüz yaşındaydı. Yok artık!",
+      "cap": "Londra / kahvehaneyle / tanıştığında, / İstanbul'unkiler / neredeyse / 100 yaşındaydı. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}
