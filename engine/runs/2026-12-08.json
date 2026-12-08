@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 10.27,
-      "sizeMB": 13.38
+      "sizeMB": 13.38,
+      "post_id": "p_qRdiGolnsMKL",
+      "publish_at": "2026-12-08T12:00:00+04:00"
     },
     {
       "file": "2026-12-08-2-chrome-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 10.3,
-      "sizeMB": 5.87
+      "sizeMB": 5.87,
+      "post_id": "p_z9JVOIzjWoiL",
+      "publish_at": "2026-12-08T17:00:00+04:00"
     },
     {
       "file": "2026-12-08-3-wood-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 9.87,
-      "sizeMB": 9.65
+      "sizeMB": 9.65,
+      "post_id": "p_PzcMloDOzkcD",
+      "publish_at": "2026-12-08T21:00:00+04:00"
     }
   ]
 }
