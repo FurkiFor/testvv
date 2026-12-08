@@ -26,6 +26,9 @@
 | 2026-12-07 | 022-fil | hayvan | Filler zıplayamaz; kemikler dümdüz, bilekler esnek değil; ~24 km/sa koşarken bile bir ayak hep yerde | paradoks + kimliği gizli | 28 sn | 07.12 12:00 | p_TWHIgPoundIv |
 | 2026-12-07 | 023-mars | uzay | Mars'ta gündüz gökyüzü turuncu, gün batımı mavi (Curiosity, 2015, ince toz) | çelişki (ters dünya) | 30 sn | 07.12 17:00 | p_y8LjU21wQh7j |
 | 2026-12-07 | 024-daguerre | tarih | Bilinen ilk insan fotoğrafı (Daguerre, 1838): uzun pozlamada cadde boş, ayakkabı boyatan adam görünür; o sırada Osmanlı'da II. Mahmud | imkânsız sahne (paradoks) | 34 sn | 07.12 21:00 | p__OL0ptyZ5v4_ |
+| 2026-12-08 | 025-yildiztozu | vücut | Vücut ağırlığının ~%65'i oksijen; Büyük Patlama'da yalnız H/He vardı, O ve C yıldızlarda üretildi (NHM, Space.com) | imkânsız iddia (somut) | 31 sn | 08.12 12:00 | p_RfbxdNpsVVb4 |
+| 2026-12-08 | 026-uranus | uzay | Uranüs ~98° yatık, yılı ~84 yıl; her kutup ~21 yıl kesintisiz gündüz, ~21 yıl kesintisiz gece (NASA) | imkânsız sahne + kimliği gizli | 27 sn | 08.12 17:00 | p_4titq1REp31z |
+| 2026-12-08 | 027-kahvehane | tarih | İstanbul'un ilk kahvehanesi ~1554 Tahtakale (Hakem ve Şems, Kanuni dönemi); Londra'nınki 1652 | karşılaştırma + Türk referansı | 31 sn | 08.12 21:00 | p_2eSNOs-JGXtp |
 
 > 2026-11-16: üretim yapılamadı. ElevenLabs yine "failed or incomplete payment" hatası verdi (019/020/021 için deneme, kredi düşmedi). Kervly bağlantısı düşük (yeniden bağlanmalı). Bugünün plan konuları (fil, Daguerre 1838, yıldız atomları) havuzda bekliyor; sıradaki çalışma önce hazır 019–021'i üretmeli.
 > 2026-11-17: Kervly yeniden bağlı. ElevenLabs hâlâ "failed or incomplete payment" (019/020/021 denendi, üretim başarısız, kredi düşmedi). Yeni ses üretilemediği için 14.11'de üretilmiş ama planlanamamış 016-bal / 017-fatih / 018-iss bugüne planlandı (12:00 · 17:00 · 21:00). 021-beyin hook'unda "ağırlığının" → "toplam ağırlığının" düzeltildi. Sıradaki çalışma: ödeme düzelince 019–021'i üret.
@@ -52,9 +55,11 @@
 
 > 2026-12-07: 022-fil / 023-mars / 024-daguerre üretildi (eleven_v4, Fatih; toplam ~1.342 kredi; kelime zamanları TTS çıktısından, Scribe atlandı) ve bugüne planlandı (12:00 fil · 17:00 Mars · 21:00 Daguerre). Kervly/YouTube bağlı, hata yok.
 
+> 2026-12-08: 025-yildiztozu / 026-uranus / 027-kahvehane üretildi (eleven_v4, Fatih; toplam ~1.362 kredi; kelime zamanları TTS çıktısından) ve bugüne planlandı (12:00 yıldız tozu · 17:00 Uranüs · 21:00 kahvehane). İstanbul'un ilk kahvehanesi için kaynaklar 1554/1555 diyor; senaryoda '1554 civarında' kullanıldı. Kervly/YouTube bağlı, hata yok.
+
 ## Performans
 
-Son güncelleme: 2026-12-07 09:31 (İstanbul). 019–021 ~1 günlük, ortalamalara dahil edilmedi.
+Son güncelleme: 2026-12-08 09:36 (İstanbul). 022–024 ~1 günlük, ortalamalara dahil edilmedi.
 
 | id | kategori | hook tipi | izlenme | beğeni | yorum |
 |---|---|---|---|---|---|
@@ -76,10 +81,15 @@ Son güncelleme: 2026-12-07 09:31 (İstanbul). 019–021 ~1 günlük, ortalamala
 | 016-bal | hayvan | imkânsız sahne | 903 | 5 | 0 |
 | 017-fatih | tarih | çelişki + kimliği gizli | 1.153 | 2 | 0 |
 | 018-iss | uzay | paradoks / imkânsız sahne | 1.247 | 8 | 0 |
-| 019-notron | uzay | imkânsız sahne | 785 | 0 | 0 |
-| 020-mavibalina | hayvan | paradoks + kimliği gizli | 1.070 | 3 | 0 |
-| 021-beyin | vücut | gizem + rakam | 1.046 | 6 | 0 |
+| 019-notron | uzay | imkânsız sahne | 899 | 2 | 0 |
+| 020-mavibalina | hayvan | paradoks + kimliği gizli | 1.079 | 3 | 0 |
+| 021-beyin | vücut | gizem + rakam | 1.042 | 6 | 0 |
+| 022-fil | hayvan | paradoks + kimliği gizli | 939 | 3 | 0 |
+| 023-mars | uzay | çelişki (ters dünya) | 889 | 4 | 0 |
+| 024-daguerre | tarih | imkânsız sahne (paradoks) | 925 | 4 | 0 |
 
+- 08.12: kanal 2.450 abone, 21.329 toplam izlenme (video toplamı 23.139; +~2.900 son 1 günde). 022–024 ilk günde 889–939 aralığında, hepsi benzer. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.
+- Kategori ortalaması (001–021): uzay 1.097 · hayvan 1.022 · tarih 947 · vücut 734 (021 ile toparlanıyor). Karar değişmedi: her gün 1 uzay; çelişki/paradoks/imkânsız sahne ağırlıklı; vücutta somut iddia başlığı.
 - 07.12: kanal 2.440 abone, 17.362 toplam izlenme (kanal sayacı gecikmeli; video toplamı 20.267). Kesinti sonrası ilk gün: 020-mavibalina 1.070, 021-beyin 1.046, 019-notron 785 — yayına dönüş izlenmeleri hemen geri getirdi. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.
 - Kategori ortalaması (001–018): uzay 1.136 · hayvan 1.011 · tarih 947 · vücut 631. Hook: imkânsız sahne ~1.063 · çelişki/paradoks ~1.000 · karşılaştırma 829 en zayıf. Karar değişmedi; vücut 021 (somut rakam başlığı) 1 günde 1.046 ile toparlanma sinyali verdi.
 - 06.12: kanal 2.440 abone, 17.362 toplam izlenme (+2/gün); en çok izlenen 002-venus 1.334, 010-nintendo 1.278, 018-iss 1.247. Bugün 21 gün sonra ilk yeni yayınlar (019–021).
