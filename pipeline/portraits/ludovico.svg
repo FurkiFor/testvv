@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Ludovico Sforza, Duke of Milan, in a red cap and gold-trimmed robe, smug grin">
+<defs><radialGradient id="ludovico-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#7A2E2E"/><stop offset="1" stop-color="#2A0E12"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#ludovico-bg)"/>
+<path d="M14 250 Q22 180 100 170 Q178 180 186 250Z" fill="#8E1C24"/>
+<path d="M60 250 L74 178 L100 172 L126 178 L140 250" fill="#D9A93A"/>
+<path d="M72 250 L84 182 L100 178 L116 182 L128 250" fill="#5A1016"/>
+<circle cx="100" cy="196" r="7" fill="#F2D06B" stroke="#9C7420" stroke-width="2"/>
+<rect x="88" y="146" width="24" height="30" fill="#C99572"/>
+<ellipse cx="100" cy="116" rx="34" ry="39" fill="#DDA882"/>
+<path d="M64 100 Q60 136 72 150 L78 120 Z M136 100 Q140 136 128 150 L122 120 Z" fill="#1C1210"/>
+<path d="M64 104 Q66 82 100 80 Q134 82 136 104 Q118 92 100 94 Q82 92 64 104Z" fill="#1C1210"/>
+<path d="M58 88 Q60 56 100 54 Q140 56 142 88 Q100 76 58 88Z" fill="#C4232E"/>
+<path d="M58 88 Q100 76 142 88" stroke="#8E1820" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="100" cy="60" r="5" fill="#F2D06B"/>
+<path d="M78 104 Q86 99 95 104 M105 104 Q114 99 122 104" stroke="#1C1210" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="87" cy="113" rx="4.5" ry="3" fill="#1E120A"/><ellipse cx="113" cy="113" rx="4.5" ry="3" fill="#1E120A"/>
+<path d="M100 114 Q94 128 99 131 Q105 133 107 127" stroke="#A86E4E" stroke-width="2.6" fill="#D49A76" stroke-linecap="round"/>
+<path d="M84 140 Q100 152 118 138" stroke="#5A1E1E" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M112 140 Q118 138 121 134" stroke="#5A1E1E" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

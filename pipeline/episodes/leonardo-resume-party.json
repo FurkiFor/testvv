@@ -1,0 +1,122 @@
+{
+ "slug": "leonardo-resume-party",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Leonardo da Vinci's job application was mostly WEAPONS 💣 #shorts",
+  "caption": "Leonardo da Vinci's résumé: 90% war machines, 10% \"oh and I paint\" 💣\n\nWhat's the WORST job u got hired for instead? 👇\n\nParody · fictional chat. Based on history: around 1482 Leonardo wrote to Ludovico Sforza, ruler of Milan, listing his skills: portable bridges, light cannons, armored wagons that break through enemy lines. Painting and sculpture come almost at the very end (\"in painting, I can do as much as anyone\"). At the Milan court he also staged festivals, like the 1490 \"Festa del Paradiso\" celebrating the wedding of Ludovico's nephew Gian Galeazzo Sforza.\n\n#leonardodavinci #davinci #funnyhistory #historymemes #funnytexts #jobapplication #shorts",
+  "tags": [
+   "leonardo da vinci",
+   "da vinci",
+   "leonardo da vinci letter",
+   "ludovico sforza",
+   "leonardo resume",
+   "funny history",
+   "history memes",
+   "history group chat",
+   "funny texts",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1414",
+  "glow": "#D9A93A",
+  "footer": "💣 1482 · MILAN",
+  "footerColor": "#D9A93A",
+  "stamp": "HIRED",
+  "music": "cancan"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Leonardo 🎨",
+  "label": "LEONARDO",
+  "portrait": "leonardo.svg",
+  "face": "38 48 124 124",
+  "voice": "bm_lewis",
+  "speed": 1.25,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Duke of Milan 👑",
+  "label": "THE DUKE",
+  "portrait": "ludovico.svg",
+  "face": "44 44 112 112",
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.2,
+  "status": "last seen planning a party",
+  "subtitle": "Ludovico Sforza",
+  "about": "we're hiring 🎉",
+  "aboutDate": "1482"
+ },
+ "notifications": [
+  "impressive",
+  "anything else?"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "MILAN · 1482"
+  },
+  {
+   "k": "out",
+   "text": "hire me. i build bridges, cannons, TANKS 💣",
+   "say": "Hire me. I build bridges, cannons, tanks.",
+   "time": "10:12 AM"
+  },
+  {
+   "k": "in",
+   "text": "impressive. anything else?",
+   "say": "Impressive. Anything else?",
+   "time": "10:14 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "oh and i paint. i guess 🎨",
+   "say": "Oh, and I paint. I guess.",
+   "time": "10:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "perfect. ur hired 🤝",
+   "say": "Perfect. You're hired.",
+   "time": "10:15 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "which war first 😎",
+   "say": "Which war first?",
+   "time": "10:15 AM"
+  },
+  {
+   "k": "in",
+   "text": "my nephew's wedding. decorate the PARTY 🎉",
+   "say": "My nephew's wedding. Decorate the party.",
+   "el_say": "My nephew's wedding. [laughs] Decorate the party.",
+   "time": "10:16 AM",
+   "typing": 0.8,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "LISTED 10 WAR MACHINES",
+  "bottom": "GOT HIRED AS PARTY PLANNER",
+  "chips": [
+   "Tanks built: 0 💣",
+   "Parties planned: ✅ 🎉"
+  ],
+  "say": "Ten war machines. Party planner."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

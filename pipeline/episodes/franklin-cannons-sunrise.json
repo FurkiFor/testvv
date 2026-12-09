@@ -1,0 +1,115 @@
+{
+ "slug": "franklin-cannons-sunrise",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Ben Franklin wanted CANNONS to wake you up 💥 #shorts",
+  "caption": "Ben Franklin vs the snooze button 💥\n\nMorning person or night owl? Pick one 👇\n\nParody · fictional chat. Based on history: in 1784 Franklin published a satirical letter in the Journal de Paris (\"An Economical Project\"). Woken by a noise at 6 a.m., he found the sun already up and joked that Paris could save 64 million pounds of candles if people got up with the sun: tax window shutters, ration candles, ring bells at sunrise, and fire cannons in every street if that's not enough. He did NOT invent daylight saving time; the U.S. first adopted it in 1918.\n\n#benjaminfranklin #daylightsavingtime #funnyhistory #historymemes #funnytexts #morningperson #shorts",
+  "tags": [
+   "benjamin franklin",
+   "ben franklin",
+   "daylight saving time",
+   "franklin daylight saving",
+   "an economical project",
+   "funny history",
+   "history memes",
+   "history group chat",
+   "funny texts",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1B2A3A",
+  "glow": "#F2B53C",
+  "footer": "☀️ 1784 · PARIS",
+  "footerColor": "#F2B53C",
+  "stamp": "SNOOZED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Ben Franklin ⚡",
+  "label": "BEN FRANKLIN",
+  "portrait": "franklin.svg",
+  "face": "40 46 120 120",
+  "voice": "bm_george",
+  "speed": 1.25,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Neighbor 😴",
+  "label": "NEIGHBOR",
+  "portrait": "landlord.svg",
+  "face": "50 30 100 100",
+  "voice": "am_eric",
+  "speed": 1.25,
+  "el_voice": "2UyW0L6yjNuo3ZH3XnoV",
+  "el_speed": 1.2,
+  "status": "last seen asleep. hopefully",
+  "subtitle": "Lives next to Ben (unfortunately)",
+  "about": "do not disturb 🌙",
+  "aboutDate": "1784"
+ },
+ "notifications": [
+  "ben it's 6 AM",
+  "why"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PARIS · 1784"
+  },
+  {
+   "k": "out",
+   "text": "the SUN is already up ☀️ at 6 AM",
+   "say": "The sun is already up!",
+   "time": "6:02 AM"
+  },
+  {
+   "k": "out",
+   "text": "new plan: bells at sunrise. cannons if u snooze 💥",
+   "say": "New plan. Bells at sunrise. Cannons if you snooze.",
+   "time": "6:03 AM"
+  },
+  {
+   "k": "in",
+   "text": "CANNONS?? to save CANDLES??",
+   "say": "Cannons? To save candles?",
+   "el_say": "[shouting] Cannons? To save candles?",
+   "time": "6:04 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "64 million pounds of candles 🕯️",
+   "say": "Sixty four million pounds of candles.",
+   "time": "6:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "relax. nobody will EVER change the clocks 🙄",
+   "say": "Relax. Nobody will ever change the clocks.",
+   "time": "6:05 AM",
+   "typing": 0.8,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "1918: AMERICA DID",
+  "bottom": "U LOST AN HOUR OF SLEEP",
+  "chips": [
+   "Candles saved: 64M 🕯️",
+   "Sleep saved: 0 😴"
+  ],
+  "say": "Nineteen eighteen. America did."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
