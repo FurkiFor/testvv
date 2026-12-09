@@ -14,6 +14,14 @@ havuzdaki başka bir konuyla değiştir ve özette belirt. Kullanılan satırı 
 | 15 Kas Paz | ✅ p_T_FWngqvR6JG (06.12 12:00) 021-beyin Vücut: beyin ~%2 ağırlık, ~%20 enerji | ✅ p_06e8ym9YC9q9 (06.12 17:00) 019-notron Uzay: şeker küpü kadar nötron yıldızı maddesi ~1 milyar ton (NASA: 'bir dağ kadar') | ✅ p_FngapmiqnCut (06.12 21:00) 020-mavibalina Hayvan: bilinen en büyük kalp dakikada 2 kez atabiliyor ("araba boyutu" abartı; ROM/Live Science: 180 kg, golf arabası) |
 | 16 Kas Pzt | ✅ p_TWHIgPoundIv (07.12 12:00) 022-fil Hayvan: filler zıplayamaz | ✅ p__OL0ptyZ5v4_ (07.12 21:00) 024-daguerre Tarih: fotoğrafa giren ilk insan (1838, Daguerre) | ✅ p_RfbxdNpsVVb4 (08.12 12:00) 025-yildiztozu Vücut: ağırlığın yarısından fazlası yıldızlarda üretildi |
 
+# Hazır senaryolar (ses bekliyor)
+
+2026-12-09'da yazıldı ve doğrulandı; ElevenLabs kotası bittiği için seslendirilemedi. Sıradaki çalışma önce bunları üretsin
+(önerilen slot: 12:00 kalp · 17:00 denizanası · 21:00 Jüpiter):
+- `scripts/028-kalp.json` — Vücut: kalp günde ~100.000 atış, ~7.500 L kan (1.500 bidon), ömürde ~2,5 milyar atış (~396 kredi)
+- `scripts/029-denizanasi.json` — Hayvan: ölümsüz denizanası polipe geri dönüyor (~501 kredi)
+- `scripts/030-jupiter.json` — Uzay: Büyük Kırmızı Leke, 1831'den beri gözleniyor, eskiden 3 Dünya sığardı (~424 kredi)
+
 # Konu havuzu (kullanınca LOG.md'ye yaz, buradan sil)
 
 Kural: her gün 3 video, 3 FARKLI kategori. Kategoriler: uzay/bilim · tarih · insan vücudu · hayvanlar/doğa.
@@ -22,7 +30,6 @@ Tartışmalı ya da "efsane" olduğu bilinen bilgileri (Çin Seddi uzaydan gör�
 ancak "yanlış bildiğimiz şey" formatında çürütmek için kullanılabilir.
 
 ## Uzay / bilim
-- Jüpiter'in Büyük Kırmızı Leke'si Dünya'dan büyük bir fırtına (NASA ile doğrula)
 - Uzayda iki temiz metal parça birbirine değince kendiliğinden kaynayabilir (soğuk kaynak; ESA ile doğrula)
 - Yıldırım kanalı Güneş yüzeyinden yaklaşık 5 kat sıcak (NOAA/NWS ile doğrula)
 
@@ -34,12 +41,10 @@ ancak "yanlış bildiğimiz şey" formatında çürütmek için kullanılabilir.
 - Kleopatra (yapıldı)
 
 ## İnsan vücudu
-- Kalbin günde yaklaşık 100.000 kez atıyor (ömür boyu 2,5+ milyar)
 - ⚠️ Kan damarları ~100.000 km rakamı tartışmalı (eski bir tahmin, yeni hesaplar çok daha kısa) — yalnızca "yanlış bildiğimiz şey" formatında, güncel kaynakla kullan
 - Kemik, aynı ağırlıktaki betondan daha dayanıklı
 - Gözün saniyede kaç kez kırpılıyor / hayatında yıllarca gözün kapalı geçiyor
 
 ## Hayvanlar / doğa
 - Penguenler neredeyse yalnızca Güney Yarımküre'de yaşar; doğada kutup ayısıyla hiç karşılaşmazlar (NatGeo ile doğrula)
-- Turritopsis dohrnii denizanası yaşlanınca gençliğe dönebiliyor, 'ölümsüz denizanası' (NatGeo/Smithsonian ile doğrula)
 - Köpekbalıkları ağaçlardan eski (yapıldı)

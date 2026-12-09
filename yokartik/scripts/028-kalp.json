@@ -1,0 +1,105 @@
+{
+  "id": "028-kalp",
+  "theme": "pop",
+  "topic": "vücut",
+  "hook_mechanism": "rakam (somut imkânsız görüntü) + kimliği gizli — 'vücudunda her gün 1.500 bidon dolduracak kadar kan pompalayan bir pompa var'; organ (kalp) sonra açılıyor",
+  "sources": [
+    "GWU Heart & Vascular Institute, 'Heart Facts': 'Each day an average heart beats 100,000 times and pumps 2,000 gallons of blood' (2.000 galon ≈ 7.570 litre); 'A heart will beat 2.5 billion times in an 80-year life'",
+    "Cleveland Clinic, 'Fun Facts About Your Heart' (2023): kalp günde yaklaşık 100.000 kez atar; dakikada yaklaşık 5,7 litre kan pompalar; yetişkin kalbi kenetlenmiş iki el büyüklüğündedir; ömür boyu 2,6 milyardan fazla atış",
+    "1.500 bidon: 7.500 litre / 5 litrelik bidon (hesap)"
+  ],
+  "youtube": {
+    "title": "Kalbin her gün 1.500 bidon dolduracak kadar kan pompalıyor 🫀 #shorts",
+    "caption": "Kalbin günde yaklaşık 100.000 kez atıyor ve yaklaşık 7.500 litre kan pompalıyor; bu, 5 litrelik 1.500 bidon demek. 80 yıllık bir ömürde yaklaşık 2,5 milyar kez atıyor. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #kalp #insanvücudu #bilim #sağlık #ilginçbilgiler #shorts",
+    "tags": [
+      "kalp",
+      "insan vücudu",
+      "kalp atışı",
+      "kan dolaşımı",
+      "biyoloji",
+      "sağlık",
+      "bilim",
+      "ilginç bilgiler",
+      "yok artık",
+      "shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[curious] Vücudunda, her gün bin beş yüz bidon dolduracak kadar kan pompalayan bir organ var!",
+      "cap": "Vücudunda, / her gün / 1.500 bidon / dolduracak kadar / kan pompalayan / bir organ var!",
+      "icons": [
+        "1fa78",
+        "1f6b0",
+        "2753"
+      ],
+      "text": "Her gün 1.500 bidon kan!",
+      "hl": {
+        "1.500": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Bu organ, kalbin. Büyüklüğü, kenetlenmiş iki elin kadar.",
+      "cap": "Bu organ, / kalbin. / Büyüklüğü, / kenetlenmiş / iki elin kadar.",
+      "icon": "1fac0",
+      "text": "Kalbin",
+      "hl": {
+        "Kalbin": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Günde yaklaşık yüz bin kez atıyor.",
+      "cap": "Günde / yaklaşık / 100.000 kez / atıyor.",
+      "icon": "1f493",
+      "value": 100000,
+      "size": 220,
+      "label": "atış / gün"
+    },
+    {
+      "type": "number",
+      "say": "Ve her gün yaklaşık yedi bin beş yüz litre kan pompalıyor.",
+      "cap": "Ve her gün / yaklaşık / 7.500 litre / kan pompalıyor.",
+      "icon": "1fa78",
+      "value": 7500,
+      "suffix": " L",
+      "size": 230,
+      "color": "green",
+      "label": "her gün"
+    },
+    {
+      "type": "number",
+      "say": "Bu, beş litrelik bin beş yüz bidon demek.",
+      "cap": "Bu, / 5 litrelik / 1.500 bidon / demek.",
+      "icon": "1f6b0",
+      "value": 1500,
+      "suffix": " BİDON",
+      "size": 170,
+      "label": "5 litrelik"
+    },
+    {
+      "type": "number",
+      "say": "Seksen yıllık bir ömürde ise yaklaşık iki buçuk milyar kez atıyor.",
+      "cap": "80 yıllık / bir ömürde ise / yaklaşık / 2,5 milyar kez / atıyor.",
+      "icon": "23f3",
+      "value": 2.5,
+      "decimals": 1,
+      "suffix": " MİLYAR",
+      "size": 180,
+      "color": "green",
+      "label": "80 yılda atış"
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Ve hiç mola vermeden. Yok artık!",
+      "cap": "Ve hiç / mola vermeden. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}

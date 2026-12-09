@@ -57,20 +57,22 @@
 
 > 2026-12-08: 025-yildiztozu / 026-uranus / 027-kahvehane üretildi (eleven_v4, Fatih; toplam ~1.362 kredi; kelime zamanları TTS çıktısından) ve bugüne planlandı (12:00 yıldız tozu · 17:00 Uranüs · 21:00 kahvehane). İstanbul'un ilk kahvehanesi için kaynaklar 1554/1555 diyor; senaryoda '1554 civarında' kullanıldı. Kervly/YouTube bağlı, hata yok.
 
+> 2026-12-09: üretim yapılamadı — ElevenLabs aylık kotası bitti ("exceeds your quota of 10000; 3 credits remaining"). 028-kalp (396 kredi), 029-denizanasi (501), 030-jupiter (424) denendi; üçü de başarısız, kredi düşmedi, tekrar denenmedi. Senaryolar hazır ve kaynaklarla doğrulandı (GWU/Cleveland Clinic, NHM Londra, NASA/JPL); kota yenilenince ya da paket yükseltilince doğrudan seslendirilebilir (toplam ~1.321 kredi). Kervly/YouTube bağlı, takvimde bugün gönderi yok, hata yok.
+
 ## Performans
 
-Son güncelleme: 2026-12-08 09:36 (İstanbul). 022–024 ~1 günlük, ortalamalara dahil edilmedi.
+Son güncelleme: 2026-12-09 09:30 (İstanbul). 025–027 ~1 günlük, ortalamalara dahil edilmedi.
 
 | id | kategori | hook tipi | izlenme | beğeni | yorum |
 |---|---|---|---|---|---|
 | 001-kleopatra | tarih | soru | 897 | 6 | 1 |
 | 002-venus | uzay | çelişki | 1.334 | 8 | 0 |
 | 003-kopekbaligi | hayvan | çelişki (sahne) | 1.078 | 7 | 1 |
-| 004-kemikler | vücut | gizem (kayıp) | 1.126 | 10 | 0 |
+| 004-kemikler | vücut | gizem (kayıp) | 1.128 | 10 | 0 |
 | 005-mamut | tarih | yanlış bilinen (hata) | 1.029 | 6 | 1 |
 | 006-saturn | uzay | imkânsız sahne / varsayım | 1.086 | 6 | 0 |
-| 007-kutupayisi | hayvan | paradoks (çelişki) | 1.165 | 7 | 0 |
-| 008-gunes | uzay | imkânsız sahne | 1.214 | 8 | 0 |
+| 007-kutupayisi | hayvan | paradoks (çelişki) | 1.166 | 7 | 0 |
+| 008-gunes | uzay | imkânsız sahne | 1.215 | 8 | 0 |
 | 009-oxford | tarih | karşılaştırma | 376 | 1 | 0 |
 | 010-nintendo | tarih | karşılaştırma (şaşırtıcı yaş) | 1.282 | 9 | 1 |
 | 011-ahtapot | hayvan | gizem (kimliği gizli) | 694 | 1 | 0 |
@@ -81,13 +83,18 @@ Son güncelleme: 2026-12-08 09:36 (İstanbul). 022–024 ~1 günlük, ortalamala
 | 016-bal | hayvan | imkânsız sahne | 903 | 5 | 0 |
 | 017-fatih | tarih | çelişki + kimliği gizli | 1.153 | 2 | 0 |
 | 018-iss | uzay | paradoks / imkânsız sahne | 1.247 | 8 | 0 |
-| 019-notron | uzay | imkânsız sahne | 899 | 2 | 0 |
-| 020-mavibalina | hayvan | paradoks + kimliği gizli | 1.079 | 3 | 0 |
-| 021-beyin | vücut | gizem + rakam | 1.042 | 6 | 0 |
-| 022-fil | hayvan | paradoks + kimliği gizli | 939 | 3 | 0 |
-| 023-mars | uzay | çelişki (ters dünya) | 889 | 4 | 0 |
-| 024-daguerre | tarih | imkânsız sahne (paradoks) | 925 | 4 | 0 |
+| 019-notron | uzay | imkânsız sahne | 1.141 | 2 | 0 |
+| 020-mavibalina | hayvan | paradoks + kimliği gizli | 1.080 | 3 | 0 |
+| 021-beyin | vücut | gizem + rakam | 1.212 | 7 | 0 |
+| 022-fil | hayvan | paradoks + kimliği gizli | 986 | 5 | 0 |
+| 023-mars | uzay | çelişki (ters dünya) | 1.021 | 5 | 0 |
+| 024-daguerre | tarih | imkânsız sahne (paradoks) | 921 | 4 | 0 |
+| 025-yildiztozu | vücut | imkânsız iddia (somut) | 1.013 | 6 | 0 |
+| 026-uranus | uzay | imkânsız sahne + kimliği gizli | 1.041 | 4 | 0 |
+| 027-kahvehane | tarih | karşılaştırma + Türk referansı | 885 | 5 | 0 |
 
+- 09.12: kanal 2.450 abone, 23.314 toplam izlenme (video toplamı 26.670; +~3.500 son 1 günde). İlk günde 026-uranus 1.041, 025-yildiztozu 1.013 (vücut için iyi — somut iddia başlığı işliyor), 027-kahvehane 885. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247. 021-beyin 1.212'ye çıktı.
+- Kategori ortalaması (001–024): uzay 1.121 · hayvan 1.017 · tarih 943 · vücut 777 (son iki vücut videosu 1.212 ve 1.013 — somut rakam/iddia başlığıyla toparlandı). Karar değişmedi: her gün 1 uzay; çelişki/paradoks/imkânsız sahne ağırlıklı; karşılaştırma hook'u en zayıf (027 de 885).
 - 08.12: kanal 2.450 abone, 21.329 toplam izlenme (video toplamı 23.139; +~2.900 son 1 günde). 022–024 ilk günde 889–939 aralığında, hepsi benzer. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.
 - Kategori ortalaması (001–021): uzay 1.097 · hayvan 1.022 · tarih 947 · vücut 734 (021 ile toparlanıyor). Karar değişmedi: her gün 1 uzay; çelişki/paradoks/imkânsız sahne ağırlıklı; vücutta somut iddia başlığı.
 - 07.12: kanal 2.440 abone, 17.362 toplam izlenme (kanal sayacı gecikmeli; video toplamı 20.267). Kesinti sonrası ilk gün: 020-mavibalina 1.070, 021-beyin 1.046, 019-notron 785 — yayına dönüş izlenmeleri hemen geri getirdi. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.

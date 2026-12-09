@@ -1,0 +1,123 @@
+{
+  "id": "030-jupiter",
+  "theme": "pop",
+  "topic": "uzay",
+  "hook_mechanism": "imkânsız sahne + kimliği gizli — 'Dünya'dan büyük bir fırtına en az 195 yıldır dinmedi'; gezegen ve fırtınanın adı sonra açılıyor, sonda 'eskiden 3 Dünya sığardı' sürprizi",
+  "sources": [
+    "NASA JPL (2017), 'NASA's Juno Spacecraft Spots Jupiter's Great Red Spot': 16.350 km genişlik (3 Nisan 2017), Dünya'nın 1,3 katı; 1830'dan beri izleniyor",
+    "NASA Science (2018), 'Jupiter's Great Red Spot Getting Taller as it Shrinks': ilk doğrulanmış gözlem 1831; bir zamanlar 'üç Dünya'yı yutacak kadar' büyüktü; şimdi 'bir Dünya'dan biraz fazlası' sığacak kadar; 1878'den beri sürekli ölçülüyor"
+  ],
+  "youtube": {
+    "title": "Dünya'dan büyük bir fırtına 195 yıldır dinmiyor 🌪️ #shorts",
+    "caption": "Jüpiter'in Büyük Kırmızı Leke'si, Dünya'dan geniş dev bir fırtına. İlk kesin gözlemi 1831'de yapıldı ve hâlâ esiyor. 2017'de genişliği yaklaşık 16.350 km'ydi; eskiden içine 3 Dünya sığıyordu, şimdi yavaş yavaş küçülüyor. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #jüpiter #uzay #nasa #astronomi #gezegenler #shorts",
+    "tags": [
+      "jüpiter",
+      "büyük kırmızı leke",
+      "uzay",
+      "fırtına",
+      "nasa",
+      "juno",
+      "gezegenler",
+      "astronomi",
+      "ilginç bilgiler",
+      "yok artık"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[surprised] Dünya'dan daha büyük bir fırtına, en az yüz doksan beş yıldır hiç dinmedi!",
+      "cap": "Dünya'dan / daha büyük / bir fırtına, / en az 195 yıldır / hiç dinmedi!",
+      "icons": [
+        "1f32a",
+        "1f30d",
+        "2753"
+      ],
+      "text": "195 yıldır dinmeyen fırtına!",
+      "hl": {
+        "195": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Bu fırtına, Jüpiter'in Büyük Kırmızı Leke'si.",
+      "cap": "Bu fırtına, / Jüpiter'in / Büyük Kırmızı / Leke'si.",
+      "icon": "planet",
+      "text": "Büyük Kırmızı Leke",
+      "hl": {
+        "Kırmızı": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Genişliği yaklaşık on altı bin kilometre; içine bir Dünya sığar.",
+      "cap": "Genişliği / yaklaşık / 16.000 kilometre; / içine bir Dünya / sığar.",
+      "icon": "1f4cf",
+      "value": 16000,
+      "suffix": " KM",
+      "size": 175,
+      "label": "Dünya'nın 1,3 katı"
+    },
+    {
+      "type": "timeline",
+      "say": "İlk kesin gözlemi bin sekiz yüz otuz birde yapıldı ve fırtına hâlâ esiyor.",
+      "cap": "İlk kesin / gözlemi / 1831'de / yapıldı / ve fırtına / hâlâ esiyor.",
+      "points": [
+        {
+          "at": 1831,
+          "icon": "1f52d",
+          "label": "İlk gözlem",
+          "year": "1831",
+          "delay": 0.3
+        },
+        {
+          "at": 2026,
+          "icon": "1f32a",
+          "label": "Bugün",
+          "year": "2026",
+          "delay": 3.0
+        }
+      ],
+      "spans": [
+        {
+          "from": 1831,
+          "to": 2026,
+          "text": "195 YIL",
+          "color": "red",
+          "side": "below",
+          "delay": 3.5
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "say": "Üstelik eskiden o kadar büyüktü ki, içine üç Dünya sığardı.",
+      "cap": "Üstelik / eskiden / o kadar büyüktü ki, / içine 3 Dünya / sığardı.",
+      "icon": "1f30d",
+      "text": "Eskiden 3 Dünya!",
+      "hl": {
+        "3": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Şimdi yavaş yavaş küçülüyor.",
+      "cap": "Şimdi / yavaş yavaş / küçülüyor.",
+      "icon": "1f4c9",
+      "text": "Küçülüyor",
+      "hl": {
+        "Küçülüyor": "red"
+      }
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Ama yine de, Dünya'dan büyük bir fırtına. Yok artık!",
+      "cap": "Ama yine de, / Dünya'dan büyük / bir fırtına. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "029-denizanasi",
+  "theme": "pop",
+  "topic": "hayvan",
+  "hook_mechanism": "imkânsız iddia + kimliği gizli — 'bu hayvan yaşlanınca ölmüyor, yeniden gençliğine dönüyor'; hayvan ve mekanizma (polipe dönüş) sonra açılıyor",
+  "sources": [
+    "Natural History Museum (Londra), 'The immortal jellyfish: the secret to cheating death': Turritopsis dohrnii yaklaşık 4,5 mm; hasar gördüğünde ya da açlık gibi strese girdiğinde büzülür, dokunaçlarını emer, kiste dönüşür ve 24–36 saat içinde polipe (önceki yaşam evresi) geri döner; Kubota'nın kolonileri iki yılda 10 keze kadar gençleşti; balık ve kaplumbağalara av olabilir; 'ideal koşullarda yaşlılıktan hiç ölmeyebilir'",
+    "Discover Magazine, 'The immortal jellyfish cheats death by reverting to a polyp when injured or stressed'"
+  ],
+  "youtube": {
+    "title": "Bu hayvan yaşlanınca ölmüyor, yeniden gençleşiyor 🪼 #shorts",
+    "caption": "Turritopsis dohrnii, yani 'ölümsüz denizanası', yaralandığında ya da aç kaldığında büzülüp yaklaşık bir buçuk gün içinde yavru evresi olan polipe geri dönüyor. Bir laboratuvarda koloniler 2 yılda 10 keze kadar gençleşti. Av olmazsa yaşlılıktan hiç ölmeyebilir. Bilmeyen arkadaşına gönder 👇\n\n#yokartık #denizanası #hayvanlar #doğa #okyanus #bilim #shorts",
+    "tags": [
+      "ölümsüz denizanası",
+      "turritopsis dohrnii",
+      "denizanası",
+      "hayvanlar",
+      "okyanus",
+      "deniz canlıları",
+      "doğa",
+      "bilim",
+      "ilginç bilgiler",
+      "yok artık"
+    ]
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "say": "[surprised] Bu hayvan yaşlanınca ölmüyor, yeniden gençliğine dönüyor!",
+      "cap": "Bu hayvan / yaşlanınca / ölmüyor, / yeniden / gençliğine / dönüyor!",
+      "icons": [
+        "1f474",
+        "1f501",
+        "1f476"
+      ],
+      "text": "Ölmek yerine gençleşiyor!",
+      "hl": {
+        "gençleşiyor!": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Adı, Turritopsis dohrnii. Yani ölümsüz denizanası.",
+      "cap": "Adı, / Turritopsis dohrnii. / Yani / ölümsüz / denizanası.",
+      "icon": "1fabc",
+      "text": "Ölümsüz denizanası",
+      "hl": {
+        "Ölümsüz": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Boyu yaklaşık dört buçuk milimetre; serçe parmağının tırnağından bile küçük.",
+      "cap": "Boyu / yaklaşık / 4,5 milimetre; / serçe parmağının / tırnağından / bile küçük.",
+      "icon": "1f4cf",
+      "value": 4.5,
+      "decimals": 1,
+      "suffix": " MM",
+      "size": 230,
+      "label": "boyu"
+    },
+    {
+      "type": "statement",
+      "say": "Yaralanınca ya da aç kalınca, dokunaçlarını içine çekip küçük bir top gibi büzülüyor.",
+      "cap": "Yaralanınca / ya da aç kalınca, / dokunaçlarını / içine çekip / küçük bir top gibi / büzülüyor.",
+      "icon": "1f300",
+      "text": "Büzülüp top oluyor",
+      "hl": {
+        "top": "red"
+      }
+    },
+    {
+      "type": "statement",
+      "say": "Yaklaşık bir buçuk gün içinde de, yavru evresi olan polipe geri dönüyor.",
+      "cap": "Yaklaşık / bir buçuk gün / içinde de, / yavru evresi olan / polipe / geri dönüyor.",
+      "icon": "1f501",
+      "text": "Yeniden yavru!",
+      "hl": {
+        "yavru!": "red"
+      }
+    },
+    {
+      "type": "number",
+      "say": "Bir laboratuvarda, koloniler iki yılda on keze kadar gençleşti.",
+      "cap": "Bir laboratuvarda, / koloniler / 2 yılda / 10 keze kadar / gençleşti.",
+      "icon": "1f9ea",
+      "value": 10,
+      "suffix": " KEZ",
+      "size": 250,
+      "color": "green",
+      "label": "2 yılda gençleşme"
+    },
+    {
+      "type": "outro",
+      "say": "[excited] Bir balığa yem olmazsa, belki de yaşlılıktan hiç ölmeyecek. Yok artık!",
+      "cap": "Bir balığa / yem olmazsa, / belki de / yaşlılıktan / hiç ölmeyecek. / Yok artık!",
+      "icon": "1f92f",
+      "text": "Bilmeyen arkadaşına gönder",
+      "hl": {
+        "gönder": "red"
+      }
+    }
+  ]
+}
