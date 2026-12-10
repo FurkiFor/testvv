@@ -61,7 +61,7 @@ for (let i = 0; i < count; i++) {
   // Prefer a seed whose style and title are both fresh; fall back to a fresh title.
   const base = fnv(`${date}#${i}`);
   let seed = base, meta, fallback = null;
-  for (let attempt = 0; attempt < 16; attempt++) {
+  for (let attempt = 0; attempt < 64; attempt++) {
     const cand = (base + attempt * 7919) >>> 0;
     const s = await openScene({ family, seed: cand, width: 64, height: 114 });
     const m = s.info.meta;
