@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Side-eyeing Mary Ball Washington, George Washington's mother, in a colonial mob cap, illustration">
+<defs><linearGradient id="marywash-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD2E4"/><stop offset="1" stop-color="#3E5670"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#marywash-bg)"/>
+<path d="M18 250 Q26 186 100 178 Q174 186 182 250Z" fill="#4C5B78"/>
+<path d="M58 190 Q100 226 142 190 L134 182 Q100 206 66 182Z" fill="#F6F2EA"/>
+<path d="M92 206 L100 250 L108 206Z" fill="#F6F2EA" opacity=".85"/>
+<rect x="89" y="148" width="22" height="34" fill="#E2B796"/>
+<ellipse cx="100" cy="116" rx="30" ry="37" fill="#EBC4A4"/>
+<path d="M70 108 Q68 86 82 80 L118 80 Q132 86 130 108 Q122 92 100 92 Q78 92 70 108Z" fill="#B8B4B0"/>
+<path d="M54 96 Q52 50 100 46 Q148 50 146 96 Q150 104 140 106 Q138 74 100 72 Q62 74 60 106 Q50 104 54 96Z" fill="#FFFFFF"/>
+<path d="M54 98 q6 -8 12 0 q6 -8 12 0" stroke="#D8D4CC" stroke-width="2" fill="none"/>
+<path d="M122 98 q6 -8 12 0 q6 -8 12 0" stroke="#D8D4CC" stroke-width="2" fill="none"/>
+<path d="M62 72 Q100 58 138 72" stroke="#3B6EA8" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M134 70 l14 -8 l-2 14Z" fill="#3B6EA8"/>
+<path d="M76 104 L96 106" stroke="#7A7068" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 100 L124 96" stroke="#7A7068" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="87" cy="115" rx="6.5" ry="2.8" fill="#fff"/><ellipse cx="113" cy="114" rx="6.5" ry="3.4" fill="#fff"/>
+<circle cx="91.5" cy="115" r="2.4" fill="#2A1A10"/><circle cx="117.5" cy="114" r="2.6" fill="#2A1A10"/>
+<path d="M80 112 L94 112.5" stroke="#D2A688" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M99 118 Q104 128 98 131" stroke="#C99A7C" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M84 124 Q80 132 84 138" stroke="#D2A688" stroke-width="2" fill="none"/><path d="M116 124 Q120 132 116 138" stroke="#D2A688" stroke-width="2" fill="none"/>
+<path d="M89 142 Q100 138 112 143" stroke="#8A3F3A" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

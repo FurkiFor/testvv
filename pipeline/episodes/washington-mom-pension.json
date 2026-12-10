@@ -1,0 +1,115 @@
+{
+ "slug": "washington-mom-pension",
+ "format": "v3-R",
+ "youtube": {
+  "title": "George Washington's mom asked Virginia for MONEY 💀 #shorts",
+  "caption": "George Washington was busy winning a war. His mom had other plans 💀\n\nWhat's the most embarrassing thing YOUR mom ever did? Comment it 👇\n\nParody · fictional chat. Based on history: in 1781 Virginia's Speaker Benjamin Harrison warned Washington that his mother Mary Ball Washington was seeking a pension from the state, saying she couldn't support herself. Washington wrote back asking that \"all proceedings on it may be stopped\" and said she had \"an ample income of her own\" (he had also bought her a house in Fredericksburg).\n\n#georgewashington #momtexts #funnytexts #historymemes #funnyhistory #americanhistory #shorts",
+  "tags": [
+   "george washington",
+   "george washington mom",
+   "mary ball washington",
+   "mom texts",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "american history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16223A",
+  "glow": "#C8A050",
+  "footer": "🇺🇸 1781 · VIRGINIA",
+  "footerColor": "#C8A050",
+  "stamp": "MOM'D",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "George 🇺🇸",
+  "label": "GEORGE WASHINGTON",
+  "portrait": "washington.svg",
+  "face": "42 44 116 116",
+  "voice": "am_adam",
+  "speed": 1.15,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Mom 🫖",
+  "label": "MOM",
+  "portrait": "mary-washington.svg",
+  "face": "44 44 112 112",
+  "voice": "bf_isabella",
+  "speed": 1.12,
+  "el_voice": "QnYI2oCbco37NvlkNHTK",
+  "el_speed": 1.1,
+  "status": "last seen telling the neighbors",
+  "subtitle": "Mary Ball Washington",
+  "about": "my son never calls 🙄",
+  "aboutDate": "1781"
+ },
+ "notifications": [
+  "call ur mother",
+  "everyone's talking"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "NEW WINDSOR · 1781"
+  },
+  {
+   "k": "out",
+   "text": "MOM. did u ask virginia for a PENSION?? 😳",
+   "say": "Mom. Did you ask Virginia for a pension?",
+   "time": "9:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "a mother can't ask for help? 🙄",
+   "say": "A mother can't ask for help?",
+   "time": "9:04 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "i'm fighting a WAR. i bought u a HOUSE 🏠",
+   "say": "I'm fighting a war. I bought you a house!",
+   "time": "9:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "and u still never call 😤",
+   "say": "And you still never call.",
+   "time": "9:06 AM",
+   "typing": 0.8
+  },
+  {
+   "k": "in",
+   "text": "anyway. all of virginia knows now 😌",
+   "say": "Anyway. All of Virginia knows now.",
+   "time": "9:06 AM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE BEAT THE BRITISH",
+  "bottom": "NOT HIS MOM",
+  "chips": [
+   "Wars won: 1 🇺🇸",
+   "Mom arguments won: 0 🫖"
+  ],
+  "say": "He beat the British. Not mom."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
