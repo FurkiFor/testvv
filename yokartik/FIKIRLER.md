@@ -16,7 +16,7 @@ havuzdaki başka bir konuyla değiştir ve özette belirt. Kullanılan satırı 
 
 # Hazır senaryolar (ses bekliyor)
 
-2026-12-09'da yazıldı ve doğrulandı; ElevenLabs kotası bittiği için seslendirilemedi. Sıradaki çalışma önce bunları üretsin
+2026-12-09'da yazıldı ve doğrulandı; ElevenLabs kotası bittiği için 09.12 ve 10.12'de seslendirilemedi. Sıradaki çalışma önce bunları üretsin
 (önerilen slot: 12:00 kalp · 17:00 denizanası · 21:00 Jüpiter):
 - `scripts/028-kalp.json` — Vücut: kalp günde ~100.000 atış, ~7.500 L kan (1.500 bidon), ömürde ~2,5 milyar atış (~396 kredi)
 - `scripts/029-denizanasi.json` — Hayvan: ölümsüz denizanası polipe geri dönüyor (~501 kredi)
