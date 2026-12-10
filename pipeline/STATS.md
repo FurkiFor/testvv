@@ -203,3 +203,5 @@ Note: 48h-view counts are not tracked per video (snapshot only); v1 numbers are 
 | washington-110-rules | v3-R (elevenlabs) | 20.2 | 2026-12-08 21:00 | 189 (35 h) | 2 | 0 |
 | franklin-cannons-sunrise | v3-R (kokoro) | 17.3 | 2026-12-09 17:00 | 153 (15 h) | 0 | 0 |
 | leonardo-resume-party | v3-R (kokoro) | 17.3 | 2026-12-09 21:00 | 20 (11 h) | 0 | 0 |
+| washington-mom-pension | v3-R (kokoro) | 16.9 | 2026-12-10 17:00 | – | – | – |
+| mozart-wedding-blessing | v3-R (kokoro) | 17.9 | 2026-12-10 21:00 | – | – | – |

@@ -3,24 +3,113 @@
  "format": "v3-R",
  "youtube": {
   "title": "Mozart's dad sent his wedding blessing. One day LATE 💀 #shorts",
-  "caption": "Mozart asked his dad for permission to marry. Dad took his time 💀\n\nWould YOU wait for your parents' blessing? Yes or no 👇\n\nParody · fictional chat. Based on history: Mozart married Constanze Weber on 4 August 1782 in St. Stephen's Cathedral, Vienna, after months of his father Leopold's objections. Leopold's reluctant consent arrived in the mail after the wedding.\n\n#mozart #wolfgangamadeusmozart #funnytexts #dadtexts #historymemes #funnyhistory #classicalmusic #shorts",
-  "tags": ["mozart", "wolfgang amadeus mozart", "mozart wedding", "constanze mozart", "leopold mozart", "dad texts", "funny texts", "history memes", "funny history", "history group chat", "shorts"]
+  "caption": "Mozart asked his dad for permission to marry. Dad took his time 💀\n\nWould YOU wait for your parents' blessing? Yes or no 👇\n\nParody · fictional chat. Based on history: Mozart married Constanze Weber on 4 August 1782 in St. Stephen's Cathedral, Vienna, after months of his father Leopold's objections. Leopold's reluctant consent arrived in the mail a day after the wedding (some accounts say two).\n\n#mozart #wolfgangamadeusmozart #funnytexts #dadtexts #historymemes #funnyhistory #classicalmusic #shorts",
+  "tags": [
+   "mozart",
+   "wolfgang amadeus mozart",
+   "mozart wedding",
+   "constanze mozart",
+   "leopold mozart",
+   "dad texts",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
  },
- "theme": {"hookBg": "#22182A", "glow": "#D08AB0", "footer": "💍 1782 · VIENNA", "footerColor": "#D08AB0", "stamp": "TOO LATE", "music": "ode"},
- "hook": {"mode": "none"},
- "you": {"name": "Wolfgang 🎹", "label": "MOZART", "portrait": "mozart.svg", "face": "52 56 96 96", "voice": "am_puck", "speed": 1.15, "el_voice": "SOYHLrjzK2X1ezoPC6cr", "el_speed": 1.1},
- "them": {"name": "Dad 🎻", "label": "LEOPOLD", "portrait": "leopold.svg", "face": "52 58 96 96", "voice": "bm_george", "speed": 1.12, "el_voice": "fGIZlgPQ75MMlvQ6WxgY", "el_speed": 1.08,
-  "status": "last seen writing a very long letter", "subtitle": "Leopold Mozart", "about": "no. 🙂", "aboutDate": "1782"},
- "notifications": ["absolutely not", "we'll discuss it"],
+ "theme": {
+  "hookBg": "#22182A",
+  "glow": "#D08AB0",
+  "footer": "💍 1782 · VIENNA",
+  "footerColor": "#D08AB0",
+  "stamp": "TOO LATE",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Wolfgang 🎹",
+  "label": "MOZART",
+  "portrait": "mozart.svg",
+  "face": "52 56 96 96",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Dad 🎻",
+  "label": "LEOPOLD",
+  "portrait": "leopold.svg",
+  "face": "52 58 96 96",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.08,
+  "status": "last seen writing a very long letter",
+  "subtitle": "Leopold Mozart",
+  "about": "no. 🙂",
+  "aboutDate": "1782"
+ },
+ "notifications": [
+  "absolutely not",
+  "we'll discuss it"
+ ],
  "chat": [
-  {"k": "chip", "text": "VIENNA · 3 AUG 1782"},
-  {"k": "out", "text": "dad. i'm marrying constanze. TOMORROW 💍", "say": "Dad. I'm marrying Constanze. Tomorrow.", "time": "8:12 PM"},
-  {"k": "in", "text": "absolutely NOT. not without my blessing 😤", "say": "Absolutely not. Not without my blessing.", "time": "8:20 PM", "typing": 0.8},
-  {"k": "out", "text": "i asked u in DECEMBER 😩", "say": "I asked you in December!", "time": "8:21 PM"},
-  {"k": "in", "text": "fine. blessing is in the mail ✉️", "say": "Fine. My blessing is in the mail.", "time": "8:40 PM", "typing": 1.0},
-  {"k": "out", "text": "dad. ur letter just came. we got married YESTERDAY 💀", "say": "Dad. Your letter just came. We got married yesterday.", "time": "5 AUG", "sfx": "boom"}
+  {
+   "k": "chip",
+   "text": "VIENNA · 3 AUG 1782"
+  },
+  {
+   "k": "out",
+   "text": "dad. i'm marrying constanze. TOMORROW 💍",
+   "say": "Dad. I'm marrying Constanze. Tomorrow.",
+   "time": "8:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "absolutely NOT. not without my blessing 😤",
+   "say": "Absolutely not. Not without my blessing.",
+   "time": "8:20 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "i asked u in DECEMBER 😩",
+   "say": "I asked you in December!",
+   "time": "8:21 PM"
+  },
+  {
+   "k": "in",
+   "text": "fine. blessing is in the mail ✉️",
+   "say": "Fine. My blessing is in the mail.",
+   "time": "8:40 PM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "dad. ur letter just came. we got married YESTERDAY 💀",
+   "say": "Dad. Your letter just came. We got married yesterday.",
+   "time": "5 AUG",
+   "sfx": "boom"
+  }
  ],
  "ending": "none",
- "meme": {"top": "DAD'S BLESSING ARRIVED", "bottom": "1 DAY AFTER THE WEDDING", "chips": ["Symphonies: 41 🎼", "Dad approvals: 0.5 😐"], "say": "Dad's blessing arrived one day late."},
- "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+ "meme": {
+  "top": "DAD'S BLESSING ARRIVED",
+  "bottom": "1 DAY AFTER THE WEDDING",
+  "chips": [
+   "Symphonies: 41 🎼",
+   "Dad approvals: 0.5 😐"
+  ],
+  "say": "Dad's blessing arrived one day late."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
 }
