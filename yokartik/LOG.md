@@ -61,9 +61,11 @@
 
 > 2026-12-10: üretim yapılamadı — ElevenLabs aylık kotası hâlâ dolu ("exceeds your quota of 10000; 3 credits remaining"). 028-kalp (396), 029-denizanasi (501), 030-jupiter (423) denendi; üçü de başarısız, kredi düşmedi, tekrar denenmedi. 030'da "Büyük Kırmızı Leke'si" → "Büyük Kırmızı Lekesi" düzeltildi. Kervly/YouTube bağlı, takvimde bugün gönderi yok, hata yok. Kota yenilenince ya da paket yükseltilince 028–030 doğrudan seslendirilebilir (~1.320 kredi).
 
+> 2026-12-11: üretim yapılamadı — ElevenLabs aylık kotası hâlâ dolu ("exceeds your quota of 10000; 3 credits remaining"). Bugün yalnız 028-kalp (396) denendi; başarısız, kredi düşmedi; 029/030 aynı hatayı vereceği için denenmedi. ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor (yenilenme tarihi okunamadı). Kervly/YouTube bağlı, takvimde bugün gönderi yok, hata yok. 3. gün üst üste yayın yok; 028–030 hazır (~1.320 kredi).
+
 ## Performans
 
-Son güncelleme: 2026-12-10 09:30 (İstanbul).
+Son güncelleme: 2026-12-11 09:25 (İstanbul).
 
 | id | kategori | hook tipi | izlenme | beğeni | yorum |
 |---|---|---|---|---|---|
@@ -90,11 +92,13 @@ Son güncelleme: 2026-12-10 09:30 (İstanbul).
 | 021-beyin | vücut | gizem + rakam | 1.212 | 7 | 0 |
 | 022-fil | hayvan | paradoks + kimliği gizli | 1.038 | 5 | 0 |
 | 023-mars | uzay | çelişki (ters dünya) | 1.022 | 5 | 0 |
-| 024-daguerre | tarih | imkânsız sahne (paradoks) | 1.008 | 4 | 0 |
-| 025-yildiztozu | vücut | imkânsız iddia (somut) | 1.013 | 6 | 0 |
+| 024-daguerre | tarih | imkânsız sahne (paradoks) | 1.005 | 4 | 0 |
+| 025-yildiztozu | vücut | imkânsız iddia (somut) | 1.014 | 6 | 0 |
 | 026-uranus | uzay | imkânsız sahne + kimliği gizli | 1.037 | 4 | 0 |
-| 027-kahvehane | tarih | karşılaştırma + Türk referansı | 884 | 5 | 0 |
+| 027-kahvehane | tarih | karşılaştırma + Türk referansı | 1.073 | 5 | 0 |
 
+- 11.12: kanal 2.450 abone, 27.005 toplam izlenme (+~190 son 1 günde; 2 gündür yeni yayın yok, büyüme yavaş). 027-kahvehane 884 → 1.073'e çıktı (Türk referansı geç de olsa toparladı); diğerleri yerinde. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.
+- Kategori ortalaması (001–027): uzay 1.110 · hayvan 1.025 · tarih 974 · vücut 824. Karar değişmedi: her gün 1 uzay; çelişki/paradoks/imkânsız sahne ağırlıklı; karşılaştırma hook'u ancak Türk referansıyla işe yarıyor.
 - 10.12: kanal 2.450 abone, 26.812 toplam izlenme (+~140 son 1 günde — 09.12'de yeni yayın olmadı, büyüme yine yavaşladı). 022-fil 1.038'e, 024-daguerre 1.008'e çıktı; 022–027'nin hepsi 884–1.038 aralığında. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247.
 - Kategori ortalaması (001–027): uzay 1.110 · hayvan 1.025 · tarih 947 · vücut 824. Karar değişmedi: her gün 1 uzay; çelişki/paradoks/imkânsız sahne ağırlıklı; karşılaştırma hook'u en zayıf.
 - 09.12: kanal 2.450 abone, 23.314 toplam izlenme (video toplamı 26.670; +~3.500 son 1 günde). İlk günde 026-uranus 1.041, 025-yildiztozu 1.013 (vücut için iyi — somut iddia başlığı işliyor), 027-kahvehane 885. En çok izlenen 002-venus 1.334, 010-nintendo 1.282, 018-iss 1.247. 021-beyin 1.212'ye çıktı.
