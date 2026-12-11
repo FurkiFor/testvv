@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 10.13,
-      "sizeMB": 13.21
+      "sizeMB": 13.21,
+      "post_id": "p_stWL4aeRfw3x",
+      "publish_at": "2026-12-11T12:00:00+04:00"
     },
     {
       "file": "2026-12-11-2-copper-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 9.83,
-      "sizeMB": 6.45
+      "sizeMB": 6.45,
+      "post_id": "p_7Q99XavjVkNa",
+      "publish_at": "2026-12-11T17:00:00+04:00"
     },
     {
       "file": "2026-12-11-3-neon-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 10.53,
-      "sizeMB": 13.75
+      "sizeMB": 13.75,
+      "post_id": "p_lJAXGWK-1Vfg",
+      "publish_at": "2026-12-11T21:00:00+04:00"
     }
   ]
 }
