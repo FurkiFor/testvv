@@ -1,0 +1,121 @@
+{
+ "slug": "napoleon-josephine-bills",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Napoleon saw Josephine's shopping bills 💸 #shorts",
+  "caption": "Napoleon conquered half of Europe. Josephine spent it 💸\n\nWho's the big spender in YOUR house? Tag them 👇\n\nParody · fictional chat. Based on history: as empress, Joséphine had a personal allowance of 360,000 francs a year and regularly went over it. Napoleon grumbled about her bills and tried to make her economize, with little success. She still left about 3 million francs of debt when she died in 1814.\n\n#napoleon #josephine #napoleonbonaparte #shopping #historymemes #funnyhistory #shorts",
+  "tags": [
+   "napoleon",
+   "josephine",
+   "napoleon and josephine",
+   "empress josephine",
+   "napoleon bonaparte",
+   "shopping addiction",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1A2230",
+  "glow": "#E06A8A",
+  "footer": "💸 1805 · PARIS",
+  "footerColor": "#E06A8A",
+  "stamp": "DECLINED",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Napoleon 🇫🇷",
+  "label": "NAPOLEON",
+  "portrait": "napoleon.svg",
+  "face": "40 46 120 120",
+  "voice": "am_puck",
+  "speed": 1.22,
+  "el_voice": "unWb9iRIK7Xxf4A5Hfis",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Josephine 💅",
+  "label": "JOSEPHINE",
+  "portrait": "josephine.svg",
+  "face": "52 58 96 100",
+  "voice": "af_bella",
+  "speed": 1.22,
+  "el_voice": "FGY2WhTYpPnrIDTdsKH5",
+  "el_speed": 1.2,
+  "status": "last seen at the dressmaker",
+  "subtitle": "Empress Joséphine",
+  "about": "add to cart 🛍️",
+  "aboutDate": "1805"
+ },
+ "notifications": [
+  "and?",
+  "then conquer faster 💅"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PARIS · 1805"
+  },
+  {
+   "k": "out",
+   "text": "ur allowance is 360,000 francs a YEAR 😤",
+   "say": "Your allowance is three hundred sixty thousand a year!",
+   "time": "9:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "and?",
+   "say": "And?",
+   "time": "9:13 PM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "it's GONE. whose bills are these",
+   "say": "It's gone. Whose bills are these?",
+   "time": "9:13 PM"
+  },
+  {
+   "k": "in",
+   "text": "dresses. i'm an EMPRESS 👗",
+   "say": "Dresses. I'm an empress.",
+   "time": "9:14 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "i conquer EUROPE to pay for ur shopping",
+   "say": "I conquer Europe to pay for your shopping.",
+   "time": "9:14 PM"
+  },
+  {
+   "k": "in",
+   "text": "then conquer faster babe 💅",
+   "say": "Then conquer faster, babe.",
+   "time": "9:15 PM",
+   "typing": 0.8,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "SHE DIED IN 1814",
+  "bottom": "3 MILLION FRANCS IN DEBT",
+  "chips": [
+   "Countries taken: lots 🗺️",
+   "Bills paid: also lots 🧾"
+  ],
+  "say": "She left three million francs of debt."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

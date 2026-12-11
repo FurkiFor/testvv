@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="smug rich 1819 apothecary landowner in a top hat holding a medicine bottle">
+<defs><radialGradient id="johann-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#4E8C6A"/><stop offset="1" stop-color="#163624"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#johann-bg)"/>
+<path d="M14 250 Q22 182 100 172 Q178 182 186 250Z" fill="#5A2E1E"/>
+<path d="M60 186 L100 232 L140 186 L124 176 L100 202 L76 176Z" fill="#7A4230"/>
+<path d="M84 174 Q100 198 116 174 L112 160 L88 160Z" fill="#F4F1EA"/>
+<path d="M94 178 L100 190 L106 178Z" fill="#D4A72C"/>
+<path d="M118 196 Q132 200 138 214" stroke="#D4A72C" stroke-width="2.5" fill="none"/>
+<circle cx="139" cy="216" r="4" fill="#D4A72C"/>
+<rect x="89" y="146" width="22" height="22" fill="#E2B08C"/>
+<ellipse cx="100" cy="114" rx="33" ry="37" fill="#EFC3A0"/>
+<ellipse cx="66" cy="118" rx="6" ry="9" fill="#E2B08C"/><ellipse cx="134" cy="118" rx="6" ry="9" fill="#E2B08C"/>
+<path d="M67 106 Q64 92 72 86 L72 104Z M133 106 Q136 92 128 86 L128 104Z" fill="#3A2416"/>
+<rect x="68" y="80" width="64" height="8" rx="3" fill="#1A1A1A"/>
+<rect x="76" y="30" width="48" height="52" rx="3" fill="#1A1A1A"/>
+<rect x="76" y="70" width="48" height="7" fill="#7A4230"/>
+<path d="M78 100 Q87 94 96 100 M104 100 Q113 94 122 100" stroke="#3A2416" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M80 110 Q88 106 96 110" stroke="#1E120A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M104 110 Q112 106 120 110" stroke="#1E120A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M100 114 Q95 126 100 129 Q105 130 106 126" stroke="#B87A56" stroke-width="2.4" fill="#E6A888" stroke-linecap="round"/>
+<path d="M84 136 Q104 146 120 130" stroke="#6A2A2A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="78" cy="126" rx="7" ry="4" fill="#E89A8A" fill-opacity=".6"/><ellipse cx="122" cy="126" rx="7" ry="4" fill="#E89A8A" fill-opacity=".6"/>
+<g transform="rotate(10 50 205)">
+<rect x="38" y="186" width="26" height="34" rx="5" fill="#5BA3D0" fill-opacity=".85" stroke="#1E4E6E" stroke-width="2"/>
+<rect x="45" y="176" width="12" height="11" fill="#8B5A2B"/>
+<rect x="41" y="196" width="20" height="12" fill="#F4F1EA"/>
+<path d="M51 198 L51 206 M47 202 L55 202" stroke="#C62828" stroke-width="2.5"/>
+</g>
+<path d="M70 232 Q60 214 50 214" stroke="#E2B08C" stroke-width="13" fill="none" stroke-linecap="round"/>
+</svg>

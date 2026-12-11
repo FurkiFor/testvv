@@ -1,0 +1,121 @@
+{
+ "slug": "beethoven-brain-owner",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Beethoven's brother bragged about his land. Big mistake 🧠 #shorts",
+  "caption": "Beethoven's little brother got rich and started flexing. Ludwig had ONE reply 🧠\n\nWhat's the pettiest thing YOUR sibling ever bragged about? 👇\n\nParody · fictional chat. Based on history: Johann van Beethoven, a pharmacist in Linz, got rich supplying medicine to Napoleon's army when the French occupied Linz in 1809. In 1819 he bought an estate at Gneixendorf and signed a letter to Ludwig \"Johann, landowner\". Ludwig signed his reply \"Ludwig, brain owner\".\n\n#beethoven #ludwigvanbeethoven #siblings #brothers #historymemes #funnyhistory #shorts",
+  "tags": [
+   "beethoven",
+   "ludwig van beethoven",
+   "beethoven brother",
+   "johann van beethoven",
+   "brain owner",
+   "sibling rivalry",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14281E",
+  "glow": "#6AC08A",
+  "footer": "🏰 1819 · VIENNA",
+  "footerColor": "#6AC08A",
+  "stamp": "ROASTED",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Johann 🏰",
+  "label": "JOHANN",
+  "portrait": "johann.svg",
+  "face": "36 26 128 128",
+  "voice": "am_eric",
+  "speed": 1.22,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Ludwig 🎼",
+  "label": "BEETHOVEN",
+  "portrait": "beethoven.svg",
+  "face": "34 22 132 132",
+  "voice": "bm_george",
+  "speed": 1.22,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.2,
+  "status": "last seen composing symphony no. 9",
+  "subtitle": "Ludwig van Beethoven",
+  "about": "brain owner 🧠",
+  "aboutDate": "1819"
+ },
+ "notifications": [
+  "cool. how",
+  "u sold to the ENEMY??"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "VIENNA · 1819"
+  },
+  {
+   "k": "out",
+   "text": "bro. i just bought a CASTLE 🏰",
+   "say": "Bro. I just bought a castle.",
+   "time": "10:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "with what money",
+   "say": "With what money?",
+   "time": "10:03 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "sold medicine to napoleon's army 💊",
+   "say": "Sold medicine to Napoleon's army.",
+   "time": "10:03 AM"
+  },
+  {
+   "k": "in",
+   "text": "u sold to the ENEMY??",
+   "say": "You sold to the enemy?",
+   "time": "10:04 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "i sign my letters 'johann, LAND OWNER' now 😎",
+   "say": "I sign my letters Johann, land owner, now.",
+   "time": "10:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "great. signing mine 'ludwig, BRAIN owner' 🧠",
+   "say": "Great. Signing mine Ludwig, brain owner.",
+   "time": "10:05 AM",
+   "typing": 0.8,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE REALLY SIGNED IT",
+  "bottom": "BRAIN OWNER 🧠",
+  "chips": [
+   "Castles: Johann 1 🏰",
+   "Symphonies: Ludwig 9 🎼"
+  ],
+  "say": "He really signed it. Brain owner."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
