@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Louis XVI, chubby king with a white powdered wig with side curls, blue sash and gold-embroidered coat, sleepy clueless half-closed eyes and a small content smile, deer antlers trophy behind">
+<defs><radialGradient id="louis16-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#CFE3F7"/><stop offset=".6" stop-color="#6E9BC9"/><stop offset="1" stop-color="#22406B"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#louis16-bg)"/>
+<g stroke="#8A5A2B" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"><path d="M60 40 Q50 20 36 14 M50 26 Q38 26 30 30 M56 34 Q44 40 38 46"/><path d="M140 40 Q150 20 164 14 M150 26 Q162 26 170 30 M144 34 Q156 40 162 46"/></g>
+<path d="M10 250 Q18 180 100 172 Q182 180 190 250Z" fill="#2B3F8F"/>
+<g stroke="#E8C25A" stroke-width="3" fill="none"><path d="M40 210 Q50 200 60 212 Q70 224 80 214"/><path d="M160 210 Q150 200 140 212 Q130 224 120 214"/></g>
+<path d="M44 186 L170 250 L150 250 L36 196Z" fill="#3E7FD6"/>
+<path d="M84 182 Q100 206 116 182 L112 206 Q100 216 88 206Z" fill="#fff" stroke="#ddd"/>
+<rect x="88" y="150" width="24" height="30" fill="#E2B08A"/>
+<ellipse cx="100" cy="118" rx="36" ry="42" fill="#F1C8A4"/>
+<ellipse cx="100" cy="150" rx="26" ry="12" fill="#F1C8A4"/>
+<path d="M62 104 Q60 58 100 54 Q140 58 138 104 Q132 76 100 74 Q68 76 62 104Z" fill="#F4F2EE"/>
+<g fill="#F4F2EE" stroke="#D6D2CA" stroke-width="2"><ellipse cx="60" cy="112" rx="11" ry="8"/><ellipse cx="58" cy="130" rx="11" ry="8"/><ellipse cx="140" cy="112" rx="11" ry="8"/><ellipse cx="142" cy="130" rx="11" ry="8"/></g>
+<path d="M76 104 Q86 100 94 104 M106 104 Q114 100 124 104" stroke="#8A7A6A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M78 116 Q86 120 94 116" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M106 116 Q114 120 122 116" stroke="#2A1A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M98 118 Q94 132 100 136 Q106 136 104 130" fill="none" stroke="#C9926E" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="78" cy="132" rx="7" ry="4" fill="#F2A08A" opacity=".6"/><ellipse cx="122" cy="132" rx="7" ry="4" fill="#F2A08A" opacity=".6"/>
+<path d="M90 145 Q100 150 110 145" stroke="#9A4A3A" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

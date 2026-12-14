@@ -1,0 +1,27 @@
+{
+ "slug": "louis-xvi-diary-nothing",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Marie Antoinette's husband wrote 'nothing' on Bastille Day 💀 #shorts",
+  "caption": "Marie Antoinette and Louis XVI had very different 14th of Julys 💀\n\nWhat's the most 'nothing happened' thing YOUR partner ever said? 👇\n\nParody · fictional chat. Based on history: on 14 July 1789, the day Paris stormed the Bastille, Louis XVI's journal entry was a single word: \"Rien\" (nothing). The journal mostly logged the royal hunt, so historians read it as \"no hunt / nothing caught that day\", not as him being clueless. Still.\n\n#marieantoinette #louisxvi #frenchrevolution #bastilleday #frenchhistory #historymemes #funnyhistory #shorts",
+  "tags": ["marie antoinette", "louis xvi", "french revolution", "bastille day", "storming of the bastille", "french history", "king of france", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {"hookBg": "#1A2232", "glow": "#6E9BC9", "footer": "🏰 1789 · VERSAILLES", "footerColor": "#6E9BC9", "stamp": "RIEN", "music": "marseillaise"},
+ "hook": {"mode": "none"},
+ "you": {"name": "Marie 👑", "label": "MARIE ANTOINETTE", "portrait": "marie-antoinette.svg", "face": "50 76 100 100", "voice": "af_bella", "speed": 1.12, "el_voice": "FGY2WhTYpPnrIDTdsKH5", "el_speed": 1.1},
+ "them": {"name": "Louis 🦌", "label": "LOUIS XVI", "portrait": "louis-xvi.svg", "face": "46 50 108 108", "voice": "am_echo", "speed": 1.08, "el_voice": "fGIZlgPQ75MMlvQ6WxgY", "el_speed": 1.1,
+  "status": "last seen updating his hunting diary", "subtitle": "King Louis XVI", "about": "locks, keys & deer 🔐🦌", "aboutDate": "1789"},
+ "notifications": ["ugh. bad day for me too", "zero deer 😔"],
+ "chat": [
+  {"k": "chip", "text": "14 JULY 1789"},
+  {"k": "out", "text": "babe. paris is RIOTING 😳", "say": "Babe. Paris is rioting!", "time": "6:02 PM"},
+  {"k": "in", "text": "ugh. bad day for me too", "say": "Ugh. Bad day for me too.", "time": "6:03 PM", "typing": 0.7},
+  {"k": "out", "text": "what HAPPENED", "say": "What happened?", "time": "6:03 PM"},
+  {"k": "in", "text": "no hunt today. zero deer 😔", "say": "No hunt today. Zero deer.", "time": "6:04 PM", "typing": 0.8},
+  {"k": "out", "text": "they STORMED THE BASTILLE", "say": "They stormed the Bastille!", "time": "6:04 PM", "sfx": "scratch"},
+  {"k": "in", "text": "noted. writing in my diary: 'nothing' ✍️", "say": "Noted. Writing in my diary: nothing.", "time": "6:05 PM", "typing": 1.0, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {"top": "HIS REAL DIARY, 14 JULY:", "bottom": "\"RIEN\" (NOTHING)", "chips": ["Bastilles lost: 1 🏰", "Deer caught: 0 🦌"], "say": "His real diary entry? Nothing."},
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}
