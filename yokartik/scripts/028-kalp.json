@@ -41,8 +41,8 @@
     },
     {
       "type": "statement",
-      "say": "Bu organ, kalbin. Büyüklüğü, kenetlenmiş iki elin kadar.",
-      "cap": "Bu organ, / kalbin. / Büyüklüğü, / kenetlenmiş / iki elin kadar.",
+      "say": "Bu organ, kalbin. Kenetlenmiş iki elin büyüklüğünde.",
+      "cap": "Bu organ, / kalbin. / Kenetlenmiş / iki elin / büyüklüğünde.",
       "icon": "1fac0",
       "text": "Kalbin",
       "hl": {
