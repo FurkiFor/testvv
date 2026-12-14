@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 8.07,
-      "sizeMB": 2.54
+      "sizeMB": 2.54,
+      "post_id": "p_bDhyiwbavFd3",
+      "publish_at": "2026-12-14T12:00:00+04:00"
     },
     {
       "file": "2026-12-14-2-neon-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 10.47,
-      "sizeMB": 10.79
+      "sizeMB": 10.79,
+      "post_id": "p_CJLhgy4qLFrt",
+      "publish_at": "2026-12-14T17:00:00+04:00"
     },
     {
       "file": "2026-12-14-3-marble-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 9.47,
-      "sizeMB": 12.45
+      "sizeMB": 12.45,
+      "post_id": "p_C1O0k8pQWFgX",
+      "publish_at": "2026-12-14T21:00:00+04:00"
     }
   ]
 }
