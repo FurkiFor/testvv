@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Nervous Tudor minister Thomas Cromwell in a black flat cap, black robe with brown fur collar, holding a rolled letter">
+<defs><radialGradient id="cromwellt-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#5FA08A"/><stop offset="1" stop-color="#16362C"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#cromwellt-bg)"/>
+<path d="M12 250 Q18 178 100 168 Q182 178 188 250Z" fill="#1A1A1E"/>
+<path d="M40 250 Q44 186 78 172 L100 196 L122 172 Q156 186 160 250 L140 250 Q138 206 122 190 L100 210 L78 190 Q62 206 60 250Z" fill="#7A5232"/>
+<path d="M92 176 L100 186 L108 176" fill="#F2EEE4"/>
+<rect x="88" y="146" width="24" height="26" fill="#D8A882"/>
+<ellipse cx="100" cy="116" rx="34" ry="38" fill="#EABD98"/>
+<path d="M66 118 Q66 150 100 156 Q134 150 134 118 Q132 140 100 144 Q68 140 66 118Z" fill="#9A9488" opacity="0.35"/>
+<path d="M62 92 Q60 66 100 62 Q140 66 138 92 Q120 84 100 84 Q80 84 62 92Z" fill="#141416"/>
+<path d="M58 94 Q100 80 142 94 Q100 88 58 94Z" fill="#141416" stroke="#141416" stroke-width="6" stroke-linejoin="round"/>
+<path d="M66 100 Q64 92 70 92 M134 100 Q136 92 130 92" stroke="#6A4A2A" stroke-width="5" fill="none"/>
+<ellipse cx="86" cy="112" rx="6" ry="7" fill="#fff"/><ellipse cx="114" cy="112" rx="6" ry="7" fill="#fff"/>
+<circle cx="88" cy="113" r="3.4" fill="#1E120A"/><circle cx="116" cy="113" r="3.4" fill="#1E120A"/>
+<path d="M76 100 Q86 94 94 100 M106 100 Q114 94 124 100" stroke="#3A2612" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M100 116 Q96 126 100 130 L104 128" stroke="#B88A66" stroke-width="2.4" fill="none"/>
+<path d="M88 140 Q94 136 100 140 Q106 144 112 138" stroke="#5A1A1A" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M134 100 Q140 92 138 84" stroke="#9AD0F0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="138" cy="106" r="3.4" fill="#9AD0F0"/>
+<g transform="rotate(-18 150 214)"><rect x="128" y="204" width="46" height="18" rx="9" fill="#F2E6C4" stroke="#B09A6A" stroke-width="2"/><circle cx="151" cy="222" r="5" fill="#B0202A"/></g>
+</svg>

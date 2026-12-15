@@ -1,0 +1,128 @@
+{
+ "slug": "shakespeare-skull-curse",
+ "format": "v3-D",
+ "youtube": {
+  "title": "Shakespeare cursed his grave. His skull may be GONE 💀 #shorts",
+  "caption": "Shakespeare put a curse on his own grave. It may not have worked 💀\n\nWould YOU risk the curse? Yes or no 👇\n\nParody · fictional chat. Based on history: Shakespeare's grave in Holy Trinity Church, Stratford-upon-Avon, carries the line \"cursed be he that moves my bones\". In 2016 a radar scan found the head end of the grave looked disturbed and repaired, suggesting the skull may be missing (radar can't see bone, so it's not proven). Legend says grave robbers took it in 1794, a story first printed in 1879.\n\n#shakespeare #williamshakespeare #darkhistory #historyshorts #historymemes #funnyhistory #shorts",
+  "tags": [
+   "shakespeare",
+   "william shakespeare",
+   "shakespeare skull missing",
+   "shakespeare curse",
+   "shakespeare grave",
+   "history shorts",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#171A22",
+  "glow": "#C9A45A",
+  "footer": "🪦 1616 · STRATFORD",
+  "footerColor": "#C9A45A",
+  "stamp": "CURSED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Shakespeare 🪶",
+  "label": "SHAKESPEARE",
+  "portrait": "shakespeare.svg",
+  "face": "40 50 120 120",
+  "voice": "bm_fable",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Stonemason 🔨",
+  "label": "STONEMASON",
+  "portrait": "mason.svg",
+  "face": "40 50 120 120",
+  "voice": "bm_lewis",
+  "speed": 1.12,
+  "el_voice": "U4Y0Z2HmYcQYMkJB8hrg",
+  "el_speed": 1.1,
+  "status": "last seen sharpening a chisel",
+  "subtitle": "Graves & Stones, Stratford",
+  "about": "i carve what u pay for 🪨",
+  "aboutDate": "1616"
+ },
+ "notifications": [
+  "a curse??",
+  "bit dramatic"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "STRATFORD · 1616"
+  },
+  {
+   "k": "out",
+   "text": "carve a CURSE on my grave. nobody touches my bones 💀",
+   "say": "Carve a curse on my grave. Nobody touches my bones.",
+   "time": "4:10 PM"
+  },
+  {
+   "k": "in",
+   "text": "...a curse? bit dramatic",
+   "say": "A curse? Bit dramatic.",
+   "time": "4:11 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "i'm a playwright. drama is the brand 🎭",
+   "say": "I'm a playwright. Drama is the brand.",
+   "time": "4:11 PM"
+  },
+  {
+   "k": "in",
+   "text": "fine. what should it say",
+   "say": "Fine. What should it say?",
+   "time": "4:12 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "'cursed be he that moves my bones' ✍️",
+   "say": "Cursed be he that moves my bones.",
+   "time": "4:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "and if someone does it anyway?",
+   "say": "And if someone does it anyway?",
+   "time": "4:13 PM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "they won't. i'm literally SHAKESPEARE 😌",
+   "say": "They won't. I'm literally Shakespeare.",
+   "time": "4:13 PM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "2016 RADAR SCAN:",
+  "bottom": "SKULL PROBABLY GONE",
+  "chips": [
+   "Curses: 1 📜",
+   "Skulls found: 0 💀"
+  ],
+  "say": "Twenty sixteen scan. The skull is probably gone."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

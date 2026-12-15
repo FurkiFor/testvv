@@ -1,0 +1,116 @@
+{
+ "slug": "henry-letters-vatican",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Henry VIII's love letters ended up in the VATICAN 💀 #shorts",
+  "caption": "Henry VIII's love letters to Anne Boleyn ended up with the one place he'd just broken up with 💀\n\nWhich old text of YOURS should be burned? 👇\n\nParody · fictional chat. Based on history: 17 of Henry VIII's love letters to Anne Boleyn survive, and they are kept in the Vatican Library in Rome. Historians think they were probably taken from Anne and sent to Rome during Henry's fight with the Pope over his annulment. In 1534 Henry broke the English church away from Rome. Anne's replies are lost.\n\n#henryviii #kinghenryviii #anneboleyn #tudors #britishhistory #loveletters #historymemes #funnyhistory #shorts",
+  "tags": [
+   "henry viii",
+   "king henry viii",
+   "anne boleyn",
+   "henry viii letters to anne boleyn",
+   "tudor history",
+   "tudors",
+   "british history",
+   "vatican library",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1E1416",
+  "glow": "#D9A43A",
+  "footer": "💌 1534 · WHITEHALL",
+  "footerColor": "#D9A43A",
+  "stamp": "LEAKED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Henry VIII 👑",
+  "label": "HENRY VIII",
+  "portrait": "henry-viii.svg",
+  "face": "36 42 128 128",
+  "voice": "am_fenrir",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Cromwell 📜",
+  "label": "THOMAS CROMWELL",
+  "portrait": "cromwell-thomas.svg",
+  "face": "52 56 96 96",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.15,
+  "status": "last seen searching ur drafts",
+  "subtitle": "Chief Minister",
+  "about": "i handle it 🙂",
+  "aboutDate": "1534"
+ },
+ "notifications": [
+  "found them",
+  "slight problem"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "WHITEHALL · 1534"
+  },
+  {
+   "k": "out",
+   "text": "cromwell. find my old love letters to anne. ALL of them 😳",
+   "say": "Cromwell. Find my old love letters to Anne. All of them.",
+   "time": "9:02 PM"
+  },
+  {
+   "k": "in",
+   "text": "found 17. very... passionate 😬",
+   "say": "Found seventeen. Very... passionate.",
+   "time": "9:04 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "BURN THEM 🔥",
+   "say": "Burn them!",
+   "time": "9:04 PM"
+  },
+  {
+   "k": "in",
+   "text": "slight problem. they're in ROME. vatican library 📚",
+   "say": "Slight problem. They're in Rome. The Vatican library.",
+   "time": "9:05 PM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "the ONE place i just broke up with?? 💀",
+   "say": "The one place I just broke up with?!",
+   "time": "9:05 PM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "490 YEARS LATER",
+  "bottom": "STILL IN THE VATICAN",
+  "chips": [
+   "Wives: 6 💍",
+   "Letters burned: 0 📜"
+  ],
+  "say": "They're still there."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
