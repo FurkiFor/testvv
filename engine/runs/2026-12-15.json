@@ -24,7 +24,9 @@
         "shorts"
       ],
       "duration": 10.33,
-      "sizeMB": 3.39
+      "sizeMB": 3.39,
+      "post_id": "p_RSyFFXT_lKCY",
+      "publish_at": "2026-12-15T12:00:00+04:00"
     },
     {
       "file": "2026-12-15-2-gold-marbles.mp4",
@@ -49,7 +51,9 @@
         "shorts"
       ],
       "duration": 9.63,
-      "sizeMB": 5.92
+      "sizeMB": 5.92,
+      "post_id": "p_SB2tGvbD2hjV",
+      "publish_at": "2026-12-15T17:00:00+04:00"
     },
     {
       "file": "2026-12-15-3-matte-domino.mp4",
@@ -74,7 +78,9 @@
         "shorts"
       ],
       "duration": 10.77,
-      "sizeMB": 8.37
+      "sizeMB": 8.37,
+      "post_id": "p_oqdM_ZkLHFR7",
+      "publish_at": "2026-12-15T21:00:00+04:00"
     }
   ]
 }
