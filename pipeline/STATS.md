@@ -2,7 +2,7 @@
 
 Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly `get_youtube_stats` (same public counts, 0 credits) while the Kervly token works. Updated every run. Dates = publish date (Dubai).
 
-## Summary (snapshot 2026-12-15 ~08:50 Dubai, Kervly get_youtube_stats; v1 and pre-19 Nov rows unchanged)
+## Summary (snapshot 2026-12-16 ~08:50 Dubai, Kervly get_youtube_stats; v1 and pre-19 Nov rows unchanged)
 
 | Group | n | avg views | median views | avg likes | comments | 48h-matured n | median (48h-matured) |
 |---|---|---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly 
 | v2-B (cold open) | 35 | 272 | 144 | 1.5 | 5 | 35 | 144 |
 | v2-B Kokoro | 20 | 234 | 125.5 | 1.1 | 4 | 20 | 125.5 |
 | v2-B ElevenLabs | 15 | 323 | 200 | 2.2 | 1 | 15 | 200 |
-| v3-R (relatable) | 38 | 410 | 214.5 | 2.4 | 0 | 37 | 200 |
-| v3-D (dark) | 23 | 301 | 162 | 1.8 | 1 | 22 | 146 |
+| v3-R (relatable) | 39 | 404 | 200 | 2.3 | 0 | 37 | 200 |
+| v3-D (dark) | 24 | 295 | 146 | 1.8 | 1 | 22 | 146 |
 
 (v1 counts unchanged from the last snapshot; vidIQ's recent-uploads list stops at 20 Oct.)
 
@@ -22,6 +22,7 @@ v3 rule (12 Nov): once v3-R and v3-D each have ≥ 6 videos past 48 h, the style
 Decision rule: once ≥ 6 v2 videos have 48 h of data, compare A vs B; if one reaches 2× the other's median views, use it for both slots. If the v2 median does not beat the v1 median (79), cut to 12–18 s and 4–6 messages.
 
 Decisions:
+- 2026-12-16: token OK (0 error posts). **Matured medians: v3-R 200 (n=37), v3-D 146 (n=22), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.37× → 1.5× rule NOT met → 1 R + 1 D again today.** v3-R beats the 167 benchmark, v3-D does not. Yesterday (15 Dec): henry-letters-vatican (R) 176 @16 h, shakespeare-skull-curse (D) 80 @12 h (weak D start). 14 Dec: louis-xvi 342, beethoven-hair 401. Channel 9 subs, 35.1k views, 128 videos. Today: beethoven-birth-certificate (R, 17.8 s, Beethoven's birthday tie-in) 17:00 and paine-bones-lost (D, 24.3 s, Cobbett dug up Paine and lost him) 21:00. Kokoro: elevenlabsusercontent.com tunnel now opens, but ElevenLabs quota still 3 credits (test line failed, 0 charged); upload.wikimedia.org still blocked. vidIQ: 0 credits (SEO written by hand).
 - 2026-12-15: token OK (0 error posts). **Matured medians: v3-R 200 (n=37), v3-D 146 (n=22), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.37× → 1.5× rule NOT met → 1 R + 1 D again today.** v3-R beats the 167 benchmark (+20 %), v3-D does not. Yesterday (14 Dec): louis-xvi-diary-nothing (R) 334 @16 h, beethoven-hair-souvenirs (D) 330 @12 h — best D start since mary-shelley, confirming the relic/'famous body part' D angle. Channel 9 subs, 34.4k views, 126 videos. Today: henry-letters-vatican (R, 17.7 s, Henry's love letters are in the Vatican) 17:00 and shakespeare-skull-curse (D, 25.2 s, cursed grave, 2016 scan: skull probably gone) 21:00. Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org blocked). vidIQ: 10 credits (2 keyword_research), 140 left.
 - 2026-12-14: token OK (0 error posts). **No runs on 12 and 13 Dec → nothing was produced or published those 2 days.** **Matured medians: v3-R 200 (n=37), v3-D 146 (n=22), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.37× → 1.5× rule NO LONGER met (6 weak Rs matured: leonardo 50, napoleon-josephine 129, mozart-wedding 163, franklin-cannons 179 pulled R down) → back to 1 R + 1 D today.** v3-R still beats the 167 benchmark (+20 %), v3-D does not. Last published (11 Dec): beethoven-brain-owner 341 @63 h, napoleon-josephine-bills 129 @59 h. Channel 8 subs, 34.3k views, 124 videos. Today: louis-xvi-diary-nothing (R, 17.8 s, oblivious partner: Bastille stormed → diary 'Rien') 17:00 and beethoven-hair-souvenirs (D, 18.1 s, relic angle: fans snipped his hair → 2023 DNA) 21:00. Voice: Kokoro — ElevenLabs quota still used up (test take: 3 credits left, 14 needed; failed, no charge). upload.wikimedia.org 000. vidIQ: 10 credits (2× keyword research), balance 145 → 135.
 - 2026-12-11: token OK (0 error posts). **Matured medians: v3-R 229 (n=31), v3-D 146 (n=22), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.57× → 1.5× rule MET → both slots go to v3-R again today.** v3-R beats the 167 benchmark by ~37 %; v3-D stays below it. Yesterday: washington-mom-pension (R, family drama) 468 @15 h (good), mozart-wedding-blessing (R) 136 @11 h. leonardo-resume-party matured weak (38 @35 h), franklin-cannons 176. Channel 8 subs, 33.1k views, 122 videos. Today: beethoven-brain-owner (R, 17.7 s, sibling flex: 'johann, land owner' → 'ludwig, brain owner') 17:00 and napoleon-josephine-bills (R, 16.6 s, partner's shopping bills: 360,000-franc allowance → 'then conquer faster babe') 21:00. Voice: Kokoro — ElevenLabs quota still used up (test take: 3 credits left, 4 needed; failed, no charge). upload.wikimedia.org 000. vidIQ: 0 credits (SEO by hand).
@@ -214,3 +215,5 @@ Note: 48h-view counts are not tracked per video (snapshot only); v1 numbers are 
 | beethoven-hair-souvenirs | v3-D (kokoro) | 18.1 | 2026-12-14 21:00 | 401 (35 h) | 1 | 0 |
 | henry-letters-vatican | v3-R (kokoro) | 17.7 | 2026-12-15 17:00 | 176 (15 h) | 0 | 0 |
 | shakespeare-skull-curse | v3-D (kokoro) | 25.2 | 2026-12-15 21:00 | 80 (11 h) | 1 | 0 |
+| beethoven-birth-certificate | v3-R (kokoro) | 17.8 | 2026-12-16 17:00 | – | – | – |
+| paine-bones-lost | v3-D (kokoro) | 24.3 | 2026-12-16 21:00 | – | – | – |
