@@ -67,9 +67,13 @@
 
 > 2026-12-15: üretim yapılamadı — ElevenLabs aylık kotası hâlâ dolu ("exceeds your quota of 10000; 3 credits remaining"). 028-kalp (392), 029-denizanasi (501), 030-jupiter (423) denendi; üçü de başarısız (charging_failed), kredi düşmedi, tekrar denenmedi. elevenlabsusercontent.com tüneli açık; Kervly/YouTube bağlı, takvimde bugün gönderi yok, son 2 günde hata yok. 7. gün üst üste yayın yok; 028–030 hazır (~1.316 kredi).
 
+> 2026-12-16: üretim yapılamadı — ElevenLabs aylık kotası hâlâ dolu ("exceeds your quota of 10000; 3 credits remaining"). 028-kalp (392), 029-denizanasi (501), 030-jupiter (423) denendi; üçü de başarısız (charging_failed), kredi düşmedi, tekrar denenmedi. ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor. elevenlabsusercontent.com tüneli açık; Kervly/YouTube bağlı, takvimde bugün gönderi yok, son 2 günde hata yok. 8. gün üst üste yayın yok; 028–030 hazır (~1.316 kredi).
+
 ## Performans
 
-Son güncelleme: 2026-12-15 09:30 (İstanbul).
+Son güncelleme: 2026-12-16 09:25 (İstanbul).
+
+- 16.12: kanal 2.450 abone, 27.022 toplam izlenme (dünden +2; 8 gündür yeni yayın yok). En çok izlenen 002-venus 1.337, 010-nintendo 1.282, 018-iss 1.247. Karar değişmedi.
 
 - 15.12: kanal 2.450 abone, 27.020 toplam izlenme (dünden +0; 7 gündür yeni yayın yok, büyüme tamamen durdu). En çok izlenen 002-venus 1.337, 010-nintendo 1.282, 018-iss 1.247. Karar değişmedi.
 
