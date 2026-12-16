@@ -1,0 +1,74 @@
+{
+ "slug": "paine-bones-lost",
+ "format": "v3-D",
+ "youtube": {
+  "title": "Thomas Paine's fan dug him up. Then LOST him 💀 #shorts",
+  "caption": "Thomas Paine's biggest fan dug up his body. Nobody knows where it is now 💀\n\nWould YOU trust a friend with your bones? Yes or no 👇\n\nParody · fictional chat. Based on history: Common Sense author Thomas Paine died in 1809 and was buried in a field in New Rochelle, New York. In 1819 the English writer William Cobbett dug up his remains and shipped them to England, planning a grand memorial that was never built. The bones sat in a trunk at his farm; after Cobbett died in 1835 they passed through other hands and were eventually lost.\n\n#thomaspaine #commonsense #foundingfathers #darkhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "thomas paine",
+   "thomas paine bones",
+   "common sense",
+   "founding fathers",
+   "william cobbett",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16201A",
+  "glow": "#8FC49A",
+  "footer": "🪦 1819 · NEW ROCHELLE",
+  "footerColor": "#8FC49A",
+  "stamp": "LOST",
+  "music": "yankee"
+ },
+ "hook": {"mode": "none"},
+ "you": {
+  "name": "William Cobbett 🧑‍🌾",
+  "label": "COBBETT",
+  "portrait": "cobbett.svg",
+  "face": "44 52 112 112",
+  "voice": "bm_daniel",
+  "speed": 1.15,
+  "el_voice": "U4Y0Z2HmYcQYMkJB8hrg",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Thomas Paine 📜",
+  "label": "THOMAS PAINE",
+  "portrait": "paine.svg",
+  "face": "44 50 112 112",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.12,
+  "status": "last seen: 1809",
+  "subtitle": "Author of Common Sense",
+  "about": "these are the times that try men's souls",
+  "aboutDate": "1776"
+ },
+ "notifications": ["...i've been dead 10 YEARS", "where am i rn"],
+ "chat": [
+  {"k": "chip", "text": "NEW ROCHELLE · 1819"},
+  {"k": "out", "text": "tom. good news. i dug u up 🪦", "say": "Tom. Good news. I dug you up.", "time": "11:40 PM"},
+  {"k": "in", "text": "...i've been dead 10 YEARS 😐", "say": "I've been dead ten years.", "time": "11:41 PM", "typing": 0.9},
+  {"k": "out", "text": "america forgot u. england gets a HUGE memorial 🏛️", "say": "America forgot you. England gets a huge memorial.", "time": "11:41 PM"},
+  {"k": "in", "text": "fine. where am i rn", "say": "Fine. Where am I right now?", "time": "11:42 PM", "typing": 0.7},
+  {"k": "out", "text": "a trunk. at my farm. very roomy 📦", "say": "A trunk. At my farm. Very roomy.", "time": "11:42 PM"},
+  {"k": "chip", "text": "16 YEARS LATER · 1835"},
+  {"k": "in", "text": "so. the memorial??", "say": "So. The memorial?", "time": "9:15 AM", "typing": 0.8},
+  {"k": "out", "text": "slight problem. i'm dying 😬", "say": "Slight problem. I'm dying.", "time": "9:16 AM"},
+  {"k": "in", "text": "...and ME??", "say": "And me?", "time": "9:16 AM", "typing": 1.1, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "NO MEMORIAL. NO GRAVE.",
+  "bottom": "NOBODY KNOWS WHERE HE IS",
+  "chips": ["Bones dug up: all 🦴", "Bones found: 0 🔍"],
+  "say": "To this day, nobody knows where he is."
+ },
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

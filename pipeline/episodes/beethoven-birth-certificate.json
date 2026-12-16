@@ -1,0 +1,121 @@
+{
+ "slug": "beethoven-birth-certificate",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Beethoven refused to believe his own birth certificate 💀 #shorts",
+  "caption": "Beethoven's birthday is today (probably). He didn't believe it either 💀\n\nWhat's the biggest lie YOUR parents told you? 👇\n\nParody · fictional chat. Based on history: Beethoven's exact birth date is unknown; the only record is his baptism in Bonn on 17 December 1770, so most historians put his birthday on 16 December. His father advertised him as younger than he was when he started performing. When Beethoven got a copy of his baptismal record in 1810, he wrote '1772' on the back and noted that it seemed wrong 'since there was a Ludwig born before me' (an older brother who lived only six days in 1769).\n\n#beethoven #ludwigvanbeethoven #beethovenbirthday #classicalmusic #historymemes #funnyhistory #shorts",
+  "tags": [
+   "beethoven",
+   "ludwig van beethoven",
+   "beethoven birthday",
+   "beethoven facts",
+   "classical music",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14202E",
+  "glow": "#E0B04A",
+  "footer": "🎂 1810 · BONN",
+  "footerColor": "#E0B04A",
+  "stamp": "DENIED",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Ludwig 🎼",
+  "label": "BEETHOVEN",
+  "portrait": "beethoven.svg",
+  "face": "34 22 132 132",
+  "voice": "bm_george",
+  "speed": 1.3,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Bonn Parish Clerk 📜",
+  "label": "PARISH CLERK",
+  "portrait": "bonn-clerk.svg",
+  "face": "44 50 112 112",
+  "voice": "am_adam",
+  "speed": 1.25,
+  "el_voice": "qvI9Sgo8A9eFU874jTGo",
+  "el_speed": 1.15,
+  "status": "last seen checking the baptism book",
+  "subtitle": "Records Office, Bonn",
+  "about": "the book doesn't lie 📖",
+  "aboutDate": "1810"
+ },
+ "notifications": [
+  "found it",
+  "1770"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "BONN · 1810"
+  },
+  {
+   "k": "out",
+   "text": "birth certificate pls. born 1772 🎂",
+   "say": "Birth certificate please. Born seventy-two.",
+   "time": "10:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "says 1770 📜",
+   "say": "Says seventeen seventy.",
+   "time": "10:04 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "wrong ludwig. there was one before me 🙄",
+   "say": "Wrong Ludwig. There was one before me.",
+   "time": "10:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "he lived 6 days, sir 😐",
+   "say": "Lived six days, sir.",
+   "time": "10:05 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "dad said i was SIX at my first show!!",
+   "say": "Dad said I was six at my first show!",
+   "time": "10:05 AM"
+  },
+  {
+   "k": "in",
+   "text": "dads lie. happy 39th 🎂",
+   "say": "Dads lie. Happy thirty-ninth.",
+   "time": "10:06 AM",
+   "typing": 0.6,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE WROTE '1772' ON IT",
+  "bottom": "AND MOVED ON 💅",
+  "chips": [
+   "Real birthday: ??? 🎂",
+   "Years he denied: 2 🙅"
+  ],
+  "say": "He still wrote seventy-two."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
