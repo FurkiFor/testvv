@@ -1,0 +1,59 @@
+{
+ "slug": "washington-christmas-boat",
+ "format": "v3-R",
+ "youtube": {
+  "title": "George Washington made his army work on CHRISTMAS 🎄 #shorts",
+  "caption": "George Washington made his army cross the Delaware on Christmas night 🎄\n\nWould YOU show up for work on Christmas? Yes or no 👇\n\nParody · fictional chat. Based on history: on the night of 25–26 December 1776 Washington led his troops across the icy Delaware River in a snowstorm and surprised the Hessian garrison at Trenton the next morning. 75 years later, in 1851, Emanuel Leutze painted 'Washington Crossing the Delaware', with Washington standing in the boat (and a Stars and Stripes flag his troops didn't actually carry).\n\n#georgewashington #crossingthedelaware #americanrevolution #christmas #historymemes #funnyhistory #shorts",
+  "tags": ["george washington", "washington crossing the delaware", "crossing the delaware", "battle of trenton", "american revolution", "christmas 1776", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {
+  "hookBg": "#14202E",
+  "glow": "#9CC8F0",
+  "footer": "🛶 1776 · DELAWARE RIVER",
+  "footerColor": "#9CC8F0",
+  "stamp": "POSED",
+  "music": "yankee"
+ },
+ "hook": {"mode": "none"},
+ "you": {
+  "name": "Private Miller 🥶",
+  "label": "CONTINENTAL SOLDIER",
+  "portrait": "continental-soldier.svg",
+  "face": "40 44 120 120",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "General Washington 🇺🇸",
+  "label": "GEORGE WASHINGTON",
+  "portrait": "washington.svg",
+  "face": "42 44 116 116",
+  "voice": "am_adam",
+  "speed": 1.12,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.12,
+  "status": "last seen: in a boat",
+  "subtitle": "Commander in Chief",
+  "about": "victory or death",
+  "aboutDate": "Dec 1776"
+ },
+ "notifications": ["everyone at the river tonight", "exactly. nobody expects it"],
+ "chat": [
+  {"k": "chip", "text": "DELAWARE RIVER · DEC 25, 1776"},
+  {"k": "in", "text": "everyone at the river tonight 🛶", "say": "Everyone at the river tonight.", "time": "6:02 PM"},
+  {"k": "out", "text": "sir. it's CHRISTMAS. and it's SNOWING 🥶", "say": "Sir. It's Christmas. And it's snowing.", "time": "6:02 PM"},
+  {"k": "in", "text": "exactly. nobody expects it 😏", "say": "Exactly. Nobody expects it.", "time": "6:03 PM", "typing": 0.8},
+  {"k": "out", "text": "fine. but why are u STANDING in the boat??", "say": "Fine. But why are you standing in the boat?", "time": "11:48 PM"},
+  {"k": "in", "text": "trust me. someone's gonna paint this 🎨", "say": "Trust me. Someone's gonna paint this.", "time": "11:49 PM", "typing": 1.0, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "75 YEARS LATER:",
+  "bottom": "SOMEONE PAINTED IT 🎨",
+  "chips": ["Snowstorm: real ❄️", "Flag in the painting: wrong 🇺🇸"],
+  "say": "Seventy-five years later, someone did."
+ },
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

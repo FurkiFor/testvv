@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Freezing Continental Army soldier with a snowy tricorn hat illustration">
+<defs><linearGradient id="continental-soldier-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A7088"/><stop offset="1" stop-color="#1E2A3A"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#continental-soldier-bg)"/>
+<g fill="#fff" opacity=".7"><circle cx="24" cy="30" r="3"/><circle cx="170" cy="22" r="2.5"/><circle cx="150" cy="70" r="3.5"/><circle cx="36" cy="90" r="2.5"/><circle cx="182" cy="130" r="3"/><circle cx="16" cy="150" r="3.5"/><circle cx="60" cy="20" r="2"/><circle cx="120" cy="14" r="2.5"/></g>
+<path d="M18 250 Q26 186 100 176 Q174 186 182 250Z" fill="#2B4170"/>
+<path d="M72 182 L100 250 L128 182Z" fill="#E8DCC0"/>
+<path d="M40 196 Q100 230 160 196 L164 214 Q100 246 36 214Z" fill="#9E3B2E"/>
+<circle cx="60" cy="226" r="3.5" fill="#D9D9D9"/><circle cx="140" cy="226" r="3.5" fill="#D9D9D9"/>
+<rect x="88" y="148" width="24" height="34" fill="#E8BFA0"/>
+<ellipse cx="100" cy="118" rx="33" ry="40" fill="#F2CDB0"/>
+<path d="M68 90 Q66 70 100 66 Q134 70 132 90Z" fill="#6B4A2E"/>
+<path d="M44 86 Q100 40 156 86 Q140 78 128 82 L100 58 L72 82 Q60 78 44 86Z" fill="#1A1A1A"/>
+<path d="M46 84 Q100 46 154 84" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+<path d="M80 58 Q100 48 120 58" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".9"/>
+<path d="M78 100 Q86 106 95 102 M105 102 Q114 106 122 100" stroke="#4A3220" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="87" cy="113" rx="6.5" ry="7.5" fill="#fff" stroke="#2A1A10" stroke-width="1.6"/>
+<ellipse cx="113" cy="113" rx="6.5" ry="7.5" fill="#fff" stroke="#2A1A10" stroke-width="1.6"/>
+<circle cx="87" cy="114" r="3" fill="#2A3A5A"/><circle cx="113" cy="114" r="3" fill="#2A3A5A"/>
+<ellipse cx="100" cy="128" rx="7" ry="6" fill="#E87070"/>
+<rect x="84" y="140" width="32" height="9" rx="2" fill="#fff" stroke="#7A3B2E" stroke-width="2"/>
+<path d="M92 140 L92 149 M100 140 L100 149 M108 140 L108 149" stroke="#7A3B2E" stroke-width="1.5"/>
+<ellipse cx="76" cy="130" rx="7" ry="4" fill="#E86A6A" opacity=".55"/><ellipse cx="124" cy="130" rx="7" ry="4" fill="#E86A6A" opacity=".55"/>
+<path d="M58 112 l-8 -3 M58 120 l-9 1 M142 112 l8 -3 M142 120 l9 1" stroke="#CFE6FF" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
