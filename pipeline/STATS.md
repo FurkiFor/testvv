@@ -2,7 +2,7 @@
 
 Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly `get_youtube_stats` (same public counts, 0 credits) while the Kervly token works. Updated every run. Dates = publish date (Dubai).
 
-## Summary (snapshot 2026-12-17 ~12:50 Dubai, vidIQ channel_videos (Kervly disconnected); rows from 21 Nov on refreshed, older rows unchanged)
+## Summary (snapshot 2026-12-18 ~09:00 Dubai, vidIQ channel_videos (Kervly disconnected); rows from 21 Nov on refreshed, older rows unchanged)
 
 | Group | n | avg views | median views | avg likes | comments | 48h-matured n | median (48h-matured) |
 |---|---|---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Source: vidIQ `vidiq_get_videos_by_ids` (public counts); from 2026-10-27 Kervly 
 | v2-B (cold open) | 35 | 272 | 144 | 1.5 | 5 | 35 | 144 |
 | v2-B Kokoro | 20 | 234 | 125.5 | 1.1 | 4 | 20 | 125.5 |
 | v2-B ElevenLabs | 15 | 323 | 200 | 2.2 | 1 | 15 | 200 |
-| v3-R (relatable) | 40 | 403 | 214.5 | 2.2 | 0 | 38 | 214.5 |
-| v3-D (dark) | 25 | 286 | 130 | 1.7 | 1 | 23 | 162 |
+| v3-R (relatable) | 40 | 404 | 214.5 | 2.2 | 0 | 39 | 200 |
+| v3-D (dark) | 25 | 287 | 130 | 1.8 | 1 | 24 | 146 |
 
 (v1 counts unchanged from the last snapshot; vidIQ's recent-uploads list stops at 20 Oct.)
 
@@ -22,6 +22,7 @@ v3 rule (12 Nov): once v3-R and v3-D each have ≥ 6 videos past 48 h, the style
 Decision rule: once ≥ 6 v2 videos have 48 h of data, compare A vs B; if one reaches 2× the other's median views, use it for both slots. If the v2 median does not beat the v1 median (79), cut to 12–18 s and 4–6 messages.
 
 Decisions:
+- 2026-12-18: **Kervly connector still needs reconnecting (2nd day) → today's 2 videos built and pushed but NOT scheduled; 17 Dec's 2 videos also still unscheduled.** Stats via vidIQ channel_videos (5 credits). **Matured medians: v3-R 200 (n=39), v3-D 146 (n=24), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.37× → 1.5× rule NOT met → 1 R + 1 D.** v3-R beats the 167 benchmark, v3-D does not (henry-letters-vatican R matured at 177, shakespeare-skull-curse D at 91). Latest published (16 Dec): beethoven-birth-certificate 349 @40 h, paine-bones-lost 59 @36 h. Nothing published on 17–18 Dec, so the channel has no new uploads. Today (unscheduled): napoleon-cheats-mom (R, 17.7 s, Letizia catches Napoleon cheating at cards on Elba → real reply 'you are rich, I am poor and must win') and alexander-nose-augustus (D, 24.8 s, Ptolemy stole the body, Augustus broke the nose, tomb lost). Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org blocked). vidIQ: 5 credits (SEO by hand), 100 left.
 - 2026-12-17: **Kervly connector needs reconnecting (not available in this session) → today's 2 videos built and pushed but NOT scheduled; token status unknown.** Stats via vidIQ channel_videos (5 credits). **Matured medians: v3-R 214.5 (n=38), v3-D 162 (n=23), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.32× → 1.5× rule NOT met → 1 R + 1 D.** v3-R beats the 167 benchmark, v3-D (162) is just under it. Yesterday (16 Dec): beethoven-birth-certificate (R) 347 @20 h (good), paine-bones-lost (D) 55 @16 h (weak — 2nd low-fame relic D in a row after shakespeare 86). Today (unscheduled): washington-christmas-boat (R, 16.1 s, boss makes u work on Christmas → 'someone's gonna paint this') and descartes-skull-names (D, 25.5 s, skull kept by a guard, collectors signed it). Kokoro (elevenlabsusercontent.com 403, ElevenLabs connector needs extra permissions, upload.wikimedia.org blocked). vidIQ: 5 credits (no keyword research; SEO by hand), 115 left.
 - 2026-12-16: token OK (0 error posts). **Matured medians: v3-R 200 (n=37), v3-D 146 (n=22), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.37× → 1.5× rule NOT met → 1 R + 1 D again today.** v3-R beats the 167 benchmark, v3-D does not. Yesterday (15 Dec): henry-letters-vatican (R) 176 @16 h, shakespeare-skull-curse (D) 80 @12 h (weak D start). 14 Dec: louis-xvi 342, beethoven-hair 401. Channel 9 subs, 35.1k views, 128 videos. Today: beethoven-birth-certificate (R, 17.8 s, Beethoven's birthday tie-in) 17:00 and paine-bones-lost (D, 24.3 s, Cobbett dug up Paine and lost him) 21:00. Kokoro: elevenlabsusercontent.com tunnel now opens, but ElevenLabs quota still 3 credits (test line failed, 0 charged); upload.wikimedia.org still blocked. vidIQ: 0 credits (SEO written by hand).
 - 2026-12-15: token OK (0 error posts). **Matured medians: v3-R 200 (n=37), v3-D 146 (n=22), v2-B 144 (n=35, 12 Nov benchmark 167). R/D = 1.37× → 1.5× rule NOT met → 1 R + 1 D again today.** v3-R beats the 167 benchmark (+20 %), v3-D does not. Yesterday (14 Dec): louis-xvi-diary-nothing (R) 334 @16 h, beethoven-hair-souvenirs (D) 330 @12 h — best D start since mary-shelley, confirming the relic/'famous body part' D angle. Channel 9 subs, 34.4k views, 126 videos. Today: henry-letters-vatican (R, 17.7 s, Henry's love letters are in the Vatican) 17:00 and shakespeare-skull-curse (D, 25.2 s, cursed grave, 2016 scan: skull probably gone) 21:00. Kokoro (elevenlabsusercontent.com 403, upload.wikimedia.org blocked). vidIQ: 10 credits (2 keyword_research), 140 left.
@@ -160,8 +161,8 @@ Note: 48h-view counts are not tracked per video (snapshot only); v1 numbers are 
 | caesar-23-stabs | v3-D (elevenlabs) | 25.4 | 2026-11-19 01:00 | 70 (535 h) | 0 | 0 |
 | napoleon-dutch-rabbit | v3-R (kokoro) | 16.7 | 2026-11-20 01:00 | 127 (607 h) | 2 | 0 |
 | henry-anne-little-neck | v3-D (kokoro) | 20.3 | 2026-11-21 01:00 | 1109 (607 h) | 8 | 0 |
-| mozart-borrows-money | v3-R (kokoro) | 16.9 | 2026-11-22 01:00 | 820 (611 h) | 2 | 0 |
-| marie-antoinette-pardon-me | v3-D (kokoro) | 22.2 | 2026-11-23 01:00 | 380 (587 h) | 1 | 0 |
+| mozart-borrows-money | v3-R (kokoro) | 16.9 | 2026-11-22 01:00 | 820 (631 h) | 2 | 0 |
+| marie-antoinette-pardon-me | v3-D (kokoro) | 22.2 | 2026-11-23 01:00 | 380 (607 h) | 1 | 0 |
 | caesar-three-word-update | v3-R (kokoro) | 17.6 | 2026-11-17 17:00 | 127 (519 h) | 3 | 0 |
 | napoleon-green-wallpaper | v3-D (kokoro) | 25.0 | 2026-11-17 21:00 | 11 (515 h) | 0 | 0 |
 | henry-armor-shrank | v3-R (kokoro) | 17.7 | 2026-11-18 17:00 | 183 (519 h) | 0 | 0 |
@@ -170,53 +171,55 @@ Note: 48h-view counts are not tracked per video (snapshot only); v1 numbers are 
 | guillotin-name | v3-D (kokoro) | 21.4 | 2026-11-19 21:00 | 74 (587 h) | 3 | 0 |
 | newton-lockdown-bread | v3-R (kokoro) | 17.8 | 2026-11-20 17:00 | 157 (591 h) | 4 | 0 |
 | mummy-medicine | v3-D (kokoro) | 22.5 | 2026-11-20 21:00 | 324 (611 h) | 1 | 0 |
-| napoleon-left-on-read | v3-R (kokoro) | 16.0 | 2026-11-21 17:00 | 933 (619 h) | 2 | 0 |
-| king-14-desserts | v3-D (kokoro) | 23.9 | 2026-11-21 21:00 | 990 (615 h) | 7 | 0 |
-| napoleon-moscow-airbnb | v3-R (kokoro) | 17.7 | 2026-11-22 17:00 | 176 (595 h) | 0 | 0 |
-| plague-doctor-beak | v3-D (kokoro) | 23.3 | 2026-11-22 21:00 | 478 (591 h) | 3 | 0 |
-| beethoven-landlord-2am | v3-R (kokoro) | 17.4 | 2026-11-23 17:00 | 667 (571 h) | 3 | 0 |
-| washington-howe-dog | v3-R (kokoro) | 18.0 | 2026-11-23 21:00 | 734 (567 h) | 3 | 0 |
-| napoleon-mule-painting | v3-R (kokoro) | 17.8 | 2026-11-24 17:00 | 670 (547 h) | 4 | 0 |
-| steininger-beard | v3-D (kokoro) | 23.1 | 2026-11-24 21:00 | 209 (543 h) | 2 | 0 |
-| lincoln-hale-thanksgiving | v3-R (kokoro) | 17.7 | 2026-11-25 17:00 | 913 (523 h) | 4 | 0 |
-| tycho-polite-bladder | v3-D (kokoro) | 23.5 | 2026-11-25 21:00 | 206 (519 h) | 1 | 0 |
-| earl-sandwich-card-game | v3-R (kokoro) | 17.6 | 2026-11-26 17:00 | 144 (499 h) | 1 | 0 |
-| aeschylus-tortoise | v3-D (kokoro) | 25.4 | 2026-11-26 21:00 | 130 (495 h) | 2 | 0 |
-| napoleon-crowns-himself | v3-R (kokoro) | 17.3 | 2026-11-27 17:00 | 229 (475 h) | 2 | 0 |
-| chrysippus-died-laughing | v3-D (kokoro) | 20.9 | 2026-11-27 21:00 | 537 (471 h) | 3 | 0 |
-| napoleon-ex-queen | v3-R (kokoro) | 17.0 | 2026-11-28 17:00 | 111 (451 h) | 0 | 0 |
-| elizabeth-black-teeth | v3-R (kokoro) | 17.8 | 2026-11-28 21:00 | 70 (447 h) | 0 | 0 |
-| peter-beard-subscription | v3-R (kokoro) | 17.9 | 2026-11-29 17:00 | 111 (427 h) | 1 | 0 |
-| william-coffin-fit | v3-D (kokoro) | 23.3 | 2026-11-29 21:00 | 34 (423 h) | 1 | 0 |
-| mozart-poop-letters | v3-R (kokoro) | 17.6 | 2026-11-30 17:00 | 685 (403 h) | 1 | 0 |
-| charles-ii-sorry | v3-D (kokoro) | 24.2 | 2026-11-30 21:00 | 53 (399 h) | 0 | 0 |
-| beethoven-napoleon-unfollow | v3-R (kokoro) | 16.5 | 2026-12-01 17:00 | 272 (379 h) | 1 | 0 |
-| vespasian-becoming-god | v3-D (kokoro) | 24.3 | 2026-12-01 21:00 | 84 (375 h) | 0 | 0 |
-| mozart-starling-leak | v3-R (kokoro) | 17.0 | 2026-12-02 17:00 | 7 (355 h) | 0 | 0 |
-| washington-three-days | v3-D (kokoro) | 19.8 | 2026-12-02 21:00 | 60 (351 h) | 0 | 0 |
-| franklin-fart-paper | v3-R (kokoro) | 17.8 | 2026-12-03 17:00 | 93 (331 h) | 1 | 0 |
-| lully-baton-foot | v3-D (kokoro) | 21.9 | 2026-12-03 21:00 | 80 (327 h) | 0 | 0 |
-| louis-xiv-toilet-throne | v3-R (kokoro) | 17.4 | 2026-12-04 17:00 | 584 (307 h) | 4 | 0 |
-| dancing-plague-more-dancing | v3-D (kokoro) | 23.1 | 2026-12-04 21:00 | 87 (303 h) | 0 | 0 |
-| beethoven-fur-therese | v3-R (kokoro) | 15.8 | 2026-12-05 17:00 | 1041 (283 h) | 6 | 0 |
-| galileo-middle-finger | v3-D (kokoro) | 23.9 | 2026-12-05 21:00 | 467 (279 h) | 6 | 0 |
-| henry-parr-exes | v3-R (elevenlabs) | 17.7 | 2026-12-06 17:00 | 703 (259 h) | 3 | 0 |
-| mary-shelley-heart-desk | v3-D (elevenlabs) | 25.6 | 2026-12-06 21:00 | 1006 (255 h) | 2 | 1 |
-| napoleon-general-bonaparte | v3-R (elevenlabs) | 20.3 | 2026-12-07 17:00 | 839 (235 h) | 3 | 0 |
-| lincoln-six-cents | v3-R (elevenlabs) | 20.5 | 2026-12-07 21:00 | 74 (231 h) | 2 | 0 |
-| beethoven-unsent-letter | v3-R (elevenlabs) | 20.7 | 2026-12-08 17:00 | 1334 (211 h) | 11 | 0 |
-| washington-110-rules | v3-R (elevenlabs) | 20.2 | 2026-12-08 21:00 | 200 (207 h) | 2 | 0 |
-| franklin-cannons-sunrise | v3-R (kokoro) | 17.3 | 2026-12-09 17:00 | 179 (187 h) | 0 | 0 |
-| leonardo-resume-party | v3-R (kokoro) | 17.3 | 2026-12-09 21:00 | 50 (183 h) | 0 | 0 |
-| washington-mom-pension | v3-R (kokoro) | 16.9 | 2026-12-10 17:00 | 524 (163 h) | 2 | 0 |
-| mozart-wedding-blessing | v3-R (kokoro) | 17.9 | 2026-12-10 21:00 | 167 (159 h) | 3 | 0 |
-| beethoven-brain-owner | v3-R (kokoro) | 17.7 | 2026-12-11 17:00 | 346 (139 h) | 0 | 0 |
-| napoleon-josephine-bills | v3-R (kokoro) | 16.6 | 2026-12-11 21:00 | 130 (135 h) | 1 | 0 |
-| louis-xvi-diary-nothing | v3-R (kokoro) | 17.8 | 2026-12-14 17:00 | 344 (67 h) | 4 | 0 |
-| beethoven-hair-souvenirs | v3-D (kokoro) | 18.1 | 2026-12-14 21:00 | 420 (63 h) | 1 | 0 |
-| henry-letters-vatican | v3-R (kokoro) | 17.7 | 2026-12-15 17:00 | 176 (43 h) | 0 | 0 |
-| shakespeare-skull-curse | v3-D (kokoro) | 25.2 | 2026-12-15 21:00 | 86 (39 h) | 1 | 0 |
-| beethoven-birth-certificate | v3-R (kokoro) | 17.8 | 2026-12-16 17:00 | 347 (19 h) | 0 | 0 |
-| paine-bones-lost | v3-D (kokoro) | 24.3 | 2026-12-16 21:00 | 55 (15 h) | 0 | 0 |
+| napoleon-left-on-read | v3-R (kokoro) | 16.0 | 2026-11-21 17:00 | 933 (639 h) | 2 | 0 |
+| king-14-desserts | v3-D (kokoro) | 23.9 | 2026-11-21 21:00 | 990 (635 h) | 7 | 0 |
+| napoleon-moscow-airbnb | v3-R (kokoro) | 17.7 | 2026-11-22 17:00 | 176 (615 h) | 0 | 0 |
+| plague-doctor-beak | v3-D (kokoro) | 23.3 | 2026-11-22 21:00 | 479 (611 h) | 3 | 0 |
+| beethoven-landlord-2am | v3-R (kokoro) | 17.4 | 2026-11-23 17:00 | 667 (591 h) | 2 | 0 |
+| washington-howe-dog | v3-R (kokoro) | 18.0 | 2026-11-23 21:00 | 734 (587 h) | 3 | 0 |
+| napoleon-mule-painting | v3-R (kokoro) | 17.8 | 2026-11-24 17:00 | 670 (567 h) | 4 | 0 |
+| steininger-beard | v3-D (kokoro) | 23.1 | 2026-11-24 21:00 | 209 (563 h) | 2 | 0 |
+| lincoln-hale-thanksgiving | v3-R (kokoro) | 17.7 | 2026-11-25 17:00 | 913 (543 h) | 4 | 0 |
+| tycho-polite-bladder | v3-D (kokoro) | 23.5 | 2026-11-25 21:00 | 206 (539 h) | 1 | 0 |
+| earl-sandwich-card-game | v3-R (kokoro) | 17.6 | 2026-11-26 17:00 | 144 (519 h) | 1 | 0 |
+| aeschylus-tortoise | v3-D (kokoro) | 25.4 | 2026-11-26 21:00 | 130 (515 h) | 2 | 0 |
+| napoleon-crowns-himself | v3-R (kokoro) | 17.3 | 2026-11-27 17:00 | 229 (495 h) | 2 | 0 |
+| chrysippus-died-laughing | v3-D (kokoro) | 20.9 | 2026-11-27 21:00 | 537 (491 h) | 3 | 0 |
+| napoleon-ex-queen | v3-R (kokoro) | 17.0 | 2026-11-28 17:00 | 112 (471 h) | 0 | 0 |
+| elizabeth-black-teeth | v3-R (kokoro) | 17.8 | 2026-11-28 21:00 | 70 (467 h) | 0 | 0 |
+| peter-beard-subscription | v3-R (kokoro) | 17.9 | 2026-11-29 17:00 | 111 (447 h) | 1 | 0 |
+| william-coffin-fit | v3-D (kokoro) | 23.3 | 2026-11-29 21:00 | 34 (443 h) | 1 | 0 |
+| mozart-poop-letters | v3-R (kokoro) | 17.6 | 2026-11-30 17:00 | 686 (423 h) | 1 | 0 |
+| charles-ii-sorry | v3-D (kokoro) | 24.2 | 2026-11-30 21:00 | 53 (419 h) | 0 | 0 |
+| beethoven-napoleon-unfollow | v3-R (kokoro) | 16.5 | 2026-12-01 17:00 | 272 (399 h) | 1 | 0 |
+| vespasian-becoming-god | v3-D (kokoro) | 24.3 | 2026-12-01 21:00 | 84 (395 h) | 0 | 0 |
+| mozart-starling-leak | v3-R (kokoro) | 17.0 | 2026-12-02 17:00 | 7 (375 h) | 0 | 0 |
+| washington-three-days | v3-D (kokoro) | 19.8 | 2026-12-02 21:00 | 60 (371 h) | 0 | 0 |
+| franklin-fart-paper | v3-R (kokoro) | 17.8 | 2026-12-03 17:00 | 93 (351 h) | 1 | 0 |
+| lully-baton-foot | v3-D (kokoro) | 21.9 | 2026-12-03 21:00 | 80 (347 h) | 0 | 0 |
+| louis-xiv-toilet-throne | v3-R (kokoro) | 17.4 | 2026-12-04 17:00 | 584 (327 h) | 4 | 0 |
+| dancing-plague-more-dancing | v3-D (kokoro) | 23.1 | 2026-12-04 21:00 | 87 (323 h) | 0 | 0 |
+| beethoven-fur-therese | v3-R (kokoro) | 15.8 | 2026-12-05 17:00 | 1042 (303 h) | 6 | 0 |
+| galileo-middle-finger | v3-D (kokoro) | 23.9 | 2026-12-05 21:00 | 467 (299 h) | 6 | 0 |
+| henry-parr-exes | v3-R (elevenlabs) | 17.7 | 2026-12-06 17:00 | 703 (279 h) | 3 | 0 |
+| mary-shelley-heart-desk | v3-D (elevenlabs) | 25.6 | 2026-12-06 21:00 | 1007 (275 h) | 2 | 1 |
+| napoleon-general-bonaparte | v3-R (elevenlabs) | 20.3 | 2026-12-07 17:00 | 839 (255 h) | 3 | 0 |
+| lincoln-six-cents | v3-R (elevenlabs) | 20.5 | 2026-12-07 21:00 | 74 (251 h) | 2 | 0 |
+| beethoven-unsent-letter | v3-R (elevenlabs) | 20.7 | 2026-12-08 17:00 | 1334 (231 h) | 11 | 0 |
+| washington-110-rules | v3-R (elevenlabs) | 20.2 | 2026-12-08 21:00 | 200 (227 h) | 2 | 0 |
+| franklin-cannons-sunrise | v3-R (kokoro) | 17.3 | 2026-12-09 17:00 | 179 (207 h) | 0 | 0 |
+| leonardo-resume-party | v3-R (kokoro) | 17.3 | 2026-12-09 21:00 | 50 (203 h) | 0 | 0 |
+| washington-mom-pension | v3-R (kokoro) | 16.9 | 2026-12-10 17:00 | 524 (183 h) | 2 | 0 |
+| mozart-wedding-blessing | v3-R (kokoro) | 17.9 | 2026-12-10 21:00 | 167 (179 h) | 3 | 0 |
+| beethoven-brain-owner | v3-R (kokoro) | 17.7 | 2026-12-11 17:00 | 347 (159 h) | 0 | 0 |
+| napoleon-josephine-bills | v3-R (kokoro) | 16.6 | 2026-12-11 21:00 | 130 (155 h) | 1 | 0 |
+| louis-xvi-diary-nothing | v3-R (kokoro) | 17.8 | 2026-12-14 17:00 | 346 (87 h) | 4 | 0 |
+| beethoven-hair-souvenirs | v3-D (kokoro) | 18.1 | 2026-12-14 21:00 | 420 (83 h) | 1 | 0 |
+| henry-letters-vatican | v3-R (kokoro) | 17.7 | 2026-12-15 17:00 | 177 (63 h) | 0 | 0 |
+| shakespeare-skull-curse | v3-D (kokoro) | 25.2 | 2026-12-15 21:00 | 91 (59 h) | 2 | 0 |
+| beethoven-birth-certificate | v3-R (kokoro) | 17.8 | 2026-12-16 17:00 | 349 (39 h) | 0 | 0 |
+| paine-bones-lost | v3-D (kokoro) | 24.3 | 2026-12-16 21:00 | 59 (35 h) | 0 | 0 |
 | washington-christmas-boat | v3-R (kokoro) | 16.1 | not scheduled (Kervly) | – | – | – |
 | descartes-skull-names | v3-D (kokoro) | 25.5 | not scheduled (Kervly) | – | – | – |
+| napoleon-cheats-mom | v3-R (kokoro) | 17.7 | not scheduled (Kervly) | – | – | – |
+| alexander-nose-augustus | v3-D (kokoro) | 24.8 | not scheduled (Kervly) | – | – | – |

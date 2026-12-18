@@ -1,0 +1,121 @@
+{
+ "slug": "napoleon-cheats-mom",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Napoleon's mom caught him cheating at cards 💀 #shorts",
+  "caption": "Napoleon cheated at cards. Even against his MOM 🃏💀\n\nWho's the cheater at YOUR family game night? Tag them 👇\n\nParody · fictional chat. Based on history: several people who played with Napoleon said he cheated at cards (Bourrienne, Laure Junot, Betsy Balcombe on St Helena). On Elba his mother Letizia told him \"Napoleon, you are cheating,\" and he reportedly answered: \"Madame, you are rich, you can afford to lose, but I am poor and must win.\" His paymaster Peyrusse wrote that the money was sometimes quietly given back the next day.\n\n#napoleon #napoleonbonaparte #historymemes #funnyhistory #familygamenight #shorts",
+  "tags": [
+   "napoleon",
+   "napoleon bonaparte",
+   "napoleon cheating",
+   "napoleon mom",
+   "letizia bonaparte",
+   "elba",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14213D",
+  "glow": "#F4C430",
+  "footer": "🃏 1814 · ELBA",
+  "footerColor": "#F4C430",
+  "stamp": "CAUGHT",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Mom 🇮🇹",
+  "label": "MADAME MÈRE",
+  "portrait": "letizia.svg",
+  "face": "48 54 104 104",
+  "voice": "bf_emma",
+  "speed": 1.12,
+  "el_voice": "QnYI2oCbco37NvlkNHTK",
+  "el_speed": 1.12
+ },
+ "them": {
+  "name": "Napoleon 🇫🇷",
+  "label": "NAPOLEON",
+  "portrait": "napoleon.svg",
+  "face": "40 46 120 120",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "unWb9iRIK7Xxf4A5Hfis",
+  "el_speed": 1.15,
+  "status": "last seen: exiled on Elba",
+  "subtitle": "Ex-Emperor · Card shark",
+  "about": "impossible is not french",
+  "aboutDate": "1813"
+ },
+ "notifications": [
+  "what card 😇",
+  "i'm poor. i must win 😌"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "ELBA · 1814"
+  },
+  {
+   "k": "out",
+   "text": "napoleon. put the card BACK 🃏",
+   "say": "Napoleon. Put the card back.",
+   "time": "9:02 PM"
+  },
+  {
+   "k": "in",
+   "text": "what card 😇",
+   "say": "What card?",
+   "time": "9:02 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "the one in ur SLEEVE",
+   "say": "The one in your sleeve.",
+   "time": "9:03 PM"
+  },
+  {
+   "k": "in",
+   "text": "it's family game night. relax",
+   "say": "It's family game night. Relax.",
+   "time": "9:03 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "u lost an EMPIRE. now u cheat ur MOM??",
+   "say": "You lost an empire. Now you cheat your mom?",
+   "time": "9:04 PM"
+  },
+  {
+   "k": "in",
+   "text": "ur rich. u can afford to lose. i'm poor. i must win 😌",
+   "say": "You're rich. You can afford to lose. I'm poor. I must win.",
+   "time": "9:04 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE LOST AN EMPIRE",
+  "bottom": "NOT A CARD GAME 💀",
+  "chips": [
+   "His excuse: a real quote 📜",
+   "Opponent: his own mom 🃏"
+  ],
+  "say": "Those were his real words."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

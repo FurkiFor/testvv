@@ -1,0 +1,134 @@
+{
+ "slug": "alexander-nose-augustus",
+ "format": "v3-D",
+ "youtube": {
+  "title": "A Roman emperor broke Alexander the Great's NOSE 💀 #shorts",
+  "caption": "Alexander the Great conquered the world... then a fan broke his nose 300 years after he died 👃💀\n\nWould YOU touch a 300-year-old king? Yes or no 👇\n\nParody · fictional chat. Based on history: after Alexander died in 323 BC, his general Ptolemy seized his body and brought it to Egypt, where it became a famous tomb in Alexandria. In 30 BC Augustus visited; Suetonius says he placed a golden crown on the body, and Cassius Dio writes that he touched it and a piece of the nose broke off. Emperors visited for centuries, then the tomb vanished from the record, and its location is still unknown.\n\n#alexanderthegreat #augustus #ancientrome #darkhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "alexander the great",
+   "alexander the great tomb",
+   "augustus",
+   "alexander the great nose",
+   "ancient egypt",
+   "alexandria",
+   "dark history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1E0E",
+  "glow": "#E0B04A",
+  "footer": "🏛️ 30 BC · ALEXANDRIA",
+  "footerColor": "#E0B04A",
+  "stamp": "BROKEN",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Tomb Keeper 🏺",
+  "label": "THE TOMB KEEPER",
+  "portrait": "egyptian-general.svg",
+  "face": "44 50 112 112",
+  "voice": "bm_lewis",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Alexander the Great ⚔️",
+  "label": "ALEXANDER",
+  "portrait": "alexander.svg",
+  "face": "44 50 112 112",
+  "voice": "am_puck",
+  "speed": 1.18,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.18,
+  "status": "last seen: 323 BC",
+  "subtitle": "King · Tourist attraction",
+  "about": "conquered the world by 30",
+  "aboutDate": "323 BC"
+ },
+ "notifications": [
+  "fine. NO touching 😤",
+  "...slight problem 😬"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "ALEXANDRIA · 30 BC"
+  },
+  {
+   "k": "out",
+   "text": "big news. a roman emperor wants to see ur BODY 👀",
+   "say": "Big news. A Roman emperor wants to see your body.",
+   "time": "11:20 AM"
+  },
+  {
+   "k": "in",
+   "text": "my body?? i've been dead almost 300 YEARS",
+   "say": "My body? I've been dead almost three hundred years.",
+   "time": "11:21 AM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "and ur still egypt's #1 tourist spot 🏛️",
+   "say": "And you're still Egypt's number one tourist spot.",
+   "time": "11:21 AM"
+  },
+  {
+   "k": "in",
+   "text": "how did i even end up in EGYPT",
+   "say": "How did I even end up in Egypt?",
+   "time": "11:22 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "ptolemy stole ur funeral cart 🙂 anyway. augustus is here",
+   "say": "Ptolemy stole your funeral cart. Anyway. Augustus is here.",
+   "time": "11:22 AM"
+  },
+  {
+   "k": "in",
+   "text": "fine. he can LOOK. no touching 😤",
+   "say": "Fine. He can look. No touching.",
+   "time": "11:23 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "...slight problem 😬",
+   "say": "Slight problem.",
+   "time": "11:25 AM"
+  },
+  {
+   "k": "out",
+   "text": "ur nose 👃",
+   "say": "Your nose.",
+   "time": "11:25 AM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE TOUCHED THE NOSE",
+  "bottom": "THEN LOST THE TOMB 💀",
+  "chips": [
+   "Nose: reportedly snapped 👃",
+   "Tomb: still not found 🤷"
+  ],
+  "say": "And then they lost the whole tomb."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
