@@ -1,0 +1,115 @@
+{
+ "slug": "washington-white-house-adams",
+ "format": "v3-R",
+ "youtube": {
+  "title": "George Washington picked the White House spot. Never lived there 💀 #shorts",
+  "caption": "George Washington chose the spot for the White House… and never spent a night in it 🏛️💀\n\nWho's the coworker who did all the work while someone else got the corner office? Tag them 👇\n\nParody · fictional chat. Based on history: Washington chose the site, the cornerstone was laid on 13 October 1792, and John Adams moved into the still-unfinished house on 1 November 1800. Washington, who died in 1799, is the only president who never lived in the White House.\n\n#georgewashington #whitehouse #johnadams #presidents #historymemes #funnyhistory #shorts",
+  "tags": [
+   "george washington",
+   "white house",
+   "john adams",
+   "white house history",
+   "presidents",
+   "american history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#0B1F3A",
+  "glow": "#D94141",
+  "footer": "🏛️ 1800 · WASHINGTON",
+  "footerColor": "#D94141",
+  "stamp": "EVICTED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "John Adams 🖋️",
+  "label": "JOHN ADAMS",
+  "portrait": "adams.svg",
+  "face": "38 44 124 124",
+  "voice": "am_michael",
+  "speed": 1.2,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "George Washington 🇺🇸",
+  "label": "GEORGE WASHINGTON",
+  "portrait": "washington.svg",
+  "face": "42 44 116 116",
+  "voice": "am_adam",
+  "speed": 1.2,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.2,
+  "status": "last seen: 1799",
+  "subtitle": "Ex-President · Location scout",
+  "about": "i cannot tell a lie",
+  "aboutDate": "1789"
+ },
+ "notifications": [
+  "the one I picked the spot for? 😐",
+  "u get the house. i get the traffic 💀"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "1 NOV 1800"
+  },
+  {
+   "k": "out",
+   "text": "moving into the new president's house. it's mine now 🏛️📦",
+   "say": "Moving into the new president's house.",
+   "time": "10:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "the one I picked the spot for? 😐",
+   "say": "The one I picked the spot for?",
+   "time": "10:02 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "in",
+   "text": "8 YEARS of building. never slept there once 😤",
+   "say": "Eight years. Never slept there once.",
+   "time": "10:03 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "don't worry. the city's named after u 🙂",
+   "say": "Don't worry. The city's named after you.",
+   "time": "10:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "great. u get the house. i get the traffic 💀",
+   "say": "Great. You get the house. I get the traffic.",
+   "time": "10:04 AM",
+   "typing": 0.8,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "EVERY PRESIDENT MOVED IN",
+  "bottom": "EXCEPT HIM 💀",
+  "chips": [
+   "Construction: 8 years 🔨",
+   "Nights he slept there: 0 🛏️"
+  ],
+  "say": "Every president since. Except him."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

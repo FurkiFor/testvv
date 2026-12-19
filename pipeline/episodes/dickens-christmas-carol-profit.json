@@ -1,0 +1,114 @@
+{
+ "slug": "dickens-christmas-carol-profit",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Dickens' Christmas Carol sold out. He still lost money 💀 #shorts",
+  "caption": "A Christmas Carol sold out by Christmas Eve 1843. Dickens was NOT happy 🎄💸\n\nWhat's the worst \"sold out but made no money\" story YOU know? 👇\n\nParody · fictional chat. Based on history: A Christmas Carol came out on 19 December 1843. The first 6,000 copies sold out by Christmas Eve. Dickens insisted on red cloth binding, gilt-edged pages and colour illustrations, but sold it for only 5 shillings. He hoped to make about £1,000 and got about £250.\n\n#charlesdickens #achristmascarol #christmas #scrooge #historymemes #funnyhistory #shorts",
+  "tags": [
+   "charles dickens",
+   "a christmas carol",
+   "christmas carol",
+   "scrooge",
+   "dickens christmas",
+   "christmas history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#3B0A0A",
+  "glow": "#E8B84A",
+  "footer": "🎄 1843 · LONDON",
+  "footerColor": "#E8B84A",
+  "stamp": "SCROOGED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Charles Dickens 🎄",
+  "label": "CHARLES DICKENS",
+  "portrait": "dickens.svg",
+  "face": "38 44 124 124",
+  "voice": "bm_fable",
+  "speed": 1.2,
+  "el_voice": "qvI9Sgo8A9eFU874jTGo",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Accountant 🧾",
+  "label": "THE ACCOUNTANT",
+  "portrait": "broker.svg",
+  "face": "40 44 120 120",
+  "voice": "bm_george",
+  "speed": 1.2,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.2,
+  "status": "last seen: counting ur losses",
+  "subtitle": "Chapman & Hall · Bad news dept.",
+  "about": "numbers don't lie",
+  "aboutDate": "1843"
+ },
+ "notifications": [
+  "congrats. u made £250 🙂",
+  "u sound just like ur main character 🙂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "24 DEC 1843"
+  },
+  {
+   "k": "out",
+   "text": "my christmas book SOLD OUT 🎄",
+   "say": "My Christmas book sold out!",
+   "time": "9:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "congrats. u made £250 🙂",
+   "say": "Congrats. You made two fifty.",
+   "time": "9:15 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "in",
+   "text": "gold pages aren't cheap 💸",
+   "say": "Gold pages aren't cheap.",
+   "time": "9:15 AM"
+  },
+  {
+   "k": "out",
+   "text": "i wanted £1,000!! bah... HUMBUG 😤",
+   "say": "I wanted a thousand! Bah... humbug!",
+   "time": "9:16 AM"
+  },
+  {
+   "k": "in",
+   "text": "funny. u sound just like ur main character 🙂",
+   "say": "Funny. You sound just like your main character.",
+   "time": "9:16 AM",
+   "typing": 0.8,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE WROTE SCROOGE",
+  "bottom": "THEN GOT SCROOGED 💀",
+  "chips": [
+   "Hoped for: £1,000 💰",
+   "Got: about £250 🪙"
+  ],
+  "say": "He wrote Scrooge. Then got scrooged."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
