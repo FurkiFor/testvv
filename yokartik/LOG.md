@@ -73,6 +73,8 @@
 
 > 2026-12-18: üretim yapılamadı — ElevenLabs aylık kotası hâlâ dolu ("exceeds your quota of 10000; 3 credits remaining"). 028-kalp (392) denendi; başarısız (charging_failed), kredi düşmedi; 029/030 aynı hatayı vereceği için denenmedi. ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor. Kervly hâlâ bağlı değil (connector yeniden bağlanmalı): takvim, hata listesi ve YouTube istatistikleri okunamadı. 10. gün üst üste yayın yok; 028–030 hazır (~1.316 kredi).
 
+> 2026-12-19: üretim yapılamadı — ElevenLabs çalışma alanında kredi kalmadı ("out of credits"). 028-kalp denendi; üretim başlamadı, kredi düşmedi; 029/030 aynı hatayı vereceği için denenmedi. ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor. elevenlabsusercontent.com tüneli açık. Kervly hâlâ bağlı değil (connector yeniden bağlanmalı): takvim, hata listesi ve YouTube istatistikleri okunamadı. 11. gün üst üste yayın yok; 028–030 hazır (~1.316 kredi).
+
 ## Performans
 
 Son güncelleme: 2026-12-16 09:25 (İstanbul). 17.12: Kervly bağlantısı düştüğü için istatistik alınamadı (vidIQ'da yalnız başka bir kanal bağlı).
