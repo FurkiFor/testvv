@@ -1,0 +1,115 @@
+{
+ "slug": "newton-christmas-mug",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Isaac Newton was born on Christmas. His gift? A MUG 💀 #shorts",
+  "caption": "Isaac Newton was born on Christmas Day and his mom had the perfect excuse 🎄🍺\n\nChristmas birthday people: what's the worst 2-in-1 gift YOU ever got? 👇\n\nParody · fictional chat. Based on history: Isaac Newton was born prematurely on Christmas Day, 25 December 1642 (Julian calendar; 4 January 1643 today). He was so small that his mother, Hannah Ayscough, reportedly said he could have fit inside a quart mug.\n\n#isaacnewton #newton #christmas #christmasbirthday #historymemes #funnyhistory #shorts",
+  "tags": [
+   "isaac newton",
+   "newton",
+   "isaac newton christmas",
+   "newton birthday",
+   "christmas birthday",
+   "christmas history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#0E2A1C",
+  "glow": "#E8B84A",
+  "footer": "🎄 1655 · WOOLSTHORPE",
+  "footerColor": "#E8B84A",
+  "stamp": "REGIFTED",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Isaac 🍎",
+  "label": "ISAAC NEWTON",
+  "portrait": "newton.svg",
+  "face": "44 54 112 112",
+  "voice": "bm_george",
+  "speed": 1.2,
+  "el_voice": "2t3wubVNRseKNVjtlWx1",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Mom 🎄",
+  "label": "HANNAH (MOM)",
+  "portrait": "hannah.svg",
+  "face": "44 44 112 112",
+  "voice": "bf_emma",
+  "speed": 1.2,
+  "el_voice": "NPC1Rk3VsPo28KCMJFLI",
+  "el_speed": 1.2,
+  "status": "last seen: wrapping one (1) gift",
+  "subtitle": "Woolsthorpe Manor · Lincolnshire",
+  "about": "budget christmas queen 🎁",
+  "aboutDate": "1642"
+ },
+ "notifications": [
+  "u were born on christmas. one party 🎄",
+  "here's ur gift. the mug 🙂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "25 DEC 1655"
+  },
+  {
+   "k": "out",
+   "text": "mom. ONE gift for birthday AND christmas?? 🎁",
+   "say": "Mom. One gift for birthday and Christmas?",
+   "time": "8:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "u were born on christmas. one party 🎄",
+   "say": "You were born on Christmas. One party.",
+   "time": "8:03 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "in",
+   "text": "u were born so tiny u fit in a quart mug 🍺",
+   "say": "You were born so tiny, you fit in a quart mug.",
+   "time": "8:04 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "so?? where's my GIFT",
+   "say": "So? Where's my gift?",
+   "time": "8:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "here's ur gift. the mug 🙂",
+   "say": "Here's your gift. The mug.",
+   "time": "8:05 AM",
+   "typing": 0.9,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "BORN ON CHRISTMAS",
+  "bottom": "GOT A MUG 💀",
+  "chips": [
+   "Born: 25 Dec 1642 🎄",
+   "Size: one quart mug 🍺"
+  ],
+  "say": "Born on Christmas. Got a mug."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

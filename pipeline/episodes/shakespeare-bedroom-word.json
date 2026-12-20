@@ -1,0 +1,114 @@
+{
+ "slug": "shakespeare-bedroom-word",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Shakespeare's printer: 'bedroom' isn't a WORD 💀 #shorts",
+  "caption": "Shakespeare's plays are the first written record of words you use every day 🛏️📝\n\nWhich made-up word from YOUR friend group should be in the dictionary? 👇\n\nParody · fictional chat. Based on history: \"bedroom\" and \"swaggering\" are first recorded in A Midsummer Night's Dream (printed 1600). Shakespeare's works give the first recorded use of over 1,700 English words, though he didn't invent all of them; some turn up earlier in other writers.\n\n#shakespeare #williamshakespeare #englishwords #midsummernightsdream #historymemes #funnyhistory #shorts",
+  "tags": [
+   "shakespeare",
+   "william shakespeare",
+   "words invented by shakespeare",
+   "shakespeare words",
+   "midsummer night's dream",
+   "english language history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1A0E",
+  "glow": "#D9A441",
+  "footer": "📜 1600 · LONDON",
+  "footerColor": "#D9A441",
+  "stamp": "COINED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "The Printer 🖨️",
+  "label": "THE PRINTER",
+  "portrait": "bonn-clerk.svg",
+  "face": "44 50 112 112",
+  "voice": "am_adam",
+  "speed": 1.2,
+  "el_voice": "U4Y0Z2HmYcQYMkJB8hrg",
+  "el_speed": 1.2
+ },
+ "them": {
+  "name": "Will 🎭",
+  "label": "WILLIAM SHAKESPEARE",
+  "portrait": "shakespeare.svg",
+  "face": "40 50 120 120",
+  "voice": "bm_fable",
+  "speed": 1.2,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.2,
+  "status": "last seen: making up words",
+  "subtitle": "The Globe · playwright",
+  "about": "if it's not a word, it is now ✍️",
+  "aboutDate": "1600"
+ },
+ "notifications": [
+  "it is now 😎",
+  "they'll call MY english hard 💀"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "1600 · PRINT SHOP"
+  },
+  {
+   "k": "out",
+   "text": "'swaggering'?? that's not a WORD 📝",
+   "say": "Swaggering? That's not a word.",
+   "time": "10:12 AM"
+  },
+  {
+   "k": "in",
+   "text": "it is now 😎",
+   "say": "It is now.",
+   "time": "10:12 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "'bedroom'?? say 'chamber' like a NORMAL person",
+   "say": "Bedroom? Say chamber, like a normal person.",
+   "time": "10:13 AM"
+  },
+  {
+   "k": "out",
+   "text": "nobody will ever talk like u 🙄",
+   "say": "Nobody will ever talk like you.",
+   "time": "10:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "in 400 years they'll say 'bedroom' daily and call MY english hard 💀",
+   "say": "In four hundred years, they'll say bedroom daily, and call my English hard.",
+   "time": "10:15 AM",
+   "typing": 0.9,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE GAVE U 'BEDROOM'",
+  "bottom": "STILL 'TOO HARD' 💀",
+  "chips": [
+   "First recorded: 1,700+ 📝",
+   "Kids reading him: 😩"
+  ],
+  "say": "He gave you bedroom. Still too hard?"
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
