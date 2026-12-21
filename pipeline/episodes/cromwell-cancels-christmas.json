@@ -1,0 +1,115 @@
+{
+ "slug": "cromwell-cancels-christmas",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Oliver Cromwell cancelled Christmas. Then this happened 🎄 #shorts",
+  "caption": "Oliver Cromwell's England really did cancel Christmas 🎄🚫\n\nIf someone cancelled YOUR Christmas, what's the first thing you'd sneak? 👇\n\nParody · fictional chat. Based on history: Parliament restricted Christmas from 1644 and abolished the feast in 1647. By 1656, under Lord Protector Cromwell, shops were told to stay open and soldiers patrolled London so nobody bought Christmas food. The ban was Parliament's idea, but Cromwell got the blame. Christmas came back with the Restoration in 1660.\n\n#olivercromwell #christmas #christmascancelled #grinch #historymemes #funnyhistory #shorts",
+  "tags": [
+   "oliver cromwell",
+   "cromwell christmas",
+   "christmas banned",
+   "christmas cancelled",
+   "puritans christmas",
+   "christmas history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14241A",
+  "glow": "#D94A3A",
+  "footer": "🎄 1656 · LONDON",
+  "footerColor": "#E8B84A",
+  "stamp": "CANCELLED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "The Cook 🍗",
+  "label": "LONDON COOK",
+  "portrait": "royal-cook.svg",
+  "face": "52 44 96 112",
+  "voice": "am_eric",
+  "speed": 1.25,
+  "el_voice": "qvI9Sgo8A9eFU874jTGo",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Oliver Cromwell 🎩",
+  "label": "OLIVER CROMWELL",
+  "portrait": "oliver-cromwell.svg",
+  "face": "46 52 108 108",
+  "voice": "bm_george",
+  "speed": 1.22,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.12,
+  "status": "last seen: patrolling ur kitchen",
+  "subtitle": "Lord Protector · Whitehall",
+  "about": "fun is cancelled 🚫",
+  "aboutDate": "1653"
+ },
+ "notifications": [
+  "correct. christmas is cancelled 🙂",
+  "the grinch is fictional. i have an ARMY 🙂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "25 DEC 1656"
+  },
+  {
+   "k": "out",
+   "text": "soldiers just stopped me buying christmas dinner 🍗",
+   "say": "Soldiers just stopped me buying Christmas dinner.",
+   "time": "9:41 AM"
+  },
+  {
+   "k": "in",
+   "text": "correct. christmas is cancelled 🙂",
+   "say": "Correct. Christmas is cancelled.",
+   "time": "9:42 AM",
+   "typing": 0.6
+  },
+  {
+   "k": "in",
+   "text": "no feasts. no decorations. shops stay OPEN 😐",
+   "say": "No feasts. No decorations. Shops stay open.",
+   "time": "9:43 AM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "so ur literally the grinch??",
+   "say": "So you're literally the Grinch?",
+   "time": "9:43 AM"
+  },
+  {
+   "k": "in",
+   "text": "the grinch is fictional. i have an ARMY 🙂",
+   "say": "The Grinch is fictional. I have an army.",
+   "time": "9:44 AM",
+   "typing": 0.6,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "CHRISTMAS BANNED",
+  "bottom": "FOR 13 YEARS 🎄",
+  "chips": [
+   "Banned: 1647 🚫",
+   "Back: 1660 🎉"
+  ],
+  "say": "Banned for thirteen years."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

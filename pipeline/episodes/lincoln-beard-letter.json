@@ -1,0 +1,121 @@
+{
+ "slug": "lincoln-beard-letter",
+ "format": "v3-R",
+ "youtube": {
+  "title": "An 11-year-old roasted Lincoln's face. His wife agreed 💀 #shorts",
+  "caption": "Abraham Lincoln got roasted by an 11-year-old, and Mary took her side 🧔\n\nWhat's the most brutal style advice a kid ever gave YOU? 👇\n\nParody · fictional chat. Based on history: on 15 October 1860, 11-year-old Grace Bedell wrote to Lincoln that his face was so thin he'd look better with whiskers, and that ladies would tease their husbands to vote for him. He replied that people might call it 'a piece of silly affectation', then grew a beard anyway. On his way to the 1861 inauguration he stopped in Westfield, NY to meet her.\n\n#abrahamlincoln #lincoln #lincolnbeard #gracebedell #historymemes #funnyhistory #shorts",
+  "tags": [
+   "abraham lincoln",
+   "lincoln beard",
+   "grace bedell",
+   "lincoln letter",
+   "abraham lincoln beard",
+   "presidents history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1E1630",
+  "glow": "#E04A6A",
+  "footer": "🧔 1860 · SPRINGFIELD",
+  "footerColor": "#F06A8A",
+  "stamp": "ROASTED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Abe 🎩",
+  "label": "ABRAHAM LINCOLN",
+  "portrait": "lincoln.svg",
+  "face": "50 52 100 100",
+  "voice": "am_adam",
+  "speed": 1.15,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Mary 💐",
+  "label": "MARY TODD LINCOLN",
+  "portrait": "mary-todd.svg",
+  "face": "46 50 108 108",
+  "voice": "af_bella",
+  "speed": 1.18,
+  "el_voice": "FGY2WhTYpPnrIDTdsKH5",
+  "el_speed": 1.15,
+  "status": "last seen: hiding the razors",
+  "subtitle": "Springfield · Illinois",
+  "about": "campaign strategist (unpaid) 🗳️",
+  "aboutDate": "1860"
+ },
+ "notifications": [
+  "she's 11 and she's RIGHT",
+  "abe. put the razor DOWN 🙂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "OCT 1860"
+  },
+  {
+   "k": "out",
+   "text": "a kid roasted me. BY LETTER 😐",
+   "say": "A kid roasted me. By letter.",
+   "time": "6:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "lol what'd she say",
+   "say": "What'd she say?",
+   "time": "6:12 PM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "\"ur face is so thin. grow whiskers\" 🧔",
+   "say": "Your face is so thin. Grow whiskers.",
+   "time": "6:13 PM"
+  },
+  {
+   "k": "in",
+   "text": "she's 11 and she's RIGHT",
+   "say": "She's eleven, and she's right.",
+   "time": "6:13 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "she says ladies will make husbands vote for me 🗳️",
+   "say": "She says ladies will make husbands vote for me.",
+   "time": "6:14 PM"
+  },
+  {
+   "k": "in",
+   "text": "abe. put the razor DOWN 🙂",
+   "say": "Abe. Put the razor down.",
+   "time": "6:14 PM",
+   "typing": 0.9,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE GREW IT",
+  "bottom": "HE WON 🧔",
+  "chips": [
+   "Advice: age 11 ✉️",
+   "Result: president 🏛️"
+  ],
+  "say": "He grew it. He won."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

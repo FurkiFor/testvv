@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Smug Oliver Cromwell in a tall black Puritan hat, steel breastplate and plain white collar, illustration">
+<defs><linearGradient id="olivercromwell-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FB3A0"/><stop offset="1" stop-color="#2E4232"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#olivercromwell-bg)"/>
+<path d="M16 250 Q24 186 100 178 Q176 186 184 250Z" fill="#8A9098"/>
+<path d="M40 250 Q50 200 100 196 Q150 200 160 250Z" fill="#A8AEB6"/>
+<path d="M100 200 L100 250" stroke="#6E747C" stroke-width="3"/>
+<path d="M60 180 L100 200 L140 180 L136 194 L100 212 L64 194Z" fill="#FFFFFF"/>
+<rect x="89" y="150" width="22" height="32" fill="#D9A88A"/>
+<ellipse cx="100" cy="118" rx="31" ry="37" fill="#E6B898"/>
+<path d="M66 106 Q58 132 64 160 Q70 150 72 128Z" fill="#6A4A30"/>
+<path d="M134 106 Q142 132 136 160 Q130 150 128 128Z" fill="#6A4A30"/>
+<rect x="68" y="28" width="64" height="58" rx="6" fill="#1A1A1A"/>
+<rect x="68" y="72" width="64" height="9" fill="#5A4A2A"/>
+<rect x="92" y="72" width="16" height="9" fill="#C9A84A"/>
+<ellipse cx="100" cy="88" rx="56" ry="9" fill="#1A1A1A"/>
+<path d="M76 104 Q86 100 95 104" stroke="#4A3220" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M105 104 Q114 100 124 104" stroke="#4A3220" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M80 114 Q87 111 94 115" stroke="#2A1A10" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M106 115 Q113 111 120 114" stroke="#2A1A10" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M99 118 Q107 130 99 133" stroke="#B9886A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="118" cy="128" r="3.5" fill="#9A6A50"/>
+<path d="M86 142 Q100 150 116 140" stroke="#7A3A30" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

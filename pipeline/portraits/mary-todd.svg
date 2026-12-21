@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Mary Todd Lincoln in an 1860 dark hoop dress with a lace collar and center-parted hair, raised eyebrow, illustration">
+<defs><linearGradient id="marytodd-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9B6D6"/><stop offset="1" stop-color="#5C4470"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#marytodd-bg)"/>
+<path d="M14 250 Q22 184 100 176 Q178 184 186 250Z" fill="#2A1E3A"/>
+<path d="M66 182 Q100 204 134 182 L130 196 Q100 214 70 196Z" fill="#F4EEE4"/>
+<circle cx="100" cy="204" r="6" fill="#D9B44A"/>
+<rect x="89" y="146" width="22" height="34" fill="#E8C2A2"/>
+<ellipse cx="100" cy="114" rx="31" ry="36" fill="#F0CDAE"/>
+<path d="M66 116 Q60 70 100 66 Q140 70 134 116 Q128 92 104 84 L100 80 L96 84 Q72 92 66 116Z" fill="#3A2416"/>
+<ellipse cx="62" cy="120" rx="12" ry="16" fill="#3A2416"/>
+<ellipse cx="138" cy="120" rx="12" ry="16" fill="#3A2416"/>
+<path d="M76 98 Q86 94 95 99" stroke="#3A2416" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M105 96 Q114 88 124 94" stroke="#3A2416" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="87" cy="110" rx="4" ry="4.5" fill="#2A1A10"/>
+<ellipse cx="113" cy="109" rx="4" ry="4.5" fill="#2A1A10"/>
+<path d="M99 114 Q104 124 98 127" stroke="#CC9C7E" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="126" r="6" fill="#E89A8A" opacity=".5"/><circle cx="120" cy="126" r="6" fill="#E89A8A" opacity=".5"/>
+<path d="M88 136 Q100 141 114 133" stroke="#9A3F4A" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M84 72 Q100 62 116 72" stroke="#E04A6A" stroke-width="5" fill="none" stroke-linecap="round"/>
+<circle cx="100" cy="66" r="5" fill="#F06A8A"/>
+</svg>
