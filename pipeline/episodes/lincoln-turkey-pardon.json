@@ -1,0 +1,60 @@
+{
+ "slug": "lincoln-turkey-pardon",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Lincoln's son would NOT let him eat the turkey 🦃 #shorts",
+  "caption": "Abraham Lincoln vs his son Tad over the Christmas turkey 🦃\n\nWould YOU pardon the turkey or eat it? Comment 👇\n\nParody · fictional chat. Legend says: in late 1863 the Lincolns got a live turkey for Christmas dinner, Tad named it Jack and begged his dad to spare it, and Lincoln wrote the bird a reprieve. On election day 1864 Jack was spotted among soldiers lining up to vote. Tad: \"he isn't of age yet.\"\n\n#abrahamlincoln #lincoln #turkeypardon #christmas #funnytexts #historymemes #shorts",
+  "tags": ["abraham lincoln", "tad lincoln", "turkey pardon", "lincoln turkey", "christmas turkey", "funny texts", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {
+  "hookBg": "#2A1A10",
+  "glow": "#E0913A",
+  "footer": "🦃 1863 · WHITE HOUSE",
+  "footerColor": "#F0A04A",
+  "stamp": "PARDONED",
+  "music": "yankee"
+ },
+ "hook": {"mode": "none"},
+ "you": {
+  "name": "Tad 🦃",
+  "label": "TAD LINCOLN",
+  "portrait": "tad.svg",
+  "face": "54 74 92 92",
+  "voice": "am_puck",
+  "speed": 1.18,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Dad 🎩",
+  "label": "ABRAHAM LINCOLN",
+  "portrait": "lincoln.svg",
+  "face": "50 52 100 100",
+  "voice": "am_adam",
+  "speed": 1.15,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.15,
+  "status": "last seen: carving knife in hand",
+  "subtitle": "The White House",
+  "about": "president. dad. turkey judge ⚖️",
+  "aboutDate": "1863"
+ },
+ "notifications": ["tad. he's DINNER", "...fine"],
+ "chat": [
+  {"k": "chip", "text": "WHITE HOUSE · DEC 1863"},
+  {"k": "out", "text": "dad. u CAN'T eat jack 🦃", "say": "Dad. You can't eat Jack!", "time": "4:02 PM"},
+  {"k": "in", "text": "who's jack", "say": "Who's Jack?", "time": "4:03 PM", "typing": 0.7},
+  {"k": "out", "text": "the christmas turkey. he's my friend", "say": "The Christmas turkey. He's my friend.", "time": "4:03 PM"},
+  {"k": "in", "text": "tad. he's DINNER 🍽️", "say": "Tad. He's dinner.", "time": "4:04 PM", "typing": 0.8},
+  {"k": "out", "text": "he did nothing wrong. PARDON him ✍️", "say": "He did nothing wrong. Pardon him!", "time": "4:04 PM"},
+  {"k": "in", "text": "...fine. jack is officially pardoned 🙄", "say": "Fine. Jack is officially pardoned.", "time": "4:05 PM", "typing": 1.0, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "1864: JACK SHOWED UP",
+  "bottom": "TO VOTE 🗳️",
+  "chips": ["Turkeys pardoned: 1 🦃", "Christmas dinner: 0 🍽️"],
+  "say": "A year later, Jack showed up to vote."
+ },
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

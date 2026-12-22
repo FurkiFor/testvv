@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Pleading boy in a Civil War era suit holding a turkey feather illustration">
+<defs><linearGradient id="tad-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98A3A"/><stop offset="1" stop-color="#5A3418"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#tad-bg)"/>
+<path d="M28 250 Q34 192 100 184 Q166 192 172 250Z" fill="#2C2C3A"/>
+<path d="M80 186 L100 222 L120 186Z" fill="#F4F0E6"/>
+<path d="M84 190 L100 202 L116 190 L112 200 L100 206 L88 200Z" fill="#B0242C"/>
+<circle cx="100" cy="232" r="3" fill="#C9A24A"/><circle cx="100" cy="244" r="3" fill="#C9A24A"/>
+<rect x="90" y="158" width="20" height="28" fill="#EAC2A2"/>
+<ellipse cx="100" cy="126" rx="34" ry="38" fill="#F5D2B6"/>
+<path d="M64 118 Q60 80 100 78 Q140 80 136 118 Q130 96 112 94 Q100 104 82 94 Q70 100 64 118Z" fill="#5B3A22"/>
+<path d="M80 108 Q88 102 95 108 M105 108 Q112 102 120 108" stroke="#3A2614" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<ellipse cx="87" cy="122" rx="8" ry="9" fill="#fff" stroke="#2A1A10" stroke-width="1.6"/>
+<ellipse cx="113" cy="122" rx="8" ry="9" fill="#fff" stroke="#2A1A10" stroke-width="1.6"/>
+<circle cx="87" cy="124" r="4.2" fill="#3A2A1A"/><circle cx="113" cy="124" r="4.2" fill="#3A2A1A"/>
+<circle cx="89" cy="121" r="1.6" fill="#fff"/><circle cx="115" cy="121" r="1.6" fill="#fff"/>
+<path d="M80 134 q2 8 4 10 M120 134 q-2 8 -4 10" stroke="#7FC4F0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M88 146 Q100 138 112 146" stroke="#8A3A2A" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<ellipse cx="76" cy="138" rx="7" ry="4" fill="#E86A6A" opacity=".5"/><ellipse cx="124" cy="138" rx="7" ry="4" fill="#E86A6A" opacity=".5"/>
+<g transform="rotate(18 160 120)">
+<path d="M160 60 Q178 100 162 172 Q146 100 160 60Z" fill="#7A4A22"/>
+<path d="M160 70 Q170 100 162 160 Q152 100 160 70Z" fill="#C0742E"/>
+<path d="M160 60 L162 176" stroke="#3A2210" stroke-width="2"/>
+<path d="M150 86 Q160 82 170 86 M148 104 Q160 100 172 104 M150 122 Q160 118 170 122" stroke="#F4E2B0" stroke-width="2.5" fill="none"/>
+</g>
+</svg>
