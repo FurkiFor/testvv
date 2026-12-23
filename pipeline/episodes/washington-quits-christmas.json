@@ -1,0 +1,116 @@
+{
+ "slug": "washington-quits-christmas",
+ "format": "v3-R",
+ "youtube": {
+  "title": "George Washington quit his job right before Christmas 🎄 #shorts",
+  "caption": "George Washington quit the most powerful job in America on 23 Dec 1783 🎄\n\nWould YOU have quit or kept the power? Comment 👇\n\nParody · fictional chat. On 23 December 1783 Washington resigned his commission to Congress at Annapolis and rode home to Mount Vernon for Christmas, after spending every Christmas of the war (1775–1782) away from home. King George III reportedly said that if Washington gave up power he would be \"the greatest man in the world\" (second-hand, via the painter Benjamin West).\n\n#georgewashington #marthawashington #christmas #americanhistory #funnytexts #historymemes #shorts",
+  "tags": [
+   "george washington",
+   "martha washington",
+   "washington resigns",
+   "washington christmas",
+   "mount vernon",
+   "american revolution",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16223A",
+  "glow": "#C8A050",
+  "footer": "🎄 1783 · MOUNT VERNON",
+  "footerColor": "#C8A050",
+  "stamp": "RETIRED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "George 🇺🇸",
+  "label": "GEORGE WASHINGTON",
+  "portrait": "washington.svg",
+  "face": "42 44 116 116",
+  "voice": "am_adam",
+  "speed": 1.15,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Martha 🎀",
+  "label": "MARTHA WASHINGTON",
+  "portrait": "martha.svg",
+  "face": "40 36 120 120",
+  "voice": "bf_emma",
+  "speed": 1.12,
+  "el_voice": "QnYI2oCbco37NvlkNHTK",
+  "el_speed": 1.1,
+  "status": "last seen: setting ONE plate",
+  "subtitle": "Mount Vernon",
+  "about": "wife of a very busy man 🙄",
+  "aboutDate": "1783"
+ },
+ "notifications": [
+  "they could've made u KING",
+  "the dishes are in the sink"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "ANNAPOLIS · DEC 23, 1783"
+  },
+  {
+   "k": "out",
+   "text": "quit my job. home for christmas 🐎",
+   "say": "Quit my job. Home for Christmas.",
+   "time": "12:04 PM"
+  },
+  {
+   "k": "in",
+   "text": "the WHOLE army?? they could've made u KING 👑",
+   "say": "The whole army? They could've made you king.",
+   "time": "12:05 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "king george says that makes me the greatest man in the world 😎",
+   "say": "King George says that makes me the greatest man in the world.",
+   "time": "12:05 PM"
+  },
+  {
+   "k": "in",
+   "text": "cool. greatest man in the world 🙂",
+   "say": "Cool. Greatest man in the world.",
+   "time": "12:06 PM",
+   "typing": 0.8
+  },
+  {
+   "k": "in",
+   "text": "the dishes are in the sink 🧼",
+   "say": "The dishes are in the sink.",
+   "time": "12:06 PM",
+   "typing": 0.9,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "WON A WAR. QUIT.",
+  "bottom": "WENT HOME FOR XMAS 🎄",
+  "chips": [
+   "Crowns taken: 0 👑",
+   "Dishes washed: all 🧼"
+  ],
+  "say": "Won a war. Went home for Christmas."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "slug": "beethoven-four-hour-concert",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Beethoven's concert lasted 4 HOURS in a freezing hall 🥶 #shorts",
+  "caption": "Beethoven's 22 Dec 1808 concert: 4 hours, no heating, two new symphonies 🥶\n\nWhat's the longest concert YOU ever sat through? Comment 👇\n\nParody · fictional chat. On 22 December 1808 at the Theater an der Wien, Beethoven premiered his Fifth and Sixth Symphonies and the Fourth Piano Concerto in one concert of about four hours. Composer J. F. Reichardt wrote: \"There we sat, in the most bitter cold, from half past six until half past ten.\" During the brand-new Choral Fantasy the orchestra fell apart and Beethoven stopped and restarted the piece.\n\n#beethoven #classicalmusic #beethoven5 #funnytexts #historymemes #shorts",
+  "tags": ["beethoven", "beethoven 5th symphony", "beethoven concert 1808", "classical music", "choral fantasy", "funny texts", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {
+  "hookBg": "#14263A",
+  "glow": "#7FC4E8",
+  "footer": "🥶 1808 · VIENNA",
+  "footerColor": "#8FD0F0",
+  "stamp": "FROZEN",
+  "music": "ode"
+ },
+ "hook": {"mode": "none"},
+ "you": {
+  "name": "Me 🥶",
+  "label": "FRONT ROW FAN",
+  "portrait": "concert-fan.svg",
+  "face": "52 24 96 140",
+  "voice": "am_eric",
+  "speed": 1.15,
+  "el_voice": "2t3wubVNRseKNVjtlWx1",
+  "el_speed": 1.25
+ },
+ "them": {
+  "name": "Beethoven 🎼",
+  "label": "BEETHOVEN",
+  "portrait": "beethoven.svg",
+  "face": "34 22 132 132",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.25,
+  "status": "last seen: on stage. still.",
+  "subtitle": "Ludwig van Beethoven",
+  "about": "one more piece 🎹",
+  "aboutDate": "1808"
+ },
+ "notifications": ["last song. promise", "...from the top"],
+ "chat": [
+  {"k": "chip", "text": "THEATER AN DER WIEN · DEC 22, 1808"},
+  {"k": "out", "text": "ludwig. it's been FOUR hours 🥶", "say": "Ludwig. It's been four hours.", "time": "10:21 PM"},
+  {"k": "in", "text": "two new symphonies. ur welcome 🎻", "say": "Two new symphonies. You're welcome.", "time": "10:21 PM", "typing": 0.7},
+  {"k": "out", "text": "there's NO heating. i can't feel my feet", "say": "There's no heating. I can't feel my feet.", "time": "10:22 PM"},
+  {"k": "in", "text": "last song. promise 🙏", "say": "Last song. Promise.", "time": "10:22 PM", "typing": 0.6},
+  {"k": "out", "text": "the orchestra just STOPPED mid-song 😳", "say": "The orchestra just stopped mid-song.", "time": "10:31 PM"},
+  {"k": "in", "text": "no problem. from the TOP 🙂", "say": "No problem. From the top.", "time": "10:31 PM", "typing": 1.0, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "4 HOURS. NO HEATING.",
+  "bottom": "STILL WORTH IT 🎻",
+  "chips": ["Symphonies premiered: 2 🎼", "Toes still felt: 0 🦶"],
+  "say": "Four hours in the cold. Worth it."
+ },
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

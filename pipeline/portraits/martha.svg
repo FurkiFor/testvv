@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Unimpressed Martha Washington in a ruffled mob cap and lace shawl, illustration">
+<defs><linearGradient id="martha-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D9C9"/><stop offset="1" stop-color="#8C3B3B"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#martha-bg)"/>
+<path d="M16 250 Q24 184 100 176 Q176 184 184 250Z" fill="#5B2E4F"/>
+<path d="M50 186 Q100 236 150 186 L140 178 Q100 214 60 178Z" fill="#FFFFFF"/>
+<path d="M60 196 Q100 226 140 196" stroke="#E6DED4" stroke-width="3" fill="none"/>
+<rect x="88" y="148" width="24" height="32" fill="#E7BC9C"/>
+<ellipse cx="100" cy="116" rx="33" ry="37" fill="#F0C9A8"/>
+<path d="M68 112 Q64 84 84 78 L116 78 Q136 84 132 112 Q124 94 100 94 Q76 94 68 112Z" fill="#6B4A36"/>
+<path d="M50 98 Q46 44 100 40 Q154 44 150 98 Q156 108 142 110 Q140 72 100 70 Q60 72 58 110 Q44 108 50 98Z" fill="#FFFFFF"/>
+<path d="M48 100 q7 -9 14 0 q7 -9 14 0" stroke="#DCD4CA" stroke-width="2.5" fill="none"/>
+<path d="M124 100 q7 -9 14 0 q7 -9 14 0" stroke="#DCD4CA" stroke-width="2.5" fill="none"/>
+<path d="M60 70 Q100 54 140 70" stroke="#2F6F4E" stroke-width="7" fill="none" stroke-linecap="round"/>
+<circle cx="140" cy="68" r="7" fill="#C9372C"/>
+<path d="M76 104 L96 102" stroke="#5A3E2E" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 98 L124 92" stroke="#5A3E2E" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="87" cy="114" rx="7" ry="3" fill="#fff"/><ellipse cx="113" cy="112" rx="7" ry="4" fill="#fff"/>
+<circle cx="92" cy="114" r="2.6" fill="#2A1A10"/><circle cx="118" cy="112" r="2.8" fill="#2A1A10"/>
+<path d="M80 111 L95 111.5" stroke="#D9A98A" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M99 118 Q104 127 98 130" stroke="#CC9A7A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<circle cx="78" cy="128" r="6" fill="#F2A3A0" opacity=".6"/><circle cx="122" cy="128" r="6" fill="#F2A3A0" opacity=".6"/>
+<path d="M88 141 Q100 140 114 136" stroke="#9C3D3A" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

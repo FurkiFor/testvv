@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Freezing concertgoer in a top hat and long scarf, shivering, illustration">
+<defs><linearGradient id="concertfan-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D7EEF8"/><stop offset="1" stop-color="#3D6E8C"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#concertfan-bg)"/>
+<g fill="#FFFFFF" opacity=".8"><circle cx="30" cy="40" r="3"/><circle cx="170" cy="60" r="4"/><circle cx="24" cy="150" r="3"/><circle cx="176" cy="160" r="3"/><circle cx="150" cy="24" r="2.5"/><circle cx="56" cy="20" r="2"/></g>
+<path d="M18 250 Q26 186 100 178 Q174 186 182 250Z" fill="#2E2A3A"/>
+<rect x="89" y="150" width="22" height="30" fill="#E8C3A6"/>
+<path d="M60 168 Q100 196 140 168 L144 186 Q100 214 56 186Z" fill="#C8372D"/>
+<path d="M120 186 L132 250 L114 250 L108 192Z" fill="#C8372D"/>
+<path d="M60 176 L140 176" stroke="#F0E0C0" stroke-width="3" stroke-dasharray="6 6"/>
+<ellipse cx="100" cy="118" rx="30" ry="36" fill="#EECCB2"/>
+<path d="M64 84 L136 84 L136 90 L64 90Z" fill="#1E1B26"/>
+<rect x="74" y="28" width="52" height="58" rx="4" fill="#1E1B26"/>
+<rect x="74" y="70" width="52" height="8" fill="#6B5B8A"/>
+<path d="M76 102 Q86 96 96 102" stroke="#4A3A2E" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M104 102 Q114 96 124 102" stroke="#4A3A2E" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="87" cy="113" r="6" fill="#fff"/><circle cx="113" cy="113" r="6" fill="#fff"/>
+<circle cx="87" cy="114" r="2.6" fill="#1A1A1A"/><circle cx="113" cy="114" r="2.6" fill="#1A1A1A"/>
+<ellipse cx="100" cy="126" rx="7" ry="6" fill="#E2554A"/>
+<path d="M84 142 l4 -4 l4 4 l4 -4 l4 4 l4 -4 l4 4 l4 -4" stroke="#7A2E2A" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<path d="M66 128 l-8 -3 M66 136 l-9 1 M134 128 l8 -3 M134 136 l9 1" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+<path d="M95 132 q-2 8 0 12" stroke="#BFE6F5" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
