@@ -1,0 +1,115 @@
+{
+ "slug": "mozart-clementi-christmas-battle",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Mozart called his rival a robot. Then stole his tune 💀 #shorts",
+  "caption": "Mozart vs Clementi: a Christmas Eve piano battle, a tie, and a very salty Mozart 💀\n\nTie or rigged? Pick a side 👇\n\nParody · fictional chat. Based on history: on 24 December 1781 Emperor Joseph II had Mozart and Muzio Clementi play against each other at the Vienna court and diplomatically declared a tie. In a January 1782 letter to his father, Mozart called Clementi \"a mere mechanicus\" with no taste. Mozart later used the opening motif of Clementi's B-flat sonata (Op. 24 No. 2) in The Magic Flute overture; Clementi noted in later editions that his sonata came first.\n\n#mozart #clementi #magicflute #classicalmusic #historymemes #funnyhistory #christmaseve #shorts",
+  "tags": [
+   "mozart",
+   "mozart vs clementi",
+   "muzio clementi",
+   "magic flute",
+   "mozart piano duel",
+   "classical music memes",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1E1A2C",
+  "glow": "#C9A64E",
+  "footer": "🎄 1781 · VIENNA",
+  "footerColor": "#C9A64E",
+  "stamp": "STOLEN",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Wolfgang 🎹",
+  "label": "MOZART",
+  "portrait": "mozart.svg",
+  "face": "52 56 96 96",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Dad 🎻",
+  "label": "LEOPOLD",
+  "portrait": "leopold.svg",
+  "face": "52 58 96 96",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.08,
+  "status": "last seen reading your letter twice",
+  "subtitle": "Leopold Mozart",
+  "about": "practice. 🎻",
+  "aboutDate": "1781"
+ },
+ "notifications": [
+  "and? did u win",
+  "details pls"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "VIENNA · 24 DEC 1781"
+  },
+  {
+   "k": "out",
+   "text": "dad. emperor made me piano battle on CHRISTMAS EVE 🎄",
+   "say": "Dad. The emperor made me piano battle on Christmas Eve.",
+   "time": "11:48 PM"
+  },
+  {
+   "k": "in",
+   "text": "and? did u win",
+   "say": "And? Did you win?",
+   "time": "11:50 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "a TIE. the guy plays like a ROBOT 🤖",
+   "say": "A tie. The guy plays like a robot.",
+   "time": "11:50 PM"
+  },
+  {
+   "k": "in",
+   "text": "so his music was bad?",
+   "say": "So his music was bad?",
+   "time": "11:55 PM",
+   "typing": 0.9
+  },
+  {
+   "k": "out",
+   "text": "terrible. anyway i'm stealing his opening tune 🙂",
+   "say": "Terrible. Anyway, I'm stealing his opening tune.",
+   "time": "11:56 PM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "10 YEARS LATER",
+  "bottom": "IT OPENED THE MAGIC FLUTE",
+  "chips": [
+   "Official result: tie 🤝",
+   "Mozart's verdict: robot 🤖"
+  ],
+  "say": "Ten years later, it opened The Magic Flute."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "slug": "marie-antoinette-brioche-quote",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Marie Antoinette never said 'let them eat cake' 🍰 #shorts",
+  "caption": "Marie Antoinette got fake-quoted for 180 years and she's only mad about ONE word 💅\n\nWhat's a quote people wrongly pin on YOU? 👇\n\nParody · fictional chat. Based on history: \"Qu'ils mangent de la brioche\" appears in Book 6 of Rousseau's Confessions, written around 1765, about an unnamed \"great princess\". Marie Antoinette was about nine and living in Austria. Historians find no evidence she ever said it; the line was pinned on her by journalist Alphonse Karr in 1843, half a century after her death.\n\n#marieantoinette #letthemeatcake #frenchrevolution #rousseau #historymemes #funnyhistory #funnytexts #shorts",
+  "tags": [
+   "marie antoinette",
+   "let them eat cake",
+   "marie antoinette let them eat cake",
+   "louis xvi",
+   "french revolution",
+   "rousseau",
+   "history myths",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1A24",
+  "glow": "#E59AB8",
+  "footer": "🍰 1843 · PARIS",
+  "footerColor": "#E59AB8",
+  "stamp": "FAKE QUOTE",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Marie 👑",
+  "label": "MARIE ANTOINETTE",
+  "portrait": "marie-antoinette.svg",
+  "face": "50 76 100 100",
+  "voice": "af_bella",
+  "speed": 1.12,
+  "el_voice": "FGY2WhTYpPnrIDTdsKH5",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Louis 🦌",
+  "label": "LOUIS XVI",
+  "portrait": "louis-xvi.svg",
+  "face": "46 50 108 108",
+  "voice": "am_echo",
+  "speed": 1.08,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.1,
+  "status": "last seen 1793",
+  "subtitle": "King Louis XVI",
+  "about": "locks, keys & deer 🔐🦌",
+  "aboutDate": "1793"
+ },
+ "notifications": [
+  "...did u?",
+  "let it go 🙂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PARIS · MARCH 1843"
+  },
+  {
+   "k": "out",
+   "text": "babe. paper says i said 'let them eat cake' 🍰",
+   "say": "Babe. A paper says I said let them eat cake.",
+   "time": "9:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "👀",
+   "big": true,
+   "time": "9:15 AM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "i NEVER said that. it's rousseau's book. i was 9 🙄",
+   "say": "I never said that. It's Rousseau's book. I was nine.",
+   "time": "9:20 AM"
+  },
+  {
+   "k": "in",
+   "text": "babe. we're dead. let it go 🙂",
+   "say": "Babe. We're dead. Let it go.",
+   "time": "9:25 AM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "nope. if ur gonna fake-quote me at least say BRIOCHE 💅",
+   "say": "Nope. If you're gonna fake quote me, at least say brioche.",
+   "time": "9:26 AM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "SHE NEVER SAID IT",
+  "bottom": "AND IT WAS BRIOCHE",
+  "chips": [
+   "Times she said it: 0 🙅‍♀️",
+   "Times quoted: millions 🍰"
+  ],
+  "say": "She never said it. And it was brioche."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
