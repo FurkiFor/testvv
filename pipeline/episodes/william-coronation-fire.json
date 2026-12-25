@@ -1,0 +1,123 @@
+{
+ "slug": "william-coronation-fire",
+ "format": "v3-R",
+ "youtube": {
+  "title": "William the Conqueror's Christmas coronation went WRONG 🔥 #shorts",
+  "caption": "William the Conqueror got crowned on Christmas Day 1066. His own guards ruined it 🔥\n\nWorst thing that ever happened at YOUR Christmas? 👇\n\nParody · fictional chat. Based on history: William was crowned at Westminster Abbey on 25 December 1066. When the crowd inside shouted its acclamation in English and French, the Norman guards outside thought it was a riot and set fire to nearby houses. Most of the congregation ran out; the bishops finished the ceremony over a king who, according to the chronicler Orderic Vitalis, was trembling violently.\n\n#williamtheconqueror #1066 #normanconquest #christmas #historymemes #funnyhistory #funnytexts #shorts",
+  "tags": [
+   "william the conqueror",
+   "william the conqueror coronation",
+   "1066",
+   "norman conquest",
+   "christmas 1066",
+   "westminster abbey",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1610",
+  "glow": "#F2A65A",
+  "footer": "🔥 1066 · WESTMINSTER",
+  "footerColor": "#F2A65A",
+  "stamp": "ROASTED",
+  "music": "greensleeves"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "William 👑",
+  "label": "WILLIAM THE CONQUEROR",
+  "portrait": "william-conqueror.svg",
+  "face": "52 46 96 96",
+  "voice": "am_fenrir",
+  "speed": 1.22,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Royal Steward 🇫🇷",
+  "label": "STEWARD",
+  "portrait": "steward.svg",
+  "face": "40 46 120 120",
+  "voice": "bm_lewis",
+  "speed": 1.22,
+  "el_voice": "U4Y0Z2HmYcQYMkJB8hrg",
+  "el_speed": 1.1,
+  "status": "last seen running out of the abbey",
+  "subtitle": "Royal Steward",
+  "about": "smells like smoke 🔥",
+  "aboutDate": "1066"
+ },
+ "notifications": [
+  "sire. small problem",
+  "london is on fire 🔥"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "WESTMINSTER · 25 DEC 1066"
+  },
+  {
+   "k": "out",
+   "text": "getting crowned on CHRISTMAS. best gift ever 👑",
+   "say": "Getting crowned on Christmas. Best gift ever.",
+   "time": "11:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "ur guards set london on FIRE 🔥",
+   "say": "Your guards set London on fire.",
+   "time": "11:04 AM",
+   "typing": 0.7,
+   "sfx": "scratch"
+  },
+  {
+   "k": "out",
+   "text": "WHY??",
+   "say": "Why?!",
+   "time": "11:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "crowd cheered. guards thought RIOT",
+   "say": "The crowd cheered. Guards thought riot.",
+   "time": "11:05 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "who's still here??",
+   "say": "Who's still here?",
+   "time": "11:05 AM"
+  },
+  {
+   "k": "in",
+   "text": "u and the bishops 🙂 merry christmas",
+   "say": "You and the bishops. Merry Christmas.",
+   "time": "11:06 AM",
+   "typing": 0.7,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "CROWNED ON CHRISTMAS",
+  "bottom": "LONDON ON FIRE",
+  "chips": [
+   "Kings crowned: 1 👑",
+   "Guests who stayed: 0 🏃"
+  ],
+  "say": "Crowned on Christmas. London on fire."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

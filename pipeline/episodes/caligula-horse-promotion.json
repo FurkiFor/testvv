@@ -1,0 +1,123 @@
+{
+ "slug": "caligula-horse-promotion",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Caligula picked his HORSE over this senator 🐴 #shorts",
+  "caption": "20 years in the Roman Senate… and Caligula picked his horse 🐴\n\nWho got promoted over YOU at work? 👇\n\nParody · fictional chat. Based on history: the Roman writer Suetonius claims Caligula's horse Incitatus had a marble stable, an ivory manger, purple blankets, a jeweled collar and a house with servants, and that Caligula was said to have planned to make him consul. Legend says he meant it; the horse never got the job, and many historians think it was a stunt to humiliate the Senate.\n\n#caligula #incitatus #ancientrome #romanempire #historymemes #funnyhistory #funnytexts #shorts",
+  "tags": [
+   "caligula",
+   "caligula horse",
+   "incitatus",
+   "caligula horse consul",
+   "ancient rome",
+   "roman emperor",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1E1230",
+  "glow": "#C9A2E8",
+  "footer": "🐴 AD 40 · ROME",
+  "footerColor": "#C9A2E8",
+  "stamp": "PASSED OVER",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Senator Marcus 🏛️",
+  "label": "SENATOR",
+  "portrait": "senator.svg",
+  "face": "44 52 112 112",
+  "voice": "bm_george",
+  "speed": 1.22,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Caligula 👑",
+  "label": "CALIGULA",
+  "portrait": "caligula.svg",
+  "face": "50 50 100 100",
+  "voice": "am_puck",
+  "speed": 1.22,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.08,
+  "status": "last seen at the stable",
+  "subtitle": "Emperor Caligula",
+  "about": "my horse > the senate 🐴",
+  "aboutDate": "AD 40"
+ },
+ "notifications": [
+  "sorry not sorry 🙂",
+  "meet ur new boss 🐴"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "ROME · AD 40"
+  },
+  {
+   "k": "out",
+   "text": "20 years in the senate. where's MY promotion 😤",
+   "say": "Twenty years in the Senate. Where's my promotion?",
+   "time": "9:12 AM"
+  },
+  {
+   "k": "in",
+   "text": "sorry. job goes to incitatus 🙂",
+   "say": "Sorry. Job goes to Incitatus.",
+   "time": "9:14 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "WHO is incitatus",
+   "say": "Who is Incitatus?",
+   "time": "9:14 AM"
+  },
+  {
+   "k": "in",
+   "text": "my horse 🐴",
+   "say": "My horse.",
+   "time": "9:15 AM",
+   "typing": 0.7,
+   "sfx": "scratch"
+  },
+  {
+   "k": "out",
+   "text": "a HORSE?? he has a MARBLE STABLE!!",
+   "say": "A horse? He has a marble stable!",
+   "time": "9:15 AM"
+  },
+  {
+   "k": "in",
+   "text": "and he never argues in meetings 🙂",
+   "say": "And he never argues in meetings.",
+   "time": "9:16 AM",
+   "typing": 0.7,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "ANCIENT WRITERS SAY",
+  "bottom": "HE REALLY PLANNED IT",
+  "chips": [
+   "Senators promoted: 0 🏛️",
+   "Horses with a house: 1 🐴"
+  ],
+  "say": "Ancient writers say he really planned it."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Smug Roman emperor Caligula with golden laurel">
+<defs><linearGradient id="caligula-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9A2E8"/><stop offset="1" stop-color="#5B2A86"/></linearGradient></defs>
+<rect width="200" height="250" fill="url(#caligula-bg)"/>
+<g fill="#fff" opacity=".15"><rect x="14" y="40" width="16" height="170"/><rect x="170" y="40" width="16" height="170"/></g>
+<path d="M22 250 Q30 184 100 176 Q170 184 178 250Z" fill="#8E1F2F"/>
+<path d="M60 250 Q74 198 100 190 Q126 198 140 250Z" fill="#F4F1EA"/>
+<path d="M30 230 Q60 200 100 194" stroke="#E8B923" stroke-width="6" fill="none"/>
+<rect x="88" y="144" width="24" height="38" fill="#E2B08A"/>
+<ellipse cx="100" cy="114" rx="31" ry="37" fill="#F0C29C"/>
+<ellipse cx="68" cy="116" rx="6" ry="9" fill="#E2B08A"/><ellipse cx="132" cy="116" rx="6" ry="9" fill="#E2B08A"/>
+<path d="M69 100 Q66 74 100 72 Q134 74 131 100 Q124 84 112 88 Q100 80 88 88 Q76 84 69 100Z" fill="#3A2414"/>
+<path d="M78 101 Q87 97 95 102" stroke="#2A1A0E" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M105 99 Q114 93 123 97" stroke="#2A1A0E" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M80 110 Q87 106 94 110 Q87 113 80 110Z" fill="#fff"/><path d="M106 109 Q113 105 120 109 Q113 112 106 109Z" fill="#fff"/>
+<circle cx="89" cy="109.5" r="2.4" fill="#1E120A"/><circle cx="115" cy="108.5" r="2.4" fill="#1E120A"/>
+<path d="M100 112 Q95 126 100 129 Q104 130 106 127" stroke="#C98E66" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M86 138 Q102 146 118 134" stroke="#7A2E22" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<g fill="#E8B923" stroke="#A8800F" stroke-width="1.4">
+<ellipse cx="68" cy="94" rx="9" ry="4" transform="rotate(-55 68 94)"/><ellipse cx="73" cy="83" rx="9" ry="4" transform="rotate(-35 73 83)"/><ellipse cx="83" cy="75" rx="9" ry="4" transform="rotate(-18 83 75)"/><ellipse cx="94" cy="71" rx="9" ry="4" transform="rotate(-6 94 71)"/>
+<ellipse cx="132" cy="94" rx="9" ry="4" transform="rotate(55 132 94)"/><ellipse cx="127" cy="83" rx="9" ry="4" transform="rotate(35 127 83)"/><ellipse cx="117" cy="75" rx="9" ry="4" transform="rotate(18 117 75)"/><ellipse cx="106" cy="71" rx="9" ry="4" transform="rotate(6 106 71)"/></g>
+<g transform="translate(150 196)"><path d="M0 30 Q-4 8 8 -6 L14 -14 L16 -4 Q26 4 24 18 L22 30Z" fill="#8B5A2B"/><circle cx="11" cy="4" r="2" fill="#1E120A"/><path d="M8 -6 Q2 4 4 16" stroke="#3A2414" stroke-width="4" fill="none"/></g>
+</svg>
