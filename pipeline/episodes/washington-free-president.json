@@ -1,0 +1,115 @@
+{
+ "slug": "washington-free-president",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Washington offered to be president for FREE. Congress said NO 💀 #shorts",
+  "caption": "George Washington offered to be president for free. Congress had seen his last expense report 💀\n\nWould YOU take the salary or the expense account? Comment 👇\n\nParody · fictional chat. Based on history: Washington refused a salary as commander of the Continental Army and asked only for his expenses to be repaid; by the end of the war his accounts came to $160,074 (National Archives). In his first inaugural address (30 April 1789) he again declined \"any share of the personal emoluments\" and asked only for expenses. Congress refused and set the president's pay at $25,000 a year, \"in full compensation\", with no reimbursements.\n\n#georgewashington #presidents #americanhistory #funnytexts #historymemes #funnyhistory #shorts",
+  "tags": [
+   "george washington",
+   "washington salary",
+   "president salary",
+   "washington expense account",
+   "american history",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16223A",
+  "glow": "#6FBF73",
+  "footer": "💸 1789 · NEW YORK",
+  "footerColor": "#7FD083",
+  "stamp": "DENIED",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "George 🇺🇸",
+  "label": "GEORGE WASHINGTON",
+  "portrait": "washington.svg",
+  "face": "42 44 116 116",
+  "voice": "am_adam",
+  "speed": 1.25,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Congress Clerk 📜",
+  "label": "CONGRESS CLERK",
+  "portrait": "bonn-clerk.svg",
+  "face": "44 50 112 112",
+  "voice": "bm_george",
+  "speed": 1.3,
+  "el_voice": "qvI9Sgo8A9eFU874jTGo",
+  "el_speed": 1.15,
+  "status": "last seen: still adding up 1783",
+  "subtitle": "Treasury, New York",
+  "about": "receipts or it didn't happen 🧾",
+  "aboutDate": "1789"
+ },
+ "notifications": [
+  "about ur salary",
+  "we need to talk"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "NEW YORK · 1789"
+  },
+  {
+   "k": "out",
+   "text": "i'll be president for FREE 😇",
+   "say": "I'll be president for free.",
+   "time": "11:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "like the war? 'just expenses'? 😐",
+   "say": "Like the war? Just expenses?",
+   "time": "11:03 AM",
+   "typing": 0.6
+  },
+  {
+   "k": "in",
+   "text": "ur war expenses: $160,074 💸",
+   "say": "Your war expenses? One sixty thousand.",
+   "time": "11:04 AM",
+   "typing": 0.8,
+   "sfx": "boom"
+  },
+  {
+   "k": "out",
+   "text": "...it was a LONG war",
+   "say": "New deal. Twenty-five thousand. No receipts.",
+   "time": "11:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "new deal. $25,000. NO receipts 🙂",
+   "say": "New deal. Twenty-five thousand a year. No receipts.",
+   "time": "11:05 AM",
+   "typing": 0.7
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "TOO EXPENSIVE",
+  "bottom": "TO WORK FOR FREE",
+  "chips": [
+   "Salary refused: 2x 😇",
+   "Congress: NOT AGAIN 🧾"
+  ],
+  "say": "Too expensive to be free."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
