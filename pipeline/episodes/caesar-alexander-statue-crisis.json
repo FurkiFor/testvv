@@ -1,0 +1,114 @@
+{
+ "slug": "caesar-alexander-statue-crisis",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Caesar's early-30s crisis was REAL 😭 #shorts",
+  "caption": "Julius Caesar saw a statue of Alexander the Great and had a full early-30s crisis 😭\n\nHow old were YOU when you had yours? Comment 👇\n\nParody · fictional chat. Based on history: Suetonius (Life of Julius Caesar, ch. 7) says that as quaestor in Further Spain, Caesar saw a statue of Alexander the Great at Gades, heaved a sigh, was out of patience with his own lack of achievement and asked to be discharged early. Plutarch tells a version where he reads Alexander's history and bursts into tears: at his age Alexander was already king of so many peoples. Alexander died at 32. Caesar went on to conquer Gaul, and was assassinated on the Ides of March, 44 BC.\n\n#juliuscaesar #alexanderthegreat #ancientrome #midlifecrisis #historymemes #funnyhistory #shorts",
+  "tags": [
+   "julius caesar",
+   "alexander the great",
+   "caesar alexander statue",
+   "ancient rome",
+   "roman history",
+   "funny texts",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1A12",
+  "glow": "#D9A441",
+  "footer": "🗿 69 BC · GADES",
+  "footerColor": "#E6B656",
+  "stamp": "COOKED",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Caesar 🌿",
+  "label": "JULIUS CAESAR",
+  "portrait": "caesar.svg",
+  "face": "40 48 120 120",
+  "voice": "am_puck",
+  "speed": 1.22,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Legionary 🛡️",
+  "label": "LEGIONARY",
+  "portrait": "legionary.svg",
+  "face": "44 50 112 112",
+  "voice": "bm_george",
+  "speed": 1.25,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.1,
+  "status": "last seen polishing alexander's statue",
+  "subtitle": "Further Spain",
+  "about": "veni. vidi. napped. 😴",
+  "aboutDate": "69 BC"
+ },
+ "notifications": [
+  "u ok?",
+  "stop staring at the statue"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "GADES, SPAIN · 69 BC"
+  },
+  {
+   "k": "out",
+   "text": "bro i've done NOTHING with my life 😭",
+   "say": "Bro, I've done nothing with my life.",
+   "time": "9:41 PM"
+  },
+  {
+   "k": "in",
+   "text": "ur a roman official. in SPAIN 😐",
+   "say": "You're a Roman official. In Spain.",
+   "time": "9:42 PM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "saw alexander's statue. he had the WORLD at my age 🗿",
+   "say": "Saw Alexander's statue. He had the world at my age.",
+   "time": "9:42 PM"
+  },
+  {
+   "k": "in",
+   "text": "he also died at 32 🙂",
+   "say": "He also died at thirty-two.",
+   "time": "9:43 PM",
+   "typing": 0.9,
+   "sfx": "boom"
+  },
+  {
+   "k": "out",
+   "text": "ok. new plan. conquer more. die less 😤",
+   "say": "Okay. New plan. Conquer more. Die less.",
+   "time": "9:43 PM"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HE CONQUERED GAUL",
+  "bottom": "DIE LESS: NOT SO MUCH",
+  "chips": [
+   "Gaul: conquered ✅",
+   "Ides of March: ❌"
+  ],
+  "say": "Conquered Gaul. Ides of March disagreed."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
