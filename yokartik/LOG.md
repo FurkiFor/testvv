@@ -89,6 +89,8 @@
 
 > 2026-12-26: üretim yapılamadı — ElevenLabs çalışma alanında hâlâ kredi yok ("out of credits"). 028-kalp denendi; üretim başlamadı, kredi düşmedi; 029/030 aynı hatayı vereceği için denenmedi. ElevenLabs hesap kullanım aracı hâlâ ek izin istiyor. elevenlabsusercontent.com tüneli açık. Kervly hâlâ bağlı değil (connector yeniden bağlanmalı): takvim, hata listesi ve YouTube istatistikleri okunamadı. 18. gün üst üste yayın yok; 028–030 hazır (~1.316 kredi).
 
+> 2026-12-27: üretim yapılamadı — ElevenLabs çalışma alanında hâlâ kredi yok ("out of credits"). 028-kalp denendi (tahmin 392 kredi); üretim başlamadı, kredi düşmedi; 029/030 aynı hatayı vereceği için denenmedi. elevenlabsusercontent.com tüneli açık. Kervly hâlâ bağlı değil (connector yeniden bağlanmalı): takvim, hata listesi ve YouTube istatistikleri okunamadı. 19. gün üst üste yayın yok; 028–030 hazır (~1.316 kredi).
+
 ## Performans
 
 Son güncelleme: 2026-12-16 09:25 (İstanbul). 17.12: Kervly bağlantısı düştüğü için istatistik alınamadı (vidIQ'da yalnız başka bir kanal bağlı).
