@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Smug, well-groomed Viking with neatly braided blond beard, shiny hair and a bone comb">
+<defs><radialGradient id="vikingg-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#A8D4F0"/><stop offset="1" stop-color="#2A4E7A"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#vikingg-bg)"/>
+<path d="M14 250 Q22 180 100 170 Q178 180 186 250Z" fill="#2E5A8A"/>
+<path d="M14 250 Q22 180 100 170 L100 250Z" fill="#8A3A2A"/>
+<circle cx="70" cy="190" r="9" fill="#D4AF37" stroke="#8A6A10" stroke-width="2"/><circle cx="130" cy="190" r="9" fill="#D4AF37" stroke="#8A6A10" stroke-width="2"/>
+<path d="M79 190 Q100 200 121 190" stroke="#D4AF37" stroke-width="3" fill="none"/>
+<rect x="88" y="144" width="24" height="30" fill="#F2CBA6"/>
+<path d="M62 120 Q58 70 100 66 Q142 70 138 120 L134 150 Q132 104 120 88 Q100 80 80 88 Q68 104 66 150Z" fill="#F0D060"/>
+<path d="M78 76 Q100 64 122 76" stroke="#FFF6B0" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="100" cy="114" rx="32" ry="37" fill="#F6D2AE"/>
+<path d="M70 88 Q100 70 130 88 Q100 80 70 88Z" fill="#F0D060"/>
+<path d="M80 102 Q87 98 94 102 M106 102 Q113 98 120 102" stroke="#B08A20" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M82 112 Q88 108 94 112 M106 112 Q112 108 118 112" stroke="#1E120A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M99 116 Q93 126 101 128" stroke="#C08A62" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M70 128 Q100 150 130 128 Q132 160 112 168 L106 200 L100 192 L94 200 L88 168 Q68 160 70 128Z" fill="#F0D060"/>
+<path d="M94 172 L106 172 M94 182 L106 182" stroke="#8A3A2A" stroke-width="3"/>
+<path d="M88 138 Q100 146 114 136" stroke="#7A2E2E" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M150 60 l3 -5 l3 5" stroke="#FFF" stroke-width="2" fill="none"/>
+<g transform="translate(152 140) rotate(-20)"><rect x="-22" y="-8" width="44" height="12" rx="4" fill="#F4EEDD" stroke="#A89A70" stroke-width="2"/><path d="M-18 4 v12 M-12 4 v12 M-6 4 v12 M0 4 v12 M6 4 v12 M12 4 v12 M18 4 v12" stroke="#F4EEDD" stroke-width="3"/></g>
+<ellipse cx="140" cy="158" rx="10" ry="8" fill="#F6D2AE"/>
+</svg>

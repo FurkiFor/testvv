@@ -1,0 +1,122 @@
+{
+ "slug": "leonardo-horse-cannons",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Leonardo spent 10 years on a horse. Milan made cannons 💣 #shorts",
+  "caption": "Leonardo da Vinci's giant horse statue: years of work, then the client needed the bronze for something else 💣\n\nWorst thing a client EVER did to ur work? Comment it 👇\n\nParody · fictional chat. Based on history: in the 1480s Ludovico Sforza, ruler of Milan, hired Leonardo to make a huge bronze horse for his father's monument. Leonardo built a clay model over 7 m (24 ft) tall, but in 1494 the bronze gathered for the cast was taken to make artillery. When the French invaded Milan in 1499, their troops used the clay horse for target practice and destroyed it (Royal Collection Trust).\n\n#leonardodavinci #davinci #ludovicosforza #funnyhistory #historymemes #funnytexts #shorts",
+  "tags": [
+   "leonardo da vinci",
+   "da vinci horse",
+   "gran cavallo",
+   "leonardo's horse",
+   "ludovico sforza",
+   "funny history",
+   "history memes",
+   "history group chat",
+   "funny texts",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1414",
+  "glow": "#D9A93A",
+  "footer": "🐴 1494 · MILAN",
+  "footerColor": "#D9A93A",
+  "stamp": "MELTED",
+  "music": "mountain_king"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Leonardo 🎨",
+  "label": "LEONARDO",
+  "portrait": "leonardo.svg",
+  "face": "38 48 124 124",
+  "voice": "bm_lewis",
+  "speed": 1.2,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Duke of Milan 👑",
+  "label": "THE DUKE",
+  "portrait": "ludovico.svg",
+  "face": "44 44 112 112",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.15,
+  "status": "last seen at the cannon foundry",
+  "subtitle": "Ludovico Sforza",
+  "about": "bronze is bronze 🤷",
+  "aboutDate": "1494"
+ },
+ "notifications": [
+  "about the bronze 🙂",
+  "small change of plans"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "MILAN · 1494"
+  },
+  {
+   "k": "out",
+   "text": "ur horse statue is READY 🐴",
+   "say": "Your horse statue is ready!",
+   "time": "10:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "great. about the bronze tho 🙂",
+   "say": "Great. About the bronze though.",
+   "time": "10:03 AM",
+   "typing": 0.8
+  },
+  {
+   "k": "out",
+   "text": "what about it",
+   "say": "What about it?",
+   "time": "10:03 AM"
+  },
+  {
+   "k": "in",
+   "text": "we made cannons. war stuff 💣",
+   "say": "We made cannons. War stuff.",
+   "time": "10:04 AM",
+   "typing": 0.9,
+   "sfx": "scratch"
+  },
+  {
+   "k": "out",
+   "text": "so what do i do with a giant CLAY horse??",
+   "say": "So what do I do with a giant clay horse?",
+   "time": "10:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "the french will find a use 🎯",
+   "say": "The French will find a use.",
+   "time": "10:05 AM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "1499: THEY DID",
+  "bottom": "TARGET PRACTICE 🎯",
+  "chips": [
+   "Years of work: ~10 🐴",
+   "Bronze horses: 0 💣"
+  ],
+  "say": "They did. Target practice."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
