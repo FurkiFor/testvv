@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Stephen Douglas, short stout senator with a big round head, thick swept-back dark hair, heavy frowning brows, black 1850s frock coat, white high collar and black bow tie, smug pointing finger">
+<defs><radialGradient id="douglas-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#E6F2E0"/><stop offset=".6" stop-color="#7FA878"/><stop offset="1" stop-color="#2A4A2A"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#douglas-bg)"/>
+<path d="M4 250 Q10 176 100 170 Q190 176 196 250Z" fill="#1C1C22"/>
+<path d="M78 172 L100 214 L122 172Z" fill="#fff"/>
+<path d="M86 178 L100 186 L114 178 L114 192 L100 186 L86 192Z" fill="#111"/>
+<path d="M78 172 L96 230 L70 250 L60 250Z M122 172 L104 230 L130 250 L140 250Z" fill="#2A2A32"/>
+<rect x="86" y="150" width="28" height="26" fill="#E2B08A"/>
+<ellipse cx="100" cy="116" rx="42" ry="44" fill="#F1C8A4"/>
+<path d="M58 112 Q50 58 104 56 Q152 60 144 108 Q140 80 120 76 Q96 70 78 82 Q64 90 58 112Z" fill="#2A1E1A"/>
+<path d="M78 70 Q110 52 140 74 Q120 62 96 66Z" fill="#3E2E28"/>
+<path d="M72 98 L96 106 M104 106 L128 98" stroke="#2A1E1A" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="86" cy="114" r="4.5" fill="#2A1A14"/><circle cx="114" cy="114" r="4.5" fill="#2A1A14"/>
+<path d="M98 116 Q92 130 100 134 Q108 134 104 128" fill="none" stroke="#C9926E" stroke-width="3" stroke-linecap="round"/>
+<path d="M84 146 Q100 140 116 146" stroke="#7A2A1A" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M150 200 L150 160 Q150 152 156 152 Q162 152 162 160 L162 186 Q176 184 176 196 L176 214 Q176 226 162 226 L156 226 Q150 226 150 214Z" fill="#F1C8A4" stroke="#C9926E" stroke-width="2"/>
+</svg>

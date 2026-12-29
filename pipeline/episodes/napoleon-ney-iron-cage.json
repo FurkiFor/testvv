@@ -1,0 +1,115 @@
+{
+ "slug": "napoleon-ney-iron-cage",
+ "format": "v3-R",
+ "youtube": {
+  "title": "He promised Napoleon an iron cage. Then folded 😭 #shorts",
+  "caption": "Napoleon escaped Elba and Marshal Ney swore to bring him back in an iron cage. Then Napoleon reached out 😭\n\nWho in YOUR group chat folds this fast? Tag them 👇\n\nParody · fictional chat. Based on history: in March 1815 Marshal Ney told King Louis XVIII he would bring Napoleon back \"in an iron cage\". Days later, after Napoleon sent him a personal appeal, Ney went over to Napoleon with his troops at Lons-le-Saunier (14 March 1815).\n\n#napoleon #napoleonbonaparte #marshalney #hundreddays #historymemes #funnyhistory #shorts",
+  "tags": [
+   "napoleon",
+   "napoleon bonaparte",
+   "marshal ney",
+   "michel ney",
+   "louis xviii",
+   "hundred days",
+   "napoleon elba",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#1A2230",
+  "glow": "#E08A4A",
+  "footer": "⛓️ 1815 · PARIS",
+  "footerColor": "#E08A4A",
+  "stamp": "FOLDED",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Marshal Ney 🦁",
+  "label": "MARSHAL NEY",
+  "portrait": "ney.svg",
+  "face": "46 50 108 108",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "unWb9iRIK7Xxf4A5Hfis",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "King Louis 👑",
+  "label": "LOUIS XVIII",
+  "portrait": "louis-xviii.svg",
+  "face": "42 44 116 116",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.08,
+  "status": "last seen polishing a cage",
+  "subtitle": "King of France (for now)",
+  "about": "trust issues: loading ⛓️",
+  "aboutDate": "1815"
+ },
+ "notifications": [
+  "where's the cage",
+  "ney??"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PARIS · MARCH 1815"
+  },
+  {
+   "k": "out",
+   "text": "sire. i'll bring napoleon back in an IRON CAGE 😤",
+   "say": "Sire. I'll bring Napoleon back in an iron cage.",
+   "time": "10:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "my hero 🥹 the cage is ready",
+   "say": "My hero. The cage is ready.",
+   "time": "10:03 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "in",
+   "text": "ney? it's been a WEEK. where is he",
+   "say": "Ney? It's been a week. Where is he?",
+   "time": "9:41 AM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "ok so. he texted me first 🥺",
+   "say": "Okay so. He texted me first.",
+   "time": "9:44 AM"
+  },
+  {
+   "k": "out",
+   "text": "we're back together 🙂",
+   "say": "We're back together.",
+   "time": "9:44 AM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "IRON CAGE PROMISE",
+  "bottom": "FOLDED IN A WEEK 😭",
+  "chips": [
+   "Cages used: 0 ⛓️",
+   "Kings ghosted: 1 👑"
+  ],
+  "say": "Iron cage promise. Folded in a week."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

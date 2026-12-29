@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Marshal Ney, red curly hair and red sideburns, dark blue marshal coat with gold oak-leaf collar and epaulettes, guilty sheepish grin with eyes looking sideways">
+<defs><radialGradient id="ney-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#FFE1B8"/><stop offset=".6" stop-color="#E08A4A"/><stop offset="1" stop-color="#7A2E14"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#ney-bg)"/>
+<path d="M10 250 Q18 180 100 172 Q182 180 190 250Z" fill="#1E2C66"/>
+<g fill="#E8C25A"><ellipse cx="38" cy="190" rx="26" ry="9" transform="rotate(-18 38 190)"/><ellipse cx="162" cy="190" rx="26" ry="9" transform="rotate(18 162 190)"/></g>
+<g stroke="#E8C25A" stroke-width="2" fill="#E8C25A"><circle cx="100" cy="214" r="4"/><circle cx="100" cy="232" r="4"/></g>
+<path d="M74 172 L100 200 L126 172 L120 166 L100 186 L80 166Z" fill="#1E2C66" stroke="#E8C25A" stroke-width="3"/>
+<path d="M86 172 Q100 190 114 172 L110 186 Q100 194 90 186Z" fill="#fff"/>
+<rect x="88" y="148" width="24" height="26" fill="#E8B08E"/>
+<ellipse cx="100" cy="116" rx="35" ry="41" fill="#F5C9A8"/>
+<path d="M64 112 Q56 64 100 58 Q146 62 138 112 Q134 84 120 80 Q100 92 82 80 Q68 86 64 112Z" fill="#C8501E"/>
+<g fill="#C8501E"><circle cx="76" cy="66" r="9"/><circle cx="92" cy="58" r="9"/><circle cx="110" cy="58" r="9"/><circle cx="126" cy="66" r="9"/></g>
+<path d="M65 110 Q62 134 72 146 L76 122Z" fill="#C8501E"/><path d="M135 110 Q138 134 128 146 L124 122Z" fill="#C8501E"/>
+<path d="M76 100 Q86 96 94 100 M106 96 Q114 92 124 98" stroke="#9A3A14" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="86" cy="112" rx="7" ry="6" fill="#fff"/><ellipse cx="114" cy="112" rx="7" ry="6" fill="#fff"/>
+<circle cx="91" cy="113" r="3.5" fill="#2A1A14"/><circle cx="119" cy="113" r="3.5" fill="#2A1A14"/>
+<path d="M98 116 Q94 128 100 131 Q106 131 104 126" fill="none" stroke="#C9926E" stroke-width="3" stroke-linecap="round"/>
+<path d="M84 140 Q100 150 118 136" stroke="#7A2A1A" stroke-width="3.5" fill="#fff" stroke-linecap="round"/>
+<ellipse cx="76" cy="130" rx="7" ry="4" fill="#F2A08A" opacity=".7"/><ellipse cx="124" cy="130" rx="7" ry="4" fill="#F2A08A" opacity=".7"/>
+<path d="M140 92 Q146 100 142 106 Q138 100 140 92Z" fill="#7FC4F0"/>
+</svg>

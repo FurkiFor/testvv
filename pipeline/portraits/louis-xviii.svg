@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="Louis XVIII, very round heavy king with grey powdered hair, double chin, blue sash, ermine collar, small crown, hopeful teary puppy eyes, an empty iron birdcage behind">
+<defs><radialGradient id="louis18-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#F4EEDA"/><stop offset=".6" stop-color="#B9A97A"/><stop offset="1" stop-color="#4E4428"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#louis18-bg)"/>
+<g stroke="#3A3A3A" stroke-width="3" fill="none" opacity=".6"><path d="M150 30 Q172 30 172 56 L172 96 L128 96 L128 56 Q128 30 150 30Z"/><path d="M139 34 L139 96 M150 30 L150 96 M161 34 L161 96"/><path d="M150 30 L150 20"/></g>
+<path d="M4 250 Q10 172 100 166 Q190 172 196 250Z" fill="#2E3E8E"/>
+<path d="M30 190 Q100 220 170 190 L176 210 Q100 240 24 210Z" fill="#F4F2EE"/>
+<g fill="#222"><circle cx="50" cy="204" r="2.5"/><circle cx="80" cy="214" r="2.5"/><circle cx="120" cy="214" r="2.5"/><circle cx="150" cy="204" r="2.5"/></g>
+<path d="M40 180 L176 250 L154 250 L32 192Z" fill="#3E7FD6"/>
+<ellipse cx="100" cy="120" rx="44" ry="46" fill="#F1C8A4"/>
+<ellipse cx="100" cy="156" rx="34" ry="16" fill="#EDBE98"/>
+<path d="M56 108 Q54 64 100 60 Q146 64 144 108 Q136 80 100 80 Q64 80 56 108Z" fill="#D8D6D0"/>
+<g fill="#D8D6D0" stroke="#B8B4AC" stroke-width="2"><ellipse cx="54" cy="116" rx="10" ry="8"/><ellipse cx="146" cy="116" rx="10" ry="8"/></g>
+<path d="M76 50 L80 64 L120 64 L124 50 L112 58 L100 46 L88 58Z" fill="#E8C25A" stroke="#B8922A" stroke-width="2"/>
+<path d="M76 102 Q86 96 94 104 M106 104 Q114 96 124 102" stroke="#8A8278" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="86" cy="116" rx="8" ry="8" fill="#fff"/><ellipse cx="114" cy="116" rx="8" ry="8" fill="#fff"/>
+<circle cx="86" cy="117" r="5" fill="#2A1A14"/><circle cx="114" cy="117" r="5" fill="#2A1A14"/>
+<circle cx="88" cy="115" r="1.6" fill="#fff"/><circle cx="116" cy="115" r="1.6" fill="#fff"/>
+<path d="M80 124 Q78 132 80 136" stroke="#7FC4F0" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M98 120 Q92 134 100 138 Q108 138 104 132" fill="none" stroke="#C9926E" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="72" cy="134" rx="8" ry="5" fill="#F2A08A" opacity=".6"/><ellipse cx="128" cy="134" rx="8" ry="5" fill="#F2A08A" opacity=".6"/>
+<path d="M90 146 Q100 154 110 146" stroke="#9A4A3A" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

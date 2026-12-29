@@ -1,0 +1,114 @@
+{
+ "slug": "lincoln-two-faced",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Lincoln got called two-faced. His reply 💀 #shorts",
+  "caption": "Abraham Lincoln got called two-faced in a debate. Legend says his comeback ended it 💀\n\nWhat's the best self-roast YOU ever pulled off? 👇\n\nParody · fictional chat. Based on history: Lincoln and Stephen Douglas debated across Illinois in 1858. Legend says that when Douglas called him two-faced, Lincoln replied: \"If I had another face, do you think I'd wear this one?\" (the line is a later anecdote, not in the debate transcripts). Douglas won that Senate race; Lincoln beat him for president in 1860.\n\n#abrahamlincoln #lincoln #lincolndouglasdebates #comeback #historymemes #funnyhistory #shorts",
+  "tags": [
+   "abraham lincoln",
+   "lincoln",
+   "lincoln douglas debates",
+   "stephen douglas",
+   "lincoln quotes",
+   "lincoln two faced",
+   "presidents history",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#16261A",
+  "glow": "#6FBF73",
+  "footer": "🎩 1858 · ILLINOIS",
+  "footerColor": "#8FD493",
+  "stamp": "SELF-ROAST",
+  "music": "yankee"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Abe 🎩",
+  "label": "ABRAHAM LINCOLN",
+  "portrait": "lincoln.svg",
+  "face": "50 52 100 100",
+  "voice": "am_adam",
+  "speed": 1.15,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.15
+ },
+ "them": {
+  "name": "Douglas 😤",
+  "label": "STEPHEN DOUGLAS",
+  "portrait": "douglas.svg",
+  "face": "44 48 112 112",
+  "voice": "am_fenrir",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.1,
+  "status": "last seen: debating (still)",
+  "subtitle": "Senator · Illinois",
+  "about": "the Little Giant 💪",
+  "aboutDate": "1858"
+ },
+ "notifications": [
+  "ur TWO-FACED",
+  "admit it"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "ILLINOIS · 1858"
+  },
+  {
+   "k": "in",
+   "text": "abe ur literally TWO-FACED 🙄",
+   "say": "Abe, you're literally two-faced.",
+   "time": "8:12 PM"
+  },
+  {
+   "k": "out",
+   "text": "me? two-faced?",
+   "say": "Me? Two-faced?",
+   "time": "8:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "yes. one face for every crowd 😤",
+   "say": "Yes. One face for every crowd.",
+   "time": "8:13 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "bro. look at me 🧔",
+   "say": "Bro. Look at me.",
+   "time": "8:13 PM"
+  },
+  {
+   "k": "out",
+   "text": "if i had another face... would i wear THIS one? 💀",
+   "say": "If I had another face, would I wear this one?",
+   "time": "8:14 PM",
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "LOST THE SENATE RACE",
+  "bottom": "WON THE PRESIDENCY 🏛️",
+  "chips": [
+   "Faces: 1 🧔",
+   "Comebacks: undefeated 💀"
+  ],
+  "say": "Lost the Senate race. Won the presidency."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
