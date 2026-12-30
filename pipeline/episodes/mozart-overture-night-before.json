@@ -1,0 +1,116 @@
+{
+ "slug": "mozart-overture-night-before",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Mozart finished his masterpiece the night before 💀 #shorts",
+  "caption": "Mozart, Don Giovanni and the ultimate deadline 💀\n\nWhat's the latest YOU ever finished something? Comment it 👇\n\nParody · fictional chat. Based on history: Don Giovanni was meant to open in Prague on 14 October 1787 but wasn't ready. Mozart recorded finishing it on 28 October — the night before the 29 October premiere, which he conducted himself.\n\n#mozart #dongiovanni #procrastination #deadline #classicalmusic #historymemes #funnyhistory #shorts",
+  "tags": [
+   "mozart",
+   "don giovanni",
+   "mozart don giovanni",
+   "mozart overture",
+   "procrastination",
+   "deadline",
+   "classical music",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1420",
+  "glow": "#E0B040",
+  "footer": "🎼 1787 · PRAGUE",
+  "footerColor": "#E0B040",
+  "stamp": "CRAMMED",
+  "music": "ode"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Theater Boss 🎭",
+  "label": "THEATER BOSS",
+  "portrait": "impresario.svg",
+  "face": "52 60 96 96",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Wolfgang 🎹",
+  "label": "MOZART",
+  "portrait": "mozart.svg",
+  "face": "52 56 96 96",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.08,
+  "status": "last seen 'basically done'",
+  "subtitle": "Wolfgang Amadeus Mozart",
+  "about": "i work better under pressure 🎼",
+  "aboutDate": "1787"
+ },
+ "notifications": [
+  "basically done 🎼",
+  "relax 😌"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PRAGUE · 28 OCT 1787"
+  },
+  {
+   "k": "out",
+   "text": "wolfgang. premiere is TOMORROW. where's the overture 😐",
+   "say": "Premiere is tomorrow. Where's the overture?",
+   "time": "9:12 PM"
+  },
+  {
+   "k": "in",
+   "text": "basically done 🎼",
+   "say": "Basically done.",
+   "time": "9:40 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "in",
+   "text": "it's done in my head. just gotta write it down ✍️",
+   "say": "It's done in my head. Just gotta write it down.",
+   "time": "9:41 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "the orchestra has never SEEN it 💀",
+   "say": "The orchestra has never seen it.",
+   "time": "9:41 PM"
+  },
+  {
+   "k": "in",
+   "text": "relax. i work better under pressure 😌",
+   "say": "Relax. I work better under pressure.",
+   "time": "9:42 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "FINISHED: 28 OCT 1787",
+  "bottom": "PREMIERE: 29 OCT 💀",
+  "chips": [
+   "Weeks delayed: 2 📅",
+   "Sleep: 0 😴"
+  ],
+  "say": "Finished the night before."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

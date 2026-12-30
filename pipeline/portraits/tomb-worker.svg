@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="sly ancient Egyptian tomb worker in a white headcloth holding a jug of beer">
+<defs><radialGradient id="tombworker-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#7FC4D8"/><stop offset="1" stop-color="#2A6A88"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#tombworker-bg)"/>
+<path d="M30 250 L44 232 L156 232 L170 250Z" fill="#D8B070"/>
+<path d="M18 250 Q24 186 100 176 Q176 186 182 250Z" fill="#B47A4A"/>
+<path d="M56 196 Q100 214 144 196" stroke="#E0B040" stroke-width="5" fill="none"/>
+<rect x="88" y="148" width="24" height="30" fill="#A86A3A"/>
+<ellipse cx="100" cy="116" rx="31" ry="36" fill="#B97A48"/>
+<path d="M66 108 Q64 66 100 62 Q136 66 134 108 L142 150 L128 140 L126 100 Q100 88 74 100 L72 140 L58 150Z" fill="#F4F0E4"/>
+<path d="M70 98 Q100 84 130 98" stroke="#DCD4C0" stroke-width="5" fill="none"/>
+<path d="M78 104 Q87 100 95 105 M105 105 Q113 100 122 104" stroke="#1A0E06" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M80 113 Q87 109 94 113 Q87 116 80 113Z M106 113 Q113 109 120 113 Q113 116 106 113Z" fill="#1A0E06"/>
+<path d="M100 116 Q95 128 100 130 Q105 130 104 125" stroke="#8A5230" stroke-width="2.5" fill="#A86A3A"/>
+<path d="M84 138 Q100 150 118 136" stroke="#4A1A0A" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M112 140 L118 136 L117 142" stroke="#4A1A0A" stroke-width="2" fill="none"/>
+<g transform="translate(150 198)"><path d="M-22 26 Q-26 8 -10 4" stroke="#B97A48" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M-12 -14 Q-20 10 -10 30 L10 30 Q20 10 12 -14Z" fill="#C06A36"/>
+<ellipse cx="0" cy="-14" rx="12" ry="5" fill="#8A4420"/>
+<path d="M-9 -16 Q-6 -28 2 -22 Q8 -30 12 -18" fill="#F6EED0" stroke="#E0D4A8" stroke-width="1.5"/>
+<path d="M-8 4 Q0 8 8 4" stroke="#E0B040" stroke-width="2.5" fill="none"/></g>
+</svg>

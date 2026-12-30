@@ -1,0 +1,121 @@
+{
+ "slug": "egypt-sick-day-excuses",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Ramesses II's tomb builders had the BEST sick-day excuses 💀 #shorts",
+  "caption": "Ancient Egyptian workers calling in sick hits different 💀\n\nWhat's the worst excuse YOU ever used to skip work? 👇\n\nParody · fictional chat. Based on history: a real attendance register (British Museum ostracon EA 5634, year 40 of Ramesses II, c. 1250 BC) from the tomb builders' village of Deir el-Medina lists why men missed work: \"ill\", \"brewing beer\", \"the scorpion stung him\", \"suffering with his eye\" — and \"with his boss\".\n\n#ancientegypt #ramesses #sickday #workexcuses #egypt #historymemes #funnyhistory #shorts",
+  "tags": [
+   "ancient egypt",
+   "ramesses ii",
+   "deir el medina",
+   "sick day excuses",
+   "work excuses",
+   "egyptian workers",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1E10",
+  "glow": "#E0B040",
+  "footer": "🏺 1250 BC · THEBES",
+  "footerColor": "#E0B040",
+  "stamp": "DENIED",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Tomb Worker 🔨",
+  "label": "TOMB WORKER",
+  "portrait": "tomb-worker.svg",
+  "face": "52 60 96 96",
+  "voice": "am_fenrir",
+  "speed": 1.15,
+  "el_voice": "2UyW0L6yjNuo3ZH3XnoV",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Foreman 📜",
+  "label": "FOREMAN",
+  "portrait": "foreman.svg",
+  "face": "52 60 96 96",
+  "voice": "bm_lewis",
+  "speed": 1.1,
+  "el_voice": "dqoktGAat2XIYpd4sTb7",
+  "el_speed": 1.06,
+  "status": "last seen writing down ur excuse",
+  "subtitle": "Royal Tomb Crew Boss",
+  "about": "pharaoh's tomb won't dig itself 🏺",
+  "aboutDate": "Year 40 of Ramesses II"
+ },
+ "notifications": [
+  "pharaoh's tomb 😐",
+  "I'M ur boss"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "DEIR EL-MEDINA · 1250 BC"
+  },
+  {
+   "k": "out",
+   "text": "boss. can't come in today. brewing beer 🍺",
+   "say": "Can't come in today. Brewing beer.",
+   "time": "6:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "we're building PHARAOH'S TOMB 😐",
+   "say": "We're building the Pharaoh's tomb.",
+   "time": "6:03 AM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "ok. a scorpion stung me 🦂",
+   "say": "Okay. A scorpion stung me.",
+   "time": "6:03 AM"
+  },
+  {
+   "k": "in",
+   "text": "🙄",
+   "big": true,
+   "time": "6:04 AM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "fine. i'm with my boss today 🙂",
+   "say": "Fine. I'm with my boss today.",
+   "time": "6:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "I'M UR BOSS 💀",
+   "say": "I am your boss.",
+   "time": "6:05 AM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "REAL EXCUSES, 1250 BC",
+  "bottom": "BEER. SCORPION. 'BOSS'",
+  "chips": [
+   "'Ill': ~100 times 🤒",
+   "'Brewing beer': 16 🍺"
+  ],
+  "say": "Real excuses. 1250 BC."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

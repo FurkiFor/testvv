@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 250" role="img" aria-label="stressed 1787 Prague theater manager in a powdered wig holding a pocket watch">
+<defs><radialGradient id="impresario-bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#C0484E"/><stop offset="1" stop-color="#4A1018"/></radialGradient></defs>
+<rect width="200" height="250" fill="url(#impresario-bg)"/>
+<path d="M16 250 Q24 182 100 172 Q176 182 184 250Z" fill="#2A3550"/>
+<path d="M86 174 L100 214 L114 174Z" fill="#F4F0E6"/>
+<path d="M92 180 Q100 196 108 180 Q104 200 100 204 Q96 200 92 180Z" fill="#FFFFFF" stroke="#D8D0C0" stroke-width="1.5"/>
+<g fill="#E0B040"><circle cx="70" cy="206" r="3"/><circle cx="70" cy="222" r="3"/><circle cx="130" cy="206" r="3"/><circle cx="130" cy="222" r="3"/></g>
+<rect x="88" y="148" width="24" height="28" fill="#E8B896"/>
+<ellipse cx="100" cy="114" rx="32" ry="37" fill="#F2C7A4"/>
+<path d="M64 108 Q60 60 100 56 Q140 60 136 108 Q132 84 100 80 Q68 84 64 108Z" fill="#F2F0EA"/>
+<g fill="#F2F0EA" stroke="#D2CEC4" stroke-width="2"><ellipse cx="62" cy="112" rx="9" ry="7"/><ellipse cx="62" cy="128" rx="9" ry="7"/><ellipse cx="138" cy="112" rx="9" ry="7"/><ellipse cx="138" cy="128" rx="9" ry="7"/></g>
+<path d="M78 98 L94 104 M122 98 L106 104" stroke="#6A4A2A" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="87" cy="113" rx="5" ry="6" fill="#fff"/><ellipse cx="113" cy="113" rx="5" ry="6" fill="#fff"/>
+<circle cx="87" cy="114" r="2.8" fill="#1A0E06"/><circle cx="113" cy="114" r="2.8" fill="#1A0E06"/>
+<path d="M100 116 Q94 128 100 130 Q106 130 104 124" stroke="#C08060" stroke-width="2.5" fill="#EAB090"/>
+<path d="M86 142 Q100 134 114 142" stroke="#6A2020" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M132 88 Q138 80 136 72 Q130 80 132 88Z" fill="#8AD0F0"/>
+<g transform="translate(152 196)"><path d="M-14 22 Q-18 6 -6 0" stroke="#E8B896" stroke-width="12" fill="none" stroke-linecap="round"/>
+<circle cx="0" cy="-6" r="17" fill="#E0B040"/><circle cx="0" cy="-6" r="13" fill="#FFF8E6"/>
+<path d="M0 -6 L0 -16 M0 -6 L8 -2" stroke="#1A0E06" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M0 -23 L0 -28" stroke="#E0B040" stroke-width="3"/><circle cx="0" cy="-30" r="3" fill="none" stroke="#E0B040" stroke-width="2"/></g>
+</svg>
