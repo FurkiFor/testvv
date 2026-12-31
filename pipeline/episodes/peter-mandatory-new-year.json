@@ -1,0 +1,108 @@
+{
+ "slug": "peter-mandatory-new-year",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Peter the Great made New Year's Eve MANDATORY 🎆 #shorts",
+  "caption": "Peter the Great's New Year's party was not optional 🎆\n\nWhat's the most \"mandatory fun\" YOUR boss ever forced on you? 👇\n\nParody · fictional chat. Based on history: Russia used to start the year on 1 September and count years from the creation of the world. In December 1699 Peter the Great decreed that the new year would begin on 1 January — so year 7208 became 1700 — with evergreen branches on houses and gun salutes for the celebration.\n\n#petergreat #newyear #newyearseve #russianhistory #historymemes #funnyhistory #shorts",
+  "tags": [
+   "peter the great",
+   "new years eve",
+   "new year history",
+   "russia 1700",
+   "russian history",
+   "calendar reform",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#10202E",
+  "glow": "#7FC8E8",
+  "footer": "🎆 1699 · MOSCOW",
+  "footerColor": "#7FC8E8",
+  "stamp": "DECREED",
+  "music": "cancan"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Boyar Ivan 🇷🇺",
+  "label": "BOYAR IVAN",
+  "portrait": "boyar.svg",
+  "face": "40 44 120 120",
+  "voice": "bm_george",
+  "speed": 1.22,
+  "el_voice": "fGIZlgPQ75MMlvQ6WxgY",
+  "el_speed": 1.08
+ },
+ "them": {
+  "name": "Peter the Great 👑",
+  "label": "PETER",
+  "portrait": "peter-great.svg",
+  "face": "40 50 120 120",
+  "voice": "am_puck",
+  "speed": 1.22,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.08,
+  "status": "last seen writing another decree",
+  "subtitle": "Tsar of Russia",
+  "about": "new year, new rules 🎆",
+  "aboutDate": "Dec 1699"
+ },
+ "notifications": [
+  "it's a decree",
+  "ur 5508 years younger 🥂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "MOSCOW · 31 DEC 1699"
+  },
+  {
+   "k": "out",
+   "text": "new year was in SEPTEMBER. why party again??",
+   "say": "New year was September. Why party again?",
+   "time": "11:40 PM"
+  },
+  {
+   "k": "in",
+   "text": "decree. jan 1 now. fire ur gun at midnight 🎆",
+   "say": "Decree. January first now. Fire your gun at midnight.",
+   "time": "11:41 PM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "an hour ago it was year 7208. now it's 1700??",
+   "say": "An hour ago it was seven two oh eight. Now seventeen hundred?",
+   "time": "11:41 PM"
+  },
+  {
+   "k": "in",
+   "text": "congrats. ur 5508 years younger 🥂",
+   "say": "Congrats. You're fifty-five hundred years younger.",
+   "time": "11:42 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "7208 → 1700 OVERNIGHT",
+  "bottom": "PARTY BY ROYAL DECREE",
+  "chips": [
+   "Years lost: 5,508 🥂",
+   "Attendance: mandatory 🎆"
+  ],
+  "say": "Happy mandatory new year."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
