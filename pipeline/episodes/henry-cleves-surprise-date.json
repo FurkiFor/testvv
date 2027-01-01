@@ -1,0 +1,27 @@
+{
+ "slug": "henry-cleves-surprise-date",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Henry VIII's surprise New Year's date went HORRIBLY 💀 #shorts",
+  "caption": "Henry VIII tried the 'surprise visit' on his new fiancée 🎭\n\nWhat's the WORST first date surprise you've seen? 👇\n\nParody · fictional chat. Based on history: on 1 January 1540 Henry VIII rode to Rochester in disguise to surprise Anne of Cleves, whom he had only seen in Holbein's portrait. Chroniclers say she was watching bull-baiting from a window, paid him little attention and did not realise who he was. He gave her a New Year's gift anyway. They married on 6 January; the marriage was annulled on 11 July 1540.\n\n#henryviii #annofcleves #tudors #newyearsday #historymemes #funnyhistory #shorts",
+  "tags": ["henry viii", "anne of cleves", "tudors", "tudor history", "first date fail", "new years day", "history memes", "funny history", "history group chat", "shorts"]
+ },
+ "theme": {"hookBg": "#0C2216", "glow": "#E7C46A", "footer": "🎭 1540 · ROCHESTER", "footerColor": "#E7C46A", "stamp": "IGNORED", "music": "greensleeves"},
+ "hook": {"mode": "none"},
+ "you": {"name": "Henry VIII 👑", "label": "HENRY VIII", "portrait": "henry-viii.svg", "face": "36 42 128 128", "voice": "am_fenrir", "speed": 1.2, "el_voice": "N2lVS1w4EtoT3dr4eOWO", "el_speed": 1.08},
+ "them": {"name": "Anne of Cleves 🇩🇪", "label": "ANNE", "portrait": "anne-of-cleves.svg", "face": "38 42 124 124", "voice": "af_bella", "speed": 1.2, "el_voice": "FGY2WhTYpPnrIDTdsKH5", "el_speed": 1.08,
+  "status": "online", "subtitle": "future Queen (allegedly)", "about": "busy. bull-baiting 🐂", "aboutDate": "Jan 1540"},
+ "notifications": ["who are u", "ur blocking the window 🐂"],
+ "chat": [
+  {"k": "chip", "text": "ROCHESTER · 1 JAN 1540"},
+  {"k": "out", "text": "SURPRISE!! it's me. in DISGUISE 😏", "say": "Surprise! It's me. In disguise.", "time": "2:10 PM"},
+  {"k": "in", "text": "who are u. i'm watching the bull-baiting 🐂", "say": "Who are you. I'm watching the bull baiting.", "time": "2:10 PM", "typing": 0.6},
+  {"k": "out", "text": "ur future HUSBAND. i brought a new year's gift 🎁", "say": "Your future husband. I brought a New Year's gift.", "time": "2:11 PM"},
+  {"k": "in", "text": "nice. leave it by the door 🙂", "say": "Nice. Leave it by the door.", "time": "2:11 PM", "typing": 0.6},
+  {"k": "out", "text": "ur not even LOOKING at me 😤", "say": "You're not even looking at me.", "time": "2:12 PM"},
+  {"k": "in", "text": "ur blocking the window 🐂", "say": "You're blocking the window.", "time": "2:12 PM", "typing": 0.9, "sfx": "boom"}
+ ],
+ "ending": "none",
+ "meme": {"top": "SURPRISE VISIT IN DISGUISE", "bottom": "SHE WATCHED THE BULL", "chips": ["Married: 5 days later 💍", "Annulled: 6 months later 📜"], "say": "Married five days later. Annulled in July."},
+ "narrator": {"voice": "am_onyx", "speed": 1.2, "el_voice": "7lJ2JuXZKHyck5zlS7XQ", "el_speed": 1.2}
+}

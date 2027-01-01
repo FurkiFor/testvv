@@ -1,0 +1,121 @@
+{
+ "slug": "napoleon-manure-day-calendar",
+ "format": "v3-R",
+ "youtube": {
+  "title": "His birthday was officially MANURE DAY. Napoleon fixed it 💩 #shorts",
+  "caption": "Imagine your birthday being officially called 'Manure Day' 💩\n\nWhat would YOUR birthday be called? Wrong answers only 👇\n\nParody · fictional chat. Based on history: the French Republican calendar gave every day a name from farm life: plants, animals, minerals and tools. 8 Nivôse (late December) was 'Fumier' (manure), 15 Vendémiaire was 'Âne' (donkey), 23 Vendémiaire 'Navet' (turnip). Weeks had 10 days, with the 10th as the rest day. Napoleon abolished it by imperial decree, and the Gregorian calendar returned on 1 January 1806.\n\n#napoleon #frenchrevolution #calendar #newyearsday #historymemes #funnyhistory #shorts",
+  "tags": [
+   "napoleon",
+   "french republican calendar",
+   "french revolution",
+   "calendar history",
+   "new years day",
+   "manure day",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#14203A",
+  "glow": "#E8B923",
+  "footer": "💩 1805 · PARIS",
+  "footerColor": "#F2C94C",
+  "stamp": "ABOLISHED",
+  "music": "marseillaise"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Pierre (Grenadier) 🇫🇷",
+  "label": "PIERRE",
+  "portrait": "french-soldier.svg",
+  "face": "40 40 120 120",
+  "voice": "am_eric",
+  "speed": 1.3,
+  "el_voice": "2UyW0L6yjNuo3ZH3XnoV",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Napoleon 👑",
+  "label": "NAPOLEON",
+  "portrait": "napoleon.svg",
+  "face": "34 34 132 132",
+  "voice": "am_puck",
+  "speed": 1.3,
+  "el_voice": "unWb9iRIK7Xxf4A5Hfis",
+  "el_speed": 1.08,
+  "status": "last seen deleting a calendar",
+  "subtitle": "Emperor of the French",
+  "about": "new year, normal calendar 📅",
+  "aboutDate": "Dec 1805"
+ },
+ "notifications": [
+  "blame the revolution",
+  "u got promoted 🥂"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "PARIS · 31 DEC 1805"
+  },
+  {
+   "k": "out",
+   "text": "sire. my birthday is officially MANURE DAY 💩",
+   "say": "Sire. My birthday is officially manure day.",
+   "time": "10:02 PM"
+  },
+  {
+   "k": "in",
+   "text": "revolution. every day got a farm name 🐄",
+   "say": "Revolution. Every day got a farm name.",
+   "time": "10:03 PM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "sister got TURNIP. dad got DONKEY 🐴",
+   "say": "Sister got turnip. Dad got donkey.",
+   "time": "10:03 PM"
+  },
+  {
+   "k": "in",
+   "text": "relax. normal calendar from tomorrow 📅",
+   "say": "Relax. Normal calendar from tomorrow.",
+   "time": "10:04 PM",
+   "typing": 0.5
+  },
+  {
+   "k": "out",
+   "text": "so no more manure day??",
+   "say": "So no more manure day?",
+   "time": "10:04 PM"
+  },
+  {
+   "k": "in",
+   "text": "nope. u got promoted. from manure to december 🥂",
+   "say": "Nope. You got promoted. From manure to December.",
+   "time": "10:05 PM",
+   "typing": 0.5,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "BIRTHDAY: MANURE DAY",
+  "bottom": "NAPOLEON: DELETED IT",
+  "chips": [
+   "Week length: 10 days 😭",
+   "Back to normal: 1 Jan 1806 📅"
+  ],
+  "say": "Manure day was real."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
