@@ -1,0 +1,121 @@
+{
+ "slug": "alexander-to-the-strongest",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Alexander the Great's 3-word will started a 40-year war 💀 #shorts",
+  "caption": "Alexander the Great left the vaguest will in history 💀\n\nWorst 'leave it to the kids' move ever? Tell us yours 👇\n\nParody · fictional chat. Based on history: Alexander died in Babylon in 323 BC without naming a successor. Ancient writers say that when asked who should inherit his empire he answered 'to the strongest' (or 'to the best'; his exact last words are disputed) and handed his signet ring to his general Perdiccas. His generals then fought the Wars of the Successors for about 40 years (323–281 BC).\n\n#alexanderthegreat #ancienthistory #ancientgreece #historymemes #funnyhistory #shorts",
+  "tags": [
+   "alexander the great",
+   "alexander the great death",
+   "diadochi",
+   "wars of the successors",
+   "perdiccas",
+   "ancient greece",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1E0E",
+  "glow": "#E0B04A",
+  "footer": "👑 323 BC · BABYLON",
+  "footerColor": "#E0B04A",
+  "stamp": "VAGUE",
+  "music": "epic"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Perdiccas 🛡️",
+  "label": "PERDICCAS",
+  "portrait": "perdiccas.svg",
+  "face": "40 36 120 120",
+  "voice": "am_fenrir",
+  "speed": 1.15,
+  "el_voice": "mB6ZkFrKfGXPm8AMkuVl",
+  "el_speed": 1.1
+ },
+ "them": {
+  "name": "Alexander the Great ⚔️",
+  "label": "ALEXANDER",
+  "portrait": "alexander.svg",
+  "face": "44 50 112 112",
+  "voice": "am_puck",
+  "speed": 1.15,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.12,
+  "status": "last seen: 323 BC",
+  "subtitle": "King of basically everything",
+  "about": "figure it out 🙂",
+  "aboutDate": "323 BC"
+ },
+ "notifications": [
+  "to the strongest",
+  "figure it out"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "BABYLON · 323 BC"
+  },
+  {
+   "k": "out",
+   "text": "king. before u go... who gets the EMPIRE? 👑",
+   "say": "King. Before you go. Who gets the empire?",
+   "time": "11:40 PM"
+  },
+  {
+   "k": "in",
+   "text": "to the strongest 💪",
+   "say": "To the strongest.",
+   "time": "11:41 PM",
+   "typing": 1.0
+  },
+  {
+   "k": "out",
+   "text": "there's 10 of us. we ALL think that 😐",
+   "say": "There's ten of us. We all think that.",
+   "time": "11:41 PM"
+  },
+  {
+   "k": "in",
+   "text": "then u'll figure it out 🙂",
+   "say": "Then you'll figure it out.",
+   "time": "11:42 PM",
+   "typing": 0.7
+  },
+  {
+   "k": "out",
+   "text": "that's a 40 YEAR fight",
+   "say": "That's a forty year fight.",
+   "time": "11:42 PM"
+  },
+  {
+   "k": "in",
+   "text": "not my problem. i'll be dead 🙂",
+   "say": "Not my problem. I'll be dead.",
+   "time": "11:43 PM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "THEY FOUGHT FOR 40 YEARS",
+  "bottom": "EMPIRE: SPLIT IN PIECES",
+  "chips": [
+   "Heirs named: 0 👑",
+   "Wars after: 5 ⚔️"
+  ],
+  "say": "They fought for forty years."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}

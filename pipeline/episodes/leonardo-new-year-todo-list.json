@@ -1,0 +1,115 @@
+{
+ "slug": "leonardo-new-year-todo-list",
+ "format": "v3-R",
+ "youtube": {
+  "title": "Leonardo da Vinci's real to-do list had ZERO paintings 💀 #shorts",
+  "caption": "Leonardo da Vinci's to-do list is more chaotic than your New Year's resolutions 💀\n\nWhat's the weirdest thing on YOUR to-do list this year? 👇\n\nParody · fictional chat. Based on history: in one of his notebooks (early 1490s, Milan) Leonardo wrote a real to-do list: calculate the measurement of Milan, draw Milan, get the master of arithmetic to show him how to square a triangle, and ask a Florentine merchant how people go on ice in Flanders. Not a single painting on it.\n\n#leonardodavinci #davinci #todolist #newyearsresolutions #historymemes #funnyhistory #shorts",
+  "tags": [
+   "leonardo da vinci",
+   "da vinci",
+   "leonardo da vinci to do list",
+   "to do list",
+   "new year resolutions",
+   "renaissance",
+   "history memes",
+   "funny history",
+   "history group chat",
+   "shorts"
+  ]
+ },
+ "theme": {
+  "hookBg": "#2A1414",
+  "glow": "#D9A93A",
+  "footer": "📝 1490s · MILAN",
+  "footerColor": "#D9A93A",
+  "stamp": "PROCRASTINATED",
+  "music": "mountain_king"
+ },
+ "hook": {
+  "mode": "none"
+ },
+ "you": {
+  "name": "Duke of Milan 👑",
+  "label": "THE DUKE",
+  "portrait": "ludovico.svg",
+  "face": "44 44 112 112",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "el_voice": "N2lVS1w4EtoT3dr4eOWO",
+  "el_speed": 1.12
+ },
+ "them": {
+  "name": "Leonardo 🎨",
+  "label": "LEONARDO",
+  "portrait": "leonardo.svg",
+  "face": "38 48 124 124",
+  "voice": "bm_lewis",
+  "speed": 1.18,
+  "el_voice": "SOYHLrjzK2X1ezoPC6cr",
+  "el_speed": 1.12,
+  "status": "last seen measuring milan",
+  "subtitle": "Leonardo da Vinci",
+  "about": "busy. very busy. not painting.",
+  "aboutDate": "1490s"
+ },
+ "notifications": [
+  "measure milan",
+  "ice in flanders??"
+ ],
+ "chat": [
+  {
+   "k": "chip",
+   "text": "MILAN · 1490s"
+  },
+  {
+   "k": "out",
+   "text": "leo. what's on ur new year list? 📝",
+   "say": "Leo. What's on your new year list?",
+   "time": "9:02 AM"
+  },
+  {
+   "k": "in",
+   "text": "measure milan. square a triangle 📐",
+   "say": "Measure Milan. Square a triangle.",
+   "time": "9:03 AM",
+   "typing": 0.7
+  },
+  {
+   "k": "in",
+   "text": "ask how they go on ice in flanders ⛸️",
+   "say": "Ask how they go on ice in Flanders.",
+   "time": "9:03 AM",
+   "typing": 0.6
+  },
+  {
+   "k": "out",
+   "text": "ZERO paintings?? i'm still waiting 😐",
+   "say": "Zero paintings? I'm still waiting.",
+   "time": "9:04 AM"
+  },
+  {
+   "k": "in",
+   "text": "relax. it's on NEXT year's list 🙂",
+   "say": "Relax. It's on next year's list.",
+   "time": "9:05 AM",
+   "typing": 1.0,
+   "sfx": "boom"
+  }
+ ],
+ "ending": "none",
+ "meme": {
+  "top": "HIS REAL 1490s LIST",
+  "bottom": "NOT ONE PAINTING ON IT",
+  "chips": [
+   "Ice questions: 1 ⛸️",
+   "Paintings: 0 🎨"
+  ],
+  "say": "Real list. Not one painting."
+ },
+ "narrator": {
+  "voice": "am_onyx",
+  "speed": 1.2,
+  "el_voice": "7lJ2JuXZKHyck5zlS7XQ",
+  "el_speed": 1.2
+ }
+}
